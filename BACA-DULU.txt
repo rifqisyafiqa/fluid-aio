@@ -36,3 +36,4 @@ DATA
 UPDATE
 - Ganti file di repo GitHub dengan versi baru. HP pengguna akan mengunduh
   otomatis dan muncul tombol "Muat ulang".
+
