@@ -2811,8 +2811,7 @@ function panel(){
   <div class="row-btn"><button type="button" class="btn sm" id="pwa_bak">Cadangkan data</button><button type="button" class="btn ghost sm" id="pwa_resbtn">Pulihkan dari cadangan</button><input type="file" id="pwa_file" accept="application/json,.json" hidden></div>
   <div class="pwaconf hide" id="pwa_conf"><p><span>Data di HP ini akan diganti dengan isi file cadangan</span> <b id="pwa_fn"></b>.</p><div class="row-btn"><button type="button" class="btn sm" id="pwa_yes">Ganti data</button><button type="button" class="btn ghost sm" id="pwa_no">Batal</button></div></div>
   <p class="pwap pwamsg" id="pwa_msg" role="status"></p>
-  <p class="pwap pwasmall" id="pwa_used"></p>
-  <p class="pwap pwasmall"><a href="v1/">Buka versi 1 (lama)</a></p>`;
+  <p class="pwap pwasmall" id="pwa_used"></p>`;
   home.appendChild(box);
   $('#pwa_bak').addEventListener('click',backup);
   $('#pwa_resbtn').addEventListener('click',()=>$('#pwa_file').click());
