@@ -1,0 +1,108 @@
+<details data-k="solids|Dilusi dan solids removal efficiency"><summary>Dilution and solids removal efficiency</summary><div class="body">
+<p>Picture a cup of coffee that is too strong. The easiest way to dilute it is to pour away half and add water, but half the coffee is lost with it. Mud dilution works exactly like that: every barrel of solids the equipment does not remove has to be “paid for” by discarding dirty mud and building new mud.</p>
+<p>Bridges and Robinson name four ways to control drilled solids: dilution, chemical settling (flocculant), gravity settling, and mechanical separation. The two basic formulas:</p>
+<p class="fx">V<sub>dilution</sub> = V<sub>m</sub> × (F<sub>ct</sub> − F<sub>cop</sub>) / (F<sub>cop</sub> − F<sub>ca</sub>)</p>
+<p class="fx">V<sub>discard</sub> = V<sub>m</sub> × (F<sub>ct</sub> − F<sub>cop</sub>) / (F<sub>ct</sub> − F<sub>ca</sub>)</p>
+<p>V<sub>m</sub> = mud volume in the system (bbl); F<sub>ct</sub> = current low-gravity solids, % volume; F<sub>cop</sub> = target, % volume; F<sub>ca</sub> = commercial solids added (bentonite, LCM, barite, chemicals), % volume.</p>
+<p><b>Book example:</b> a 2,000 bbl system with a 5 % drilled solids target. After drilling 1,250 ft of 9⅞ in. hole without removing anything (15 % formation porosity), solids rise to 10 %. To get back to 5 %, V<sub>discard</sub> = 2,000 × (10 − 5) / 10 = 1,000 bbl, half the system, which is then replaced with clean mud. The cost is paid twice: new mud and disposal of the old mud.</p>
+<p><b>Solids removal efficiency (SRE)</b> is the volume of drilled solids removed divided by the volume of drilled solids reaching the equipment. Discarded solids are always wet, so mud goes out with them; that empty space is what gets filled with clean mud. The book compares this for 1,000 bbl of drilled solids reaching surface, with a discard containing 35 % solids by volume:</p>
+<div class="tw"><table>
+<tr><th>SRE</th><th class="n">Solids removed (bbl)</th><th class="n">Solids remaining (bbl)</th><th class="n">Total discard (bbl)</th><th class="n">Concentration after replacing with clean mud</th></tr>
+<tr><td>60 %</td><td class="n">600</td><td class="n">400</td><td class="n">1,714</td><td class="n">18.9 %</td></tr>
+<tr><td>80 %</td><td class="n">800</td><td class="n">200</td><td class="n">2,286</td><td class="n">8 %</td></tr>
+</table></div>
+<p>A 20-point difference in efficiency cuts the final concentration by more than half, with no extra dilution.</p>
+<p><b>Small, frequent dilutions beat large, infrequent ones.</b> Book example: 0.146 bbl/ft hole from 4,000 to 8,400 ft, 2,000 bbl system, 60 % SRE, 5 % target. Diluting every 1,000 ft, the concentration peaks at 8.7 % and averages 6 %. Every 100 ft, the peak is about 5.2 % and the average 5.1 %. Clean mud volume is indeed smaller when dilution is delayed, but only because the mud is allowed to stay dirtier.</p>
+<p><b>Why SRE is hard to measure:</b> cuttings do not arrive at surface in the order they were drilled, because annular flow in the centre is faster than at the walls. Catching the equipment discard for 15 minutes to 2 hours is not enough; the calculation needs a long interval, hole volume from a caliper log, and a record of clean mud volume added. The basis is simple: the drilled rock has the same volume as the new hole, so if nothing is removed the pit level does not change (other than from pipe volume going in).</p>
+<p class="ref"><b>Further reading:</b> Bridges &amp; Robinson ch. 7 (PDF p. 181–191), formulas on p. 183, SRE example on p. 186; ch. 12 (PDF p. 279–306); ch. 5 for drilled solids calculations (PDF p. 125–157).</p>
+</div></details>
+<details data-k="solids|Cut point: membaca D50 dengan benar"><summary>Cut point: reading D50 correctly</summary><div class="body">
+<p>Think of a tea strainer. Large leaves are always caught, fine dust always passes, and in between there are sizes that are “sometimes caught, sometimes not”. The cut point describes that grey zone.</p>
+<p>Definition: for one size range, the mass of solids removed divided by the mass of solids of the same size entering the equipment. If 0.4 lb is removed out of 1.0 lb of solids in one size range, that range is D40. <b>D50</b> is the size with an equal chance of being removed or staying in the mud; <b>D100</b> is the size that is removed completely.</p>
+<div class="tw"><table>
+<tr><th>Equipment</th><th>Size</th><th class="n">Median removed (microns)</th></tr>
+<tr><td>Shale shaker</td><td>API 80 screen</td><td class="n">&gt; 177</td></tr>
+<tr><td>Shale shaker</td><td>API 120 screen</td><td class="n">&gt; 105</td></tr>
+<tr><td>Shale shaker</td><td>API 200 screen</td><td class="n">&gt; 74</td></tr>
+<tr><td>Hydrocyclone</td><td>8 in.</td><td class="n">&gt; 70</td></tr>
+<tr><td>Hydrocyclone</td><td>4 in.</td><td class="n">&gt; 25</td></tr>
+<tr><td>Hydrocyclone</td><td>3 in.</td><td class="n">&gt; 20</td></tr>
+<tr><td>Centrifuge</td><td>Weighted mud</td><td class="n">&gt; 5</td></tr>
+<tr><td>Centrifuge</td><td>Unweighted mud</td><td class="n">&lt; 5</td></tr>
+</table></div>
+<p class="note">The two centrifuge rows are as printed in Table 13.1. In weighted mud, the solids above 5 microns (barite) are returned to the system and the fine fraction is discarded; see the topic on equipment ranges.</p>
+<p><b>The API screen number is not a cut point.</b> Cut point is a performance measure that changes with solids loading, rheology, shaker motion and stroke length, and the surface tension of the liquid on the screen wires. That is why API RP 13C does not use cut point to compare screens; the API number only states the smallest solid removed (or largest passed) on a dry screen. In the book's sieve test example, D50 reads about 128 microns while D100 is about 210 microns.</p>
+<p><b>Brochure figures are not necessarily field figures.</b> Rig measurements on a 4 in. desilter with 11.0 lb/gal mud gave D50 in the 50–125 micron range, much coarser than the 20–30 microns in the brochure. On the other hand, the decanter centrifuge measured turned out to be sharp: almost all solids above roughly 10 microns went to the underflow and almost all below 5 microns to the overflow.</p>
+<p><b>How to measure it:</b> measure the flow rate and density of the feed and discard streams, make sure the volume and mass balances agree, then measure the particle size distribution of both streams. Equipment discard is tiny compared with the feed (a 4 in. desilter processing 50 gpm discards only about 1 gpm), so the feed is more accurately calculated as the sum of the discard and the returned stream.</p>
+<p class="ref"><b>Further reading:</b> Bridges &amp; Robinson ch. 13 (PDF p. 307–322), Table 13.1 on p. 307; ch. 16 Shale shakers (PDF p. 356–416); ch. 19 Hydrocyclones (PDF p. 432–447); ch. 21 Centrifuges (PDF p. 483–496).</p>
+</div></details>
+<details data-k="solids|Jangkauan alat pada lumpur ringan dan lumpur berat"><summary>Equipment range in unweighted and weighted mud</summary><div class="body">
+<p>Each piece of equipment works in its own size range and cannot replace another. Ranges according to Bridges and Robinson:</p>
+<div class="tw"><table>
+<tr><th>Equipment</th><th>Unweighted mud (no barite)</th><th>Weighted mud</th></tr>
+<tr><td>Scalping shaker</td><td colspan="2">440 microns and up</td></tr>
+<tr><td>Fine screen shaker</td><td>44 microns and up</td><td>75 microns and up</td></tr>
+<tr><td>Mud cleaner</td><td>44 microns and up</td><td>75 microns and up</td></tr>
+<tr><td>Desander</td><td colspan="2">100 microns and up</td></tr>
+<tr><td>Desilter</td><td colspan="2">15 microns and up</td></tr>
+<tr><td>Centrifuge</td><td>removes 5–10 microns and up</td><td>removes 5–10 microns and down</td></tr>
+</table></div>
+<ul>
+<li><b>Unweighted mud:</b> fine screen shakers and desilters are used until barite starts being added. A desander is needed only if the main shakers must run coarse screens (API 80), so the desilters are not overloaded; with fine screens (API 140 and up) no desander is needed.</li>
+<li><b>Weighted mud:</b> fine screen shakers, mud cleaner, and centrifuge.</li>
+<li><b>A centrifuge on weighted mud</b> is used to discard colloids, not to “recover” anything. Only part of the flow is processed each circulation, because filtration additives and low-shear rheology modifiers are discarded with the colloids and must be added back.</li>
+<li><b>Flocculants</b> clump very fine solids in water-base mud so they can be removed mechanically or settle out. They can be added at the flow line so the flocs are caught by the screens, or in the centrifuge feed.</li>
+</ul>
+<p>The reason to remove solids as early as possible, in the book's numbers: one 100-micron particle is far easier for a fine screen to catch than the 125,000 two-micron particles a centrifuge would have to chase.</p>
+<p class="ref"><b>Further reading:</b> Bridges &amp; Robinson ch. 12 (PDF p. 279–306), equipment ranges on p. 281–282; ch. 15 Drilled solids removal (PDF p. 336–355); ch. 20 Mud cleaners (PDF p. 448–482).</p>
+</div></details>
+<details data-k="solids|Efisiensi optimum: kapan dilusi dan buangan seimbang"><summary>Optimum efficiency: when dilution and discard balance</summary><div class="body">
+<p>Picture two taps: one discards dirty mud (equipment discard), the other adds clean mud (dilution). At a certain efficiency, the volume the equipment discards exactly equals the volume of clean mud needed to dilute the remaining solids. That is the optimum efficiency: pit level holds steady with no extra mud to dispose of.</p>
+<p class="fx">E<sub>opt</sub> = (1 − C<sub>t</sub>) / [ (1 − C<sub>t</sub>) + C<sub>t</sub> / C<sub>d</sub> ]</p>
+<p>C<sub>t</sub> = target drilled solids in the mud (fraction), C<sub>d</sub> = drilled solids concentration in the equipment discard (fraction). Book example: 4 % target, 35 % discard → E<sub>opt</sub> = 0.96 ÷ (0.96 + 0.114) = 89.4 %.</p>
+<p class="note">The worked example on the book page is printed with the fraction 0.35/0.04, but the 89.4 % result only matches 0.04/0.35, and the definition in the text uses target divided by discard concentration. The formula above follows that definition and has been re-checked against a mass balance.</p>
+<p><b>Comparison per 100 bbl of drilled solids</b> (35 % discard, 8 % target, from the book example):</p>
+<div class="tw"><table>
+<tr><th>SRE</th><th class="n">Equipment discard (bbl)</th><th class="n">New mud for dilution (bbl)</th><th>Result</th></tr>
+<tr><td>90 %</td><td class="n">257</td><td class="n">125</td><td>Discard more than makes room for dilution</td></tr>
+<tr><td>70 %</td><td class="n">200</td><td class="n">375</td><td>Needs 145 bbl of extra mud</td></tr>
+<tr><td>60 %</td><td class="n">171</td><td class="n">500</td><td>Needs 289 bbl of extra mud that eventually must also be discarded</td></tr>
+</table></div>
+<p><b>Dilution factor.</b> Every barrel of drilled solids retained needs V = (100 − C<sub>DS</sub>) ÷ C<sub>DS</sub> barrels of new mud. At 5 % drilled solids, V = 19 bbl of new mud per barrel of solids retained.</p>
+<p><b>A wet discard is not always bad.</b> Fine screens discard more liquid because small particles have more wetted surface area (like a golf ball ground to powder). If SRE is around 60 %, trying to make the shaker discard bone-dry is wasted effort, because that mud has to be discarded anyway to make room for dilution.</p>
+<p><b>Summary of practice from the book:</b></p>
+<ul>
+<li>Apart from shakers and centrifuges, equipment capacity should exceed 125 % of the flow entering its suction tank.</li>
+<li>Remove as many drilled solids as possible on the first circulation; do not bypass the shakers.</li>
+<li>Scalping shakers with very coarse screens; main shakers with the smallest openings possible.</li>
+<li>Mud delivered to the rig should be put in through the shakers.</li>
+</ul>
+<p class="ref"><b>Further reading:</b> Bridges &amp; Robinson ch. 12 (PDF p. 288–306); optimum formula on p. 296–298; dilution factor on p. 304; summary on p. 305.</p>
+</div></details>
+<details data-k="shale|Jenis shale dan masalahnya"><summary>Shale types and their problems</summary><div class="body">
+<div class="tw"><table>
+<tr><th>Type</th><th>Characteristics</th><th>Typical problems</th></tr>
+<tr><td>Soft, reactive (gumbo)</td><td>Young, shallow, high smectite, high water content, high MBT</td><td>Bit balling, tight hole, mud rings, rising viscosity</td></tr>
+<tr><td>Dispersive</td><td>Mixed layer / illite, breaks down easily in water</td><td>Fine solids build up, mud PV and MBT rise, washout</td></tr>
+<tr><td>Hard, brittle, fractured</td><td>Old, illite / chlorite / kaolinite, microfractures</td><td>Blocky cavings, delayed collapse after filtrate enters fractures</td></tr>
+<tr><td>Abnormally pressured</td><td>Pore pressure above hydrostatic</td><td>Splintery cavings, fill, tight hole, gas</td></tr>
+</table></div>
+</div></details>
+<details data-k="shale|Mekanisme ketidakstabilan"><summary>Instability mechanisms</summary><div class="body">
+<ul>
+<li><b>Hydration and swelling</b>: filtrate water is absorbed by reactive clay so the shale swells and softens.</li>
+<li><b>Dispersion</b>: bonds between particles break so cuttings and the hole wall break down into fines.</li>
+<li><b>Pore-pressure transmission</b>: filtrate slowly enters very low-permeability shale, pore pressure near the wall rises and the support from mud weight is lost. The effect is delayed (hours to days).</li>
+<li><b>Mechanical</b>: mud weight too low for the rock stress or pore pressure, dipping bedding planes, string vibration, surge and swab.</li>
+<li><b>Time</b>: the longer the open hole is exposed, the higher the risk. Speed in finishing the section is part of shale control.</li>
+</ul>
+</div></details>
+<details data-k="shale|Membaca tanda di lapangan"><summary>Reading the signs in the field</summary><div class="body">
+<ul>
+<li><b>Splintery, long, concave cavings</b>: underbalance / rising pore pressure. Consider raising mud weight.</li>
+<li><b>Blocky or tabular cavings with flat faces</b>: failure along bedding planes or fractures. Reduce filtrate, add sealing agent, avoid raising mud weight excessively.</li>
+<li><b>Soft, clumping cuttings, bit balling</b>: hydration. Increase inhibition (K⁺, amine, PHPA).</li>
+<li><b>Blunt, rounded cuttings, mud PV and MBT steadily rising</b>: dispersion. Increase encapsulator and optimise solids control.</li>
+<li>Rising torque and drag, tight hole when pulling out, fill after trips, cuttings volume at the shaker exceeding hole volume.</li>
+</ul>
+</div></details>
