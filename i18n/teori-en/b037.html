@@ -1,0 +1,176 @@
+<details data-k="dasar|Sifat lumpur yang saling tarik-menarik"><summary>Mud properties that pull against each other</summary><div class="body">
+<p>Nearly every fix to one mud property shifts another. A good mud engineer looks at the side effect before adding anything.</p>
+<div class="tw"><table>
+<tr><th>Goal</th><th>What else changes</th><th>Middle ground</th></tr>
+<tr><td>Better hole cleaning (higher YP, LSRV)</td><td>ECD, surge/swab, and break-circulation pressure rise</td><td>Raise only low-shear rheology (6 and 3 rpm), not PV; use flow rate and pipe rotation</td></tr>
+<tr><td>Higher mud weight for stability</td><td>Risk of losses and differential sticking, lower ROP</td><td>Use the minimum safe weight; combine with inhibition and bridging</td></tr>
+<tr><td>Very low filtrate</td><td>Polymer cost, higher viscosity</td><td>Cut filtrate only where needed (permeable zones, reservoir)</td></tr>
+<tr><td>Low solids for ROP</td><td>Heavy dilution, higher chemical cost</td><td>Invest in solids control, not dilution</td></tr>
+<tr><td>High inhibition (KCl, OBM)</td><td>Cost, environmental rules, log compatibility</td><td>Match inhibition level to the real reactivity of the shale</td></tr>
+</table></div>
+<p>Rule of thumb: change one thing at a time, record before and after, and do not chase programme numbers when the hole is already in good condition.</p>
+<p class="ref"><b>Further reading:</b> M-I ch. 2 (PDF p. 20–30); Caenn ch. 1 (PDF p. 6–42).</p>
+</div></details>
+<details data-k="kontam|Air laut, magnesium, dan aliran air formasi"><summary>Seawater, magnesium, and formation water flows</summary><div class="body">
+<p>Seawater is used as make-up water offshore, but it contains more than NaCl. Approximate composition: chloride about 19,000 mg/L, magnesium about 1,300 mg/L, calcium about 400 mg/L, sulfate about 2,700 mg/L.</p>
+<ul>
+<li><b>Magnesium</b> interferes with bentonite hydration and consumes caustic. Above about pH 10, Mg²⁺ precipitates as Mg(OH)₂, so raising pH with caustic also removes magnesium. Heavy caustic consumption at first is normal in seawater mud.</li>
+<li><b>Calcium</b> can be precipitated with soda ash if needed, but many seawater systems are designed to tolerate hardness.</li>
+<li>Bentonite for seawater mud should be prehydrated in fresh water first.</li>
+</ul>
+<p>A <b>formation water flow</b> into the mud shows as: falling mud weight, changing chloride (rising if the formation water is saline), pit gain, and in OBM falling ES and an OWR shifting toward water. This is a liquid kick and must be handled with the well control procedure, not chemical treatment.</p>
+<p><b>Shallow water flow</b> in deep water: shallow pressured sands that flow water and sand to the seabed before the riser is installed. Mud-side prevention: weighted mud (pump-and-dump) while drilling riserless.</p>
+<p class="ref"><b>Further reading:</b> M-I ch. 4C (PDF p. 148–168), ch. 10 (PDF p. 314–342), and ch. 22A (PDF p. 688–697).</p>
+</div></details>
+<details data-k="polimer|Batas suhu aditif dan WBM suhu tinggi"><summary>Additive temperature limits and high-temperature WBM</summary><div class="body">
+<p>Every additive has a temperature at which it starts to degrade. The limit depends on exposure time, pH, oxygen, and hardness, so the figures below are only rough guides; always check the product data sheet and run hot rolling tests.</p>
+<div class="tw"><table>
+<tr><th>Additive</th><th class="n">Rough limit (°F)</th><th>Notes</th></tr>
+<tr><td>Plain starch</td><td class="n">about 250</td><td>Modified starches go higher</td></tr>
+<tr><td>Xanthan gum</td><td class="n">about 250–275</td><td>Low-shear viscosity drops first</td></tr>
+<tr><td>CMC and PAC</td><td class="n">about 300</td><td>Sensitive to high hardness</td></tr>
+<tr><td>Lignite, lignosulfonate</td><td class="n">350–400 plus</td><td>As thinner and fluid loss agent, needs high pH</td></tr>
+<tr><td>Synthetic polymers (AMPS, acrylamide copolymers)</td><td class="n">350–450</td><td>The choice for HPHT WBM</td></tr>
+</table></div>
+<p><b>Signs of thermal degradation:</b> HTHP filtrate rising while API filtrate stays the same, bottoms-up rheology after a trip dropping sharply (or gelling up in high-bentonite mud), odour, falling pH.</p>
+<p><b>Making WBM temperature-stable:</b> keep MBT low (high bentonite gels at high temperature), use synthetic polymers, add oxygen scavenger and pH buffer, and test after ageing at bottomhole temperature. Remember that circulation cools the mud; the hardest case is mud left static for a long time during trips or logging.</p>
+<p class="ref"><b>Further reading:</b> M-I ch. 6 (PDF p. 205–223) and ch. 22C (PDF p. 707–719); Fink ch. 2 (PDF p. 152–231).</p>
+</div></details>
+<details data-k="reologi|ECD: dari mana asalnya dan cara mengelolanya"><summary>ECD: where it comes from and how to manage it</summary><div class="body">
+<p>ECD = mud weight + annular pressure loss ÷ (0.052 × TVD) + the effect of cuttings in the annulus. In a narrow window, a few tenths of a ppg decide between normal drilling and losses.</p>
+<div class="tw"><table>
+<tr><th>Component</th><th>What raises it</th><th>Control lever</th></tr>
+<tr><td>Annular pressure loss</td><td>High flow rate, tight annulus (liner, large BHA), high YP and PV</td><td>Low rheology but enough LSRV; optimum flow rate; consider pipe size</td></tr>
+<tr><td>Cuttings loading</td><td>High ROP, poor hole cleaning</td><td>Limit ROP, extra circulation, sweeps</td></tr>
+<tr><td>Temperature and pressure</td><td>OBM in cold hole sections (deepwater riser) is thicker</td><td>Measure rheology at the relevant temperature and pressure</td></tr>
+<tr><td>Pipe rotation</td><td>Fast rotation in a tight annulus</td><td>Include it in the model; increase in steps</td></tr>
+<tr><td>Gels at pump start</td><td>High, progressive gels</td><td>Rotate the pipe first, bring pumps up slowly</td></tr>
+</table></div>
+<p>PWD (pressure while drilling) data gives measured ECD; compare it with calculation to calibrate the model and to detect a dirty hole (ECD creeping up with no other change).</p>
+<p>The power-law ECD calculation and its chart are in the Circulation tab, Hydraulics section.</p>
+<p class="ref"><b>Further reading:</b> M-I ch. 5 (PDF p. 169–204) and ch. 20B (PDF p. 620–631); Guo and Liu ch. 2 (PDF p. 41–81).</p>
+</div></details>
+<details data-k="reologi|Pengaruh suhu dan tekanan pada reologi"><summary>Effect of temperature and pressure on rheology</summary><div class="body">
+<p>Rheology measured at surface at 120 °F is not necessarily what the mud has downhole.</p>
+<ul>
+<li><b>WBM:</b> water viscosity drops when heated, so PV generally falls with temperature. Pressure has almost no effect. But clay interactions can make YP and gels rise at high temperature (thermal gelation), especially with high MBT.</li>
+<li><b>OBM and SBM:</b> the base oil is far more sensitive. Cold, its viscosity rises steeply, and high pressure also raises viscosity. In a cold deepwater riser, the mud can become very thick so ECD and break-circulation pressure jump.</li>
+<li><b>Density:</b> mud expands when hot and compresses under pressure. For OBM in deep, hot wells, downhole density can differ noticeably from surface measurement; this is what ESD (equivalent static density) accounts for.</li>
+</ul>
+<p><b>Practice:</b> measure OBM rheology at several temperatures (for example 40, 120, 150 °F) to see its sensitivity; for HPHT or deepwater wells, use an HPHT viscometer and a hydraulics model that accounts for temperature.</p>
+<p class="ref"><b>Further reading:</b> M-I ch. 5 (PDF p. 169–204), ch. 22A (PDF p. 688–697), and ch. 22C (PDF p. 707–719); Caenn ch. 5 (PDF p. 180–270).</p>
+</div></details>
+<details data-k="reologi|Surge, swab, dan kecepatan trip"><summary>Surge, swab, and tripping speed</summary><div class="body">
+<p>When pipe is run in, the mud below it is pushed up and presses on the borehole wall (surge). When pipe is pulled, mud must fall to fill the space left behind and pressure below the bit drops (swab). Both act like a dynamic ECD without the pumps.</p>
+<ul>
+<li>The faster the pipe moves, the narrower the annulus, and the higher the YP and gels, the larger the surge and swab.</li>
+<li>Closed-end pipe (float valve, plugged bit) or a balled BHA makes it worse because all the mud must go through the annulus.</li>
+<li>Excessive surge → fractures and losses; excessive swab → kick, especially when first pulling off bottom.</li>
+</ul>
+<p><b>The mud engineer's part:</b> keep rheology and gels no higher than needed, supply current rheology for the maximum tripping speed calculation, and with the driller watch the trip tank: the mud taken must match the steel volume pulled.</p>
+<p class="ref"><b>Further reading:</b> M-I ch. 5 (PDF p. 169–204) and ch. 18 (PDF p. 522–583); Moore ch. 7 (PDF p. 269–312).</p>
+</div></details>
+<details data-k="wbm|Memilih sistem WBM menurut formasi"><summary>Choosing a WBM system by formation</summary><div class="body">
+<div class="tw"><table>
+<tr><th>Condition</th><th>Common system</th><th>Reason</th></tr>
+<tr><td>Top hole, young loose formations</td><td>Bentonite spud mud, seawater + sweeps</td><td>Cheap, large volumes, hole cleaning is what matters</td></tr>
+<tr><td>Moderately reactive shale, moderate temperature</td><td>LSND / non-dispersed polymer</td><td>Low solids, good ROP</td></tr>
+<tr><td>Reactive shale (high smectite)</td><td>KCl-polymer, glycol, amine, or HPWBF</td><td>Inhibition without OBM</td></tr>
+<tr><td>Thick salt beds</td><td>Saturated salt mud</td><td>Stops the salt dissolving and the hole enlarging</td></tr>
+<tr><td>High temperature, high density</td><td>Lignosulfonate/lignite dispersed or synthetic polymer</td><td>Tolerant of solids and temperature</td></tr>
+<tr><td>Heavy Ca contamination (anhydrite, cement)</td><td>Lime or gyp mud</td><td>Already calcium-saturated, so it does not flocculate further</td></tr>
+<tr><td>Reservoir</td><td>Polymer drill-in fluid + sized CaCO₃ or salt</td><td>Removable, minimal damage</td></tr>
+</table></div>
+<p><b>Silicate mud:</b> sodium or potassium silicate forms a precipitate/gel in shale pores where it meets lower pH and multivalent cations, sealing the pores and holding back filtrate invasion. On some shales its inhibition approaches OBM. Drawbacks: very high pH, incompatibility with many standard additives, and the silicate level must be maintained.</p>
+<p><b>Formate:</b> sodium, potassium, or cesium formate brine as the water phase gives high density without barite, is stable at high temperature, and is reservoir-friendly; it is expensive, especially cesium, so it is normally reused.</p>
+<p class="ref"><b>Further reading:</b> M-I ch. 10 (PDF p. 314–342); Amoco ch. 8 (PDF p. 273–334); Baker Hughes ch. 2 (PDF p. 100–215).</p>
+</div></details>
+<details data-k="obm|Menghitung dan mengatur OWR serta salinitas fasa air"><summary>Calculating and adjusting OWR and water phase salinity</summary><div class="body">
+<p><b>OWR from the retort:</b> oil ratio = % oil ÷ (% oil + % water) × 100. Example: retort 56 % oil, 14 % water → OWR 80/20.</p>
+<p><b>Raising OWR (add base oil):</b> per barrel of mud, new oil = (% water ÷ 100) × (O₂ ÷ W₂) − (% oil ÷ 100), with O₂/W₂ the target (for example 85/15). From the example: 0.14 × 85/15 − 0.56 = 0.233 bbl base oil per bbl of mud.</p>
+<p><b>Lowering OWR (add brine):</b> new water = (% oil ÷ 100) × (W₂ ÷ O₂) − (% water ÷ 100). Add the water as brine of the same salinity so WPS does not drop.</p>
+<p><b>Water phase salinity (WPS) with CaCl₂:</b></p>
+<ol>
+<li>Titrate whole-mud chloride (mg/L of mud).</li>
+<li>CaCl₂ (lb/bbl of mud) = whole-mud Cl⁻ × 1.565 × 0.00035.</li>
+<li>Water (lb/bbl of mud) = % retort water × 3.5.</li>
+<li>WPS (% by weight) = CaCl₂ ÷ (CaCl₂ + water) × 100.</li>
+</ol>
+<p>The full calculator (including corrections and formulation) is in the Formulas tab, section OBM: WPS, OWR, formulation.</p>
+<p><b>Why OWR and WPS are watched:</b> a high OWR gives high ES and low rheology but costs more; a low OWR raises viscosity and reduces stability. WPS sets the water activity and therefore the direction of water movement between mud and shale.</p>
+<p class="ref"><b>Further reading:</b> M-I ch. 11 (PDF p. 343–383) and ch. 9 (PDF p. 270–313); Baker Hughes ch. 3 (PDF p. 216–257).</p>
+</div></details>
+<details data-k="obm|Troubleshooting OBM dan SBM"><summary>Troubleshooting OBM and SBM</summary><div class="body">
+<div class="tw"><table>
+<tr><th>Symptom</th><th>Probable cause</th><th>Action</th></tr>
+<tr><td>ES falling gradually</td><td>Emulsifier depleted, too little lime, water increasing</td><td>Add emulsifier and lime; check OWR and water sources</td></tr>
+<tr><td>Free water in HTHP filtrate</td><td>Unstable emulsion</td><td>Emulsifier and wetting agent; shift OWR toward oil</td></tr>
+<tr><td>Solids clumping, dull/grainy look, screens blinding, mud weight falling as barite settles</td><td>Water-wet solids</td><td>Add wetting agent and emulsifier at once; cut water ingress; do not add barite until fixed</td></tr>
+<tr><td>Rheology climbing</td><td>Fine drilled solids, OWR too low, excess organophilic clay</td><td>Solids control, add base oil, stop viscosifier</td></tr>
+<tr><td>Rheology falling, sag</td><td>OWR too high, high temperature, too little viscosifier</td><td>Add organophilic clay or rheology modifier; check sag</td></tr>
+<tr><td>Low excess lime</td><td>Consumed by CO₂ or H₂S, or by the emulsifier</td><td>Add lime; check for acid gases</td></tr>
+<tr><td>Soft, sticky cuttings, WPS falling</td><td>Formation or surface water entering</td><td>Restore WPS with CaCl₂; find the water source</td></tr>
+</table></div>
+<p>Often forgotten water sources: shaker wash water, tank rinse water, leaking cooling lines, and rain into open tanks.</p>
+<p class="ref"><b>Further reading:</b> M-I ch. 11 (PDF p. 343–383), ch. 12 (PDF p. 384–403), and ch. 13 (PDF p. 404–424); Amoco ch. 9 (PDF p. 335–350).</p>
+</div></details>
+<details data-k="solids|Material pemberat: barite dan alternatifnya"><summary>Weighting materials: barite and its alternatives</summary><div class="body">
+<div class="tw"><table>
+<tr><th>Material</th><th class="n">Approx. SG</th><th>Advantages</th><th>Drawbacks</th></tr>
+<tr><td>Barite (BaSO₄)</td><td class="n">4.1–4.2</td><td>Cheap, soft, widely available</td><td>Not acid soluble; coarse grades sag easily; quality varies</td></tr>
+<tr><td>Hematite (Fe₂O₃)</td><td class="n">4.8–5.0</td><td>Heavier, fewer solids for the same density</td><td>Abrasive to pumps and equipment; partly acid soluble</td></tr>
+<tr><td>Ilmenite (FeTiO₃)</td><td class="n">about 4.6</td><td>Alternative when barite is scarce</td><td>Abrasive, interferes with some logs</td></tr>
+<tr><td>Calcium carbonate</td><td class="n">2.7</td><td>Acid soluble, suits the reservoir</td><td>Only to moderate density because solids become high</td></tr>
+<tr><td>Manganese tetroxide (Mn₃O₄)</td><td class="n">about 4.8</td><td>Very fine particles, low sag, acid soluble</td><td>Expensive; fine particles raise viscosity</td></tr>
+<tr><td>Dissolved salts (brine)</td><td class="n">–</td><td>Solids-free</td><td>Density limited by solubility and cost</td></tr>
+</table></div>
+<p><b>Barite quality</b> is checked by SG, content of coarse particles (above 75 µm) and very fine particles (below 6 µm), and water-soluble alkaline earth metals. Barite with many very fine particles raises PV; coarse barite sags easily and is quickly discarded at the shakers.</p>
+<p><b>Solids calculations:</b> barite lighter than specification makes the LGS/HGS calculation from the retort wrong; enter the correct barite SG in the calculator.</p>
+<p class="ref"><b>Further reading:</b> M-I ch. 1 (PDF p. 3–19) and ch. 3 (PDF p. 31–95); Caenn ch. 11 (PDF p. 531–612).</p>
+</div></details>
+<details data-k="solids|LGS dan HGS dari retort"><summary>LGS and HGS from the retort</summary><div class="body">
+<p>The retort only gives total solids. To separate low gravity solids (mainly drilled solids and bentonite, SG about 2.6) from high gravity solids (barite), a density balance is used:</p>
+<ul>
+<li>Mud weight = sum of (volume fraction × density) of water, oil, LGS, and HGS.</li>
+<li>Two equations (volume and mass) with two unknowns (LGS and HGS) can be solved.</li>
+</ul>
+<p>For simple WBM (fresh water, barite SG 4.2, LGS SG 2.6): LGS (% vol) ≈ 62.5 + 2 × % retort solids − 7.5 × MW (ppg). Salt muds and OBM need corrections for liquid-phase density and dissolved salt volume; the calculator in the Formulas tab (WS-2000 entries) applies them.</p>
+<p><b>Guide:</b> drilled solids (LGS minus bentonite from the MBT) above about 5–6 % by volume in non-dispersed mud usually start to hurt rheology, ROP, and cake. The exact limit is set by the programme.</p>
+<p><b>The biggest error</b> comes from the retort reading: 1 % error in water can shift LGS by several percent. Calibrate the retort cup and make sure the sample is air-free.</p>
+<p class="ref"><b>Further reading:</b> M-I ch. 3 (PDF p. 31–95) and ch. 9 (PDF p. 270–313); Bridges and Robinson ch. 5 (PDF p. 125–157).</p>
+</div></details>
+<details data-k="tekanan|Kick tolerance, trip margin, dan riser margin"><summary>Kick tolerance, trip margin, and riser margin</summary><div class="body">
+<p><b>Kick tolerance</b> is the largest kick volume (usually gas) that can still be circulated out without fracturing the weakest formation below the casing shoe, for a given underbalance (kick intensity). It depends on the LOT/FIT at the shoe, mud weight, pore pressure, hole size, and open hole length.</p>
+<ul>
+<li>The closer the mud weight is to the shoe fracture limit, the smaller the kick tolerance.</li>
+<li>It is one of the bases for choosing the next casing depth.</li>
+<li>The mud engineer contributes by keeping mud weight no higher than necessary and supplying accurate densities.</li>
+</ul>
+<p><b>Trip margin:</b> a small addition above the mud weight that balances pore pressure, to cover swab and the loss of ECD with pumps off. It is usually a few tenths of a ppg, chosen from swab calculations and the fracture window.</p>
+<p><b>Riser margin</b> (offshore): if the riser is disconnected in an emergency, the mud column in the riser is replaced by seawater. Riser margin is the extra mud weight that would still hold pore pressure after that. In deep water it often cannot be achieved without fracturing the formation, so it is recorded as an accepted risk.</p>
+<p class="ref"><b>Further reading:</b> M-I ch. 18 (PDF p. 522–583) and ch. 22A (PDF p. 688–697); Moore ch. 10 (PDF p. 365–384) and ch. 14 (PDF p. 519–567).</p>
+</div></details>
+<details data-k="komplesi|Desain bridging untuk drill-in fluid"><summary>Bridging design for drill-in fluids</summary><div class="body">
+<p>Goal: build a cake on the pore face as fast as possible, with as little solids and filtrate invasion as possible, and make that cake removable or soluble.</p>
+<ol>
+<li><b>Know the pore size.</b> From core data (mercury injection), or estimated from permeability: the square root of permeability (mD) gives the order of the pore throat size in microns. For screen completions, the screen opening is also a limit.</li>
+<li><b>Pick a rule.</b> Abrams: bridging agent D50 at least one third of the average (median) pore size, at a concentration of at least about 5 % by volume of bridging solids. Ideal packing: the cumulative PSD curve is made straight against the square root of diameter, with D90 roughly equal to the largest pore throat size, so small particles fill the gaps between large ones.</li>
+<li><b>Blend several grades</b> of calcium carbonate (or sized salt) to approach the target curve; check with particle size analysis (laser).</li>
+<li><b>Test:</b> particle plugging test with a disc matching formation permeability, then a return permeability test on core if available.</li>
+<li><b>Maintain in the field:</b> shakers and centrifuges change the PSD. Measure the PSD of the active mud regularly and add the grades that are lost.</li>
+</ol>
+<p><b>Cake cleanup:</b> breakers (weak or delayed acid, enzymes for starch/xanthan, oxidisers, chelants) are chosen to suit the cake components and temperature. Working time must be long enough for the cake along the whole hole length to be contacted before losses to the formation begin. Cake made from sized salt can be dissolved with undersaturated brine.</p>
+<p class="ref"><b>Further reading:</b> M-I ch. 21A (PDF p. 642–649) and ch. 21B (PDF p. 650–675); Fink ch. 9 (PDF p. 444–464); Wan Renpu ch. 4 (PDF p. 192–241). The original Abrams and ideal packing papers are not in this app's library.</p>
+</div></details>
+<details data-k="komplesi|Uji kecocokan fluida komplesi"><summary>Completion fluid compatibility testing</summary><div class="body">
+<p>A fluid that is safe for the equipment is not necessarily safe for the reservoir. Before a completion or drill-in fluid is used, check:</p>
+<ul>
+<li><b>With formation water:</b> mix at several ratios and look for precipitates (scale) at reservoir temperature. Calcium-rich brine meeting sulfate- or carbonate-bearing formation water → CaSO₄/CaCO₃; bromide or formate brines with certain ions can also precipitate.</li>
+<li><b>With crude oil:</b> emulsion and sludge tests, especially with acid or surfactants; asphaltenes can precipitate.</li>
+<li><b>With formation clays:</b> salinity below the critical salinity causes clay swelling or fines migration.</li>
+<li><b>With elastomers and metals:</b> packer seals and tubulars at working temperature; bromide and formate brines need a suitable corrosion inhibitor.</li>
+<li><b>Cleanliness:</b> low NTU and TSS, filtered with cartridges to target.</li>
+</ul>
+<p>The most convincing test is return permeability on reservoir core with the same fluid sequence as in the well.</p>
+<p class="ref"><b>Further reading:</b> M-I ch. 21B (PDF p. 650–675); Wan Renpu ch. 4 (PDF p. 192–241) and ch. 7 (PDF p. 385–437); Wang ch. 6 (PDF p. 266–292).</p>
+</div></details>
