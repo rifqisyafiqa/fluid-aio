@@ -1,0 +1,38 @@
+FLUID AIO - VERSI WEB YANG TERSIMPAN DI HP
+==========================================
+
+Isi folder ini adalah satu situs web statis:
+  index.html      Fluid AIO + Rumus Tukang Lumpur
+  teori.html      halaman Teori (+ file teori-index*.json)
+  sw.js           service worker: menyimpan semua file di HP supaya jalan tanpa sinyal
+  manifest...     supaya bisa dipasang di layar utama seperti aplikasi
+  fonts/, icons/  huruf dan ikon (tidak butuh internet)
+
+PENTING: jangan buka index.html langsung dari app Files di iPhone.
+iOS tidak menjalankan JavaScript dari file lokal. Folder ini harus
+di-host dulu (sekali saja, gratis), lalu dibuka lewat alamat https.
+
+CARA HOSTING GRATIS DENGAN GITHUB PAGES (sekitar 5 menit, dari laptop)
+1. Daftar/masuk di github.com.
+2. Klik "+" > New repository. Nama misalnya: fluid-aio. Pilih Public. Create.
+3. Di halaman repo: "uploading an existing file". Seret SEMUA isi folder
+   ini (termasuk folder fonts dan icons). Klik Commit changes.
+4. Settings > Pages > Source: Deploy from a branch > Branch: main, folder / (root) > Save.
+5. Tunggu 1-2 menit. Alamatnya: https://NAMA-AKUN.github.io/fluid-aio/
+
+DI HP
+- iPhone: buka alamat itu di Safari > tombol Bagikan > Tambah ke Layar Utama.
+- Android: buka di Chrome > menu (titik tiga) > Instal aplikasi.
+- Buka sekali saat ada sinyal. Setelah itu bisa dipakai tanpa sinyal.
+
+DATA
+- Semua isian, log stok, dan satuan tersimpan di HP masing-masing pengguna,
+  tidak dikirim ke server mana pun (GitHub hanya menyimpan file aplikasinya).
+- Di Beranda ada "Cadangkan data" (simpan file .json) dan "Pulihkan dari cadangan".
+  Cadangkan sebelum ganti HP atau menghapus data browser.
+- Di iPhone, buka selalu dari ikon di layar utama: data browser Safari biasa
+  bisa dihapus otomatis oleh iOS bila situsnya lama tidak dibuka.
+
+UPDATE
+- Ganti file di repo GitHub dengan versi baru. HP pengguna akan mengunduh
+  otomatis dan muncul tombol "Muat ulang".
