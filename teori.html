@@ -7,23 +7,23 @@
 <style>:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
 <style>
 :root{
-  --bg:#F1F4F6;--surface:#FFFFFF;--sunk:#F1F4F6;--ink:#1D2329;--muted:#5E6A74;--rule:#DCE2E6;--hair:#EAEEF0;
-  --tag:#FFD320;--tag-ink:#1D2329;--tag-rule:rgba(29,35,41,.22);--warn:#C2410C;--ok:#2F7D32;
-  --accent:#1D2329;--accent-ink:#FAFBFB;--focus:#FFD320;
-  --plate:#F1F4F6;--plate-ink:#1D2329;--plate-muted:#5E6A74;--plate-line:#DCE2E6;--plate-amber:#B45309;--amber:#B45309;--field:#F1F4F6;--line:#DCE2E6;--bar:#FFFFFF;
+  --bg:#EDEEEB;--surface:#FFFFFF;--sunk:#EDEEEB;--ink:#31393C;--muted:#5F6664;--rule:#CCC7BF;--hair:#E1DFDA;
+  --tag:#3E96F4;--tag-ink:#0F1B27;--tag-rule:rgba(15,27,39,.22);--warn:#C2410C;--ok:#2F7D32;
+  --accent:#31393C;--accent-ink:#FFFFFF;--focus:#3E96F4;
+  --plate:#EDEEEB;--plate-ink:#31393C;--plate-muted:#5F6664;--plate-line:#CCC7BF;--plate-amber:#B45309;--amber:#B45309;--field:#F6F6F4;--line:#CCC7BF;--bar:#FFFFFF;
   --body:"IBM Plex Sans","Segoe UI",Arial,sans-serif;
   --cond:"IBM Plex Sans","Segoe UI",Arial,sans-serif;
   color-scheme:light;box-sizing:border-box;
   padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;
-  --bg:#111518;--surface:#191E22;--sunk:#22282D;--ink:#E8ECEF;--muted:#9AA6AF;--rule:#323B42;--hair:#262D33;
-  --tag:#F5C518;--tag-ink:#13181C;--tag-rule:rgba(19,24,28,.25);--warn:#FB923C;--ok:#7BC67E;
-  --accent:#E8ECEF;--accent-ink:#111518;--plate:#22282D;--plate-ink:#E8ECEF;--plate-muted:#9AA6AF;--plate-line:#323B42;--plate-amber:#F5C518;--amber:#F5C518;--field:#22282D;--line:#323B42;--bar:#191E22}}
+  --bg:#000000;--surface:#141314;--sunk:#1F1D1E;--ink:#FBF4EF;--muted:#AAABAE;--rule:#3A3637;--hair:#272425;
+  --tag:#975E64;--tag-ink:#FBF4EF;--tag-rule:rgba(251,244,239,.22);--warn:#F0A05A;--ok:#8CC98F;
+  --accent:#E8EAEB;--accent-ink:#000000;--plate:#1F1D1E;--plate-ink:#FBF4EF;--plate-muted:#AAABAE;--plate-line:#3A3637;--plate-amber:#E8B86A;--amber:#E8B86A;--field:#1F1D1E;--line:#3A3637;--bar:#141314}}
 :root[data-theme="dark"]{color-scheme:dark;
-  --bg:#111518;--surface:#191E22;--sunk:#22282D;--ink:#E8ECEF;--muted:#9AA6AF;--rule:#323B42;--hair:#262D33;
-  --tag:#F5C518;--tag-ink:#13181C;--tag-rule:rgba(19,24,28,.25);--warn:#FB923C;--ok:#7BC67E;
-  --accent:#E8ECEF;--accent-ink:#111518;--plate:#22282D;--plate-ink:#E8ECEF;--plate-muted:#9AA6AF;--plate-line:#323B42;--plate-amber:#F5C518;--amber:#F5C518;--field:#22282D;--line:#323B42;--bar:#191E22}
+  --bg:#000000;--surface:#141314;--sunk:#1F1D1E;--ink:#FBF4EF;--muted:#AAABAE;--rule:#3A3637;--hair:#272425;
+  --tag:#975E64;--tag-ink:#FBF4EF;--tag-rule:rgba(251,244,239,.22);--warn:#F0A05A;--ok:#8CC98F;
+  --accent:#E8EAEB;--accent-ink:#000000;--plate:#1F1D1E;--plate-ink:#FBF4EF;--plate-muted:#AAABAE;--plate-line:#3A3637;--plate-amber:#E8B86A;--amber:#E8B86A;--field:#1F1D1E;--line:#3A3637;--bar:#141314}
 *,*::before,*::after{box-sizing:inherit}
 html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 110px);-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
@@ -170,7 +170,7 @@ mark{background:color-mix(in srgb,var(--amber) 35%,transparent);color:inherit;bo
 
 </style>
 <style>.backlink{margin-left:auto;align-self:center;display:inline-flex;align-items:center;color:var(--ink);border:1px solid var(--rule);border-radius:6px;padding:6px 12px;min-height:36px;font-size:.9rem;font-weight:600;text-decoration:none}.backlink:hover{color:inherit}.backlink+.lockbtn{margin-left:0}</style>
-<meta name="theme-color" content="#F1F4F6" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#111518" media="(prefers-color-scheme: dark)"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icons/icon-192.png"><link rel="apple-touch-icon" href="icons/icon-180.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="Fluid AIO"><meta name="description" content="Alat hitung lapangan untuk mud engineer, bisa dipakai tanpa sinyal."></head><body>
+<meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#141314" media="(prefers-color-scheme: dark)"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icons/icon-192.png"><link rel="apple-touch-icon" href="icons/icon-180.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="Fluid AIO"><meta name="description" content="Alat hitung lapangan untuk mud engineer, bisa dipakai tanpa sinyal."></head><body>
 <header class="top" id="app_top"><div class="top-in">
   <div class="brand"><h1>Fluid AIO</h1><p>Teori</p><a class="backlink" href="index.html">Buka alat hitung</a></div>
 </div></header>
