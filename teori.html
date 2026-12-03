@@ -1457,6 +1457,8 @@ const LS={
   get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},
   set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
 };
+const LANG=LS.get('faio.lang','id')==='en'?'en':'id';
+const T=(id,en)=>LANG==='en'?en:id;
 const TS={idx:[],state:'idle',timer:0,miss:0,more:false,bkopen:false};
 const TSEL='#p-teori details:not(.tsb)';
 async function tsLoad(){
@@ -1474,10 +1476,10 @@ function tsPages(ix,word){
 }
 function tsRanges(a){const out=[];let s=a[0],e=a[0];for(let i=1;i<=a.length;i++){if(a[i]===e+1){e=a[i];continue}out.push(s===e?''+s:s+'–'+e);s=e=a[i]}return out.join(', ')}
 function tsBooks(words){
-  if(TS.state==='loading'||TS.state==='idle')return '<p class="empty" style="padding:4px 0">Memuat indeks buku…</p>';
-  if(TS.state==='err')return '<p class="note warn">Indeks buku tidak bisa dimuat. Muat ulang halaman lalu coba lagi.</p>';
+  if(TS.state==='loading'||TS.state==='idle')return `<p class="empty" style="padding:4px 0">${T('Memuat indeks buku…','Loading book index…')}</p>`;
+  if(TS.state==='err')return `<p class="note warn">${T('Indeks buku tidak bisa dimuat. Muat ulang halaman lalu coba lagi.','The book index could not be loaded. Reload the page and try again.')}</p>`;
   const bw=words.filter(w=>/^[a-z]{3,}$/.test(w));
-  if(!bw.length)return '<p class="empty" style="padding:4px 0">Ketik kata minimal 3 huruf.</p>';
+  if(!bw.length)return `<p class="empty" style="padding:4px 0">${T('Ketik kata minimal 3 huruf.','Type a word of at least 3 letters.')}</p>`;
   let h='';const res=[];
   TS.idx.forEach(ix=>{
     let hit=null;bw.forEach(w=>{const s=tsPages(ix,w);hit=hit?new Set([...hit].filter(x=>s.has(x))):s});
@@ -1486,26 +1488,26 @@ function tsBooks(words){
     ix.src.forEach(src=>{
       const mine=ids.filter(x=>x>=src.base&&x<src.base+src.n).map(x=>x-src.base+1);if(!mine.length)return;
       const groups=new Map();
-      mine.forEach(pg=>{let c='Bagian depan';src.ch.forEach(x=>{if(pg>=x[0])c=x[1]});if(!groups.has(c))groups.set(c,[]);groups.get(c).push(pg-src.off)});
+      mine.forEach(pg=>{let c=T('Bagian depan','Front matter');src.ch.forEach(x=>{if(pg>=x[0])c=x[1]});if(!groups.has(c))groups.set(c,[]);groups.get(c).push(pg-src.off)});
       res.push({src,n:mine.length,rows:[...groups.entries()].sort((a,b)=>b[1].length-a[1].length)});
     });
   });
-  if(!res.length)h+='<p class="empty" style="padding:4px 0">Tidak ada halaman buku yang memuat semua kata itu. Coba istilah Inggris atau kata yang lebih umum.</p>';
+  if(!res.length)h+=`<p class="empty" style="padding:4px 0">${T('Tidak ada halaman buku yang memuat semua kata itu. Coba istilah Inggris atau kata yang lebih umum.','No book page contains all of those words. Try a more general word.')}</p>`;
   else{
     res.sort((a,b)=>b.n-a.n);
-    h+=`<p class="note" style="margin:0 0 8px">${res.reduce((t,r)=>t+r.n,0)} halaman di ${res.length} buku. Ketuk judul buku untuk melihat bab dan halamannya.</p>`;
+    h+=`<p class="note" style="margin:0 0 8px">${res.reduce((t,r)=>t+r.n,0)} ${T('halaman di','pages in')} ${res.length} ${T('buku. Ketuk judul buku untuk melihat bab dan halamannya.','books. Tap a book title to see its chapters and pages.')}</p>`;
     res.forEach(r=>{
-      h+=`<details class="tsb"><summary>${esc(r.src.t)} <small style="font-weight:400;color:var(--muted)">(${r.n} halaman)</small></summary><div class="tw" style="margin-bottom:6px"><table><thead><tr><th>Bab</th><th class="n">Cocok</th><th>${r.src.pdf?'Halaman PDF':'Nomor halaman buku'}</th></tr></thead><tbody>`+
+      h+=`<details class="tsb"><summary>${esc(r.src.t)} <small style="font-weight:400;color:var(--muted)">(${r.n} ${T('halaman','pages')})</small></summary><div class="tw" style="margin-bottom:6px"><table><thead><tr><th>Bab</th><th class="n">Cocok</th><th>${r.src.pdf?'Halaman PDF':'Nomor halaman buku'}</th></tr></thead><tbody>`+
         r.rows.map(([c,pg])=>`<tr><td>${esc(c)}</td><td class="n">${pg.length}</td><td>${tsRanges(pg)}</td></tr>`).join('')+
         `</tbody></table></div>${r.src.pdf?'':`<p class="note" style="margin:0 0 10px">Di file PDF, halaman = nomor halaman buku + ${r.src.off}.</p>`}</details>`;
     });
   }
-  if(TS.miss)h+='<p class="note warn">Sebagian indeks buku gagal dimuat, jadi hasil mungkin belum lengkap. Muat ulang halaman untuk mencoba lagi.</p>';
+  if(TS.miss)h+=`<p class="note warn">${T('Sebagian indeks buku gagal dimuat, jadi hasil mungkin belum lengkap. Muat ulang halaman untuk mencoba lagi.','Part of the book index failed to load, so results may be incomplete. Reload the page to try again.')}</p>`;
   return h;
 }
 const SUBD={'₀':'0','₁':'1','₂':'2','₃':'3','₄':'4','₅':'5','₆':'6','₇':'7','₈':'8','₉':'9','⁺':'+','⁻':'-','²':'2','³':'3'};
 const low=s=>String(s||'').toLowerCase().replace(/[₀-₉⁺⁻²³]/g,c=>SUBD[c]);
-function tsRef(d){const r=$('.ref',d);return r?r.textContent.replace(/^\s*(Pendalaman|Sumber):\s*/,'').trim():''}
+function tsRef(d){const r=$('.ref',d);return r?r.textContent.replace(/^\s*(Pendalaman|Sumber|Further reading|Source):\s*/,'').trim():''}
 function tsBlocks(d,words){
   const out=[];
   $$('.body p:not(.ref), .body li, .body tr',d).forEach(el=>{
@@ -1555,8 +1557,8 @@ function tsRun(){
   kam.sort((a,b)=>a.exact-b.exact);
   let h='';
   if(kam.length){
-    h+='<h4 class="rh">Definisi</h4>';
-    kam.forEach(k=>{h+=`<div class="q kam"><h5>${esc($('summary',k.d).textContent)}</h5>${$$('.body>*:not(.ref):not(.baru)',k.d).map(p=>p.outerHTML).join('')}<div class="src"><span>Sumber: ${esc(tsRef(k.d))}</span></div></div>`});
+    h+=`<h4 class="rh">${T('Definisi','Definitions')}</h4>`;
+    kam.forEach(k=>{h+=`<div class="q kam"><h5>${esc($('summary',k.d).textContent)}</h5>${$$('.body>*:not(.ref):not(.baru)',k.d).map(p=>p.outerHTML).join('')}<div class="src"><span>${T('Sumber','Source')}: ${esc(tsRef(k.d))}</span></div></div>`});
   }
   const cards=[];
   top.forEach(tp=>{
@@ -1567,18 +1569,18 @@ function tsRun(){
     const ttl=$('summary',tp.d).textContent,bk=tp.d.closest('.blk');
     const where=tp.ext?tp.d.dataset.src+' · '+tp.d.dataset.grp:(bk?$('h3',bk).textContent:'');
     const inTitle=words.every(w=>low(ttl).includes(w))?1:0;
-    cards.push({full:inTitle||bl[0].n===words.length,score:inTitle*10+phrase*5+bl[0].n,html:`<div class="q"><h5>${esc(ttl)} <small style="font-weight:400;color:var(--muted)">· ${esc(where)}</small></h5>${bl.slice(0,2).map(b=>tsBlockHtml(b.el)).join('')}<div class="src">${tp.ext?`<span>Dari aplikasi Fluid AIO</span><a class="lnk" href="${esc(tp.d.dataset.href)}">Buka di aplikasi</a>`:`${tsRef(tp.d)?`<span>Sumber: ${esc(tsRef(tp.d))}</span>`:''}<button type="button" class="lnk" data-tsopen="${tp.i}">Buka topik lengkap</button>`}</div></div>`});
+    cards.push({full:inTitle||bl[0].n===words.length,score:inTitle*10+phrase*5+bl[0].n,html:`<div class="q"><h5>${esc(ttl)} <small style="font-weight:400;color:var(--muted)">· ${esc(where)}</small></h5>${bl.slice(0,2).map(b=>tsBlockHtml(b.el)).join('')}<div class="src">${tp.ext?`<span>${T('Dari aplikasi Fluid AIO','From the Fluid AIO app')}</span><a class="lnk" href="${esc(tp.d.dataset.href)}">${T('Buka di aplikasi','Open in app')}</a>`:`${tsRef(tp.d)?`<span>${T('Sumber','Source')}: ${esc(tsRef(tp.d))}</span>`:''}<button type="button" class="lnk" data-tsopen="${tp.i}">${T('Buka topik lengkap','Open full topic')}</button>`}</div></div>`});
   });
   if(cards.some(c=>c.full))for(let k=cards.length-1;k>=0;k--)if(!cards[k].full)cards.splice(k,1);
   cards.sort((a,b)=>b.score-a.score);
-  h+='<h4 class="rh">Penjelasan terkait</h4>';
-  if(!cards.length)h+=`<p class="empty" style="padding:4px 0">${kam.length?'Tidak ada penjelasan lain yang memuat semua kata itu.':'Belum ada definisi atau penjelasan yang memuat semua kata itu. Coba istilah Inggris, atau lihat daftar halaman buku di bawah.'}</p>`;
+  h+=`<h4 class="rh">${T('Penjelasan terkait','Related explanations')}</h4>`;
+  if(!cards.length)h+=`<p class="empty" style="padding:4px 0">${kam.length?T('Tidak ada penjelasan lain yang memuat semua kata itu.','No other explanation contains all of those words.'):T('Belum ada definisi atau penjelasan yang memuat semua kata itu. Coba istilah Inggris, atau lihat daftar halaman buku di bawah.','No definition or explanation contains all of those words yet. Try another term, or see the list of book pages below.')}</p>`;
   else{
     const lim=TS.more?cards.length:6;
     h+=cards.slice(0,lim).map(c=>c.html).join('');
-    if(cards.length>lim)h+=`<div class="row-btn"><button type="button" class="btn ghost sm" data-tsmore="1">Tampilkan ${cards.length-lim} penjelasan lagi</button></div>`;
+    if(cards.length>lim)h+=`<div class="row-btn"><button type="button" class="btn ghost sm" data-tsmore="1">${T('Tampilkan','Show')} ${cards.length-lim} ${T('penjelasan lagi','more explanations')}</button></div>`;
   }
-  h+=`<details class="tsb" id="ts_bk"${TS.bkopen?' open':''}><summary>Halaman buku yang memuat kata ini</summary><div id="ts_bkout" style="padding-bottom:8px">${TS.bkopen?tsBooks(words):''}</div></details>`;
+  h+=`<details class="tsb" id="ts_bk"${TS.bkopen?' open':''}><summary>${T('Halaman buku yang memuat kata ini','Book pages containing this word')}</summary><div id="ts_bkout" style="padding-bottom:8px">${TS.bkopen?tsBooks(words):''}</div></details>`;
   out.innerHTML=h;tsMark(out,words);
   const bk=G('ts_bk');bk.addEventListener('toggle',()=>{TS.bkopen=bk.open;if(bk.open){tsLoad();G('ts_bkout').innerHTML=tsBooks(words)}});
 }
@@ -1590,12 +1592,28 @@ function tcSet(c){
   LS.set('faio.tcat',c);
 }
 tcSet(LS.get('faio.tcat','all'));
+/* bahasa: ikut pilihan di Fluid AIO (faio.lang); terjemahan dari teori-en.json */
+async function i18n(){
+  if(LANG!=='en')return;
+  document.documentElement.lang='en';document.title='Fluid AIO Theory';
+  let EN;try{EN=await fetch('teori-en.json').then(r=>{if(!r.ok)throw 0;return r.json()})}catch(e){return}
+  let miss=0;
+  $$(TSEL+', #ext details').forEach(d=>{const bk=d.closest('.blk'),k=(d.closest('#ext')?'ext':bk?bk.dataset.cat:'')+'|'+$('summary',d).textContent,h=EN.d[k];
+    if(!h){miss++;return}const tp=document.createElement('template');tp.innerHTML=h.trim();const n=tp.content.firstElementChild;if(n){n.removeAttribute('data-k');if(d.open)n.open=true;d.replaceWith(n)}});
+  $$('#app_top p, #app_top a, #p-teori > h2, #p-teori > p, #p-teori .blk > h3, #p-teori .blk > p, #p-teori .blk label, #t_cats button').forEach(el=>{const t=EN.ui[el.textContent.trim()];if(t!=null)el.innerHTML=t});
+  const q=G('ts_q');if(EN.ui[q.placeholder])q.placeholder=EN.ui[q.placeholder];
+  const c=G('t_cats');if(EN.ui[c.getAttribute('aria-label')])c.setAttribute('aria-label',EN.ui[c.getAttribute('aria-label')]);
+  if(miss){const p=document.createElement('p');p.className='note';p.id='t_partial';p.textContent=`English translation in progress: ${miss} of ${EN.total} sections are still shown in Indonesian.`;$('#p-teori .lead').after(p)}
+  if(q.value)tsRun();
+}
+i18n();
+addEventListener('storage',e=>{if(e.key==='faio.lang')location.reload()});
 G('ts_q').addEventListener('input',()=>{TS.more=false;clearTimeout(TS.timer);TS.timer=setTimeout(tsRun,180)});
 
 
 document.addEventListener('click',e=>{
   const t=e.target.closest('button');if(!t)return;
-  if(t.classList.contains('more-btn')){const l=t.nextElementSibling;if(l){l.hidden=!l.hidden;t.setAttribute('aria-expanded',String(!l.hidden));t.textContent=l.hidden?'Penjelasan lengkap':'Ringkas'}return}
+  if(t.classList.contains('more-btn')){const l=t.nextElementSibling;if(l){l.hidden=!l.hidden;t.setAttribute('aria-expanded',String(!l.hidden));t.textContent=l.hidden?T('Penjelasan lengkap','Full explanation'):T('Ringkas','Less')}return}
   if(t.dataset.tsmore){TS.more=true;tsRun()}
   else if(t.dataset.tcat){tcSet(t.dataset.tcat)}
   else if(t.dataset.tsopen!==undefined){const d=$$(TSEL)[+t.dataset.tsopen];if(d){const bk=d.closest('.blk');if(bk&&bk.hidden)tcSet('all');d.open=true;setTimeout(()=>d.scrollIntoView({block:'start'}),30)}}
