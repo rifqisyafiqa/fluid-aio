@@ -2,9 +2,9 @@
 
 Daftar buku, makalah, dan file yang pernah dikirim dan dipakai untuk menyusun Fluid AIO, terutama halaman **Teori**.
 
-Daftar ini dibuat ulang dari isi repo, yaitu dari indeks pencarian `teori-index*.json` dan kutipan di `teori.html` serta `index.html`. File aslinya (PDF dan Excel) **tidak ada di repo** dan tidak ada di sesi Claude Code mana pun. Menurut catatan di `teori.html`, file-file itu dilampirkan di sebuah **Project di claude.ai**.
+Daftar ini dibuat dari indeks pencarian `teori-index*.json`, kutipan di `teori.html` dan `index.html`, serta file yang dikirim lewat sesi Claude Code. File aslinya (PDF, EPUB, Excel) **tidak disimpan di repo**. Isi kamus Teori ditulis ulang dengan kata-kata sendiri; buku hanya dirujuk lewat nomor halaman di bagian *Pendalaman*.
 
-## Buku (12)
+## Buku (17)
 
 Dipakai sebagai bahan halaman Teori dan dapat dicari lewat kotak pencarian di halaman itu.
 
@@ -22,8 +22,15 @@ Dipakai sebagai bahan halaman Teori dan dapat dicari lewat kotak pencarian di ha
 | 10 | Advanced Well Completion Engineering, 3rd ed. (Wan Renpu, 2011) | 737 | 13 | `teori-index-4.json` |
 | 11 | Fluid Chemistry, Drilling and Completion (Wang, ed., 2021) | 484 | 12 | `teori-index-4.json` |
 | 12 | Applied Drilling Circulation Systems: Hydraulics, Calculations and Models (Guo & Liu, 2011) | 307 | 15 | `teori-index-4.json` |
+| 13 | Formulas and Calculations for Drilling, Production, and Workover (Lapeyrouse) | 234 | – | `teori-index-5.json` |
+| 14 | Oilwell Drilling Engineering (Rabia) | 302 | – | `teori-index-5.json` |
+| 15 | Drilling Fluid Engineering (Skalle) | 132 | – | `teori-index-5.json` |
+| 16 | Theory and Application of Drilling Fluid Hydraulics (Whittaker, EXLOG) | 210 | – | `teori-index-5.json` |
+| 17 | Drilling Fluid Hydraulics Manual (Hawker, Datalog, 2001) | 57 | – | `teori-index-5.json` |
 
-## Makalah (8)
+Dua file lain yang dikirim **tidak diindeks**: buku MWD (Chin, format EPUB tanpa nomor halaman) dan buku tentang human error (Kletz), karena di luar topik lumpur.
+
+## Makalah (9)
 
 Dirangkum di bagian **Mud cake: temuan dari makalah yang Anda lampirkan** di halaman Teori.
 
@@ -37,6 +44,7 @@ Dirangkum di bagian **Mud cake: temuan dari makalah yang Anda lampirkan** di hal
 | 6 | Li dkk., J. Pet. Sci. Eng. 208 (2022) | Sifat cake terhadap waktu dan jendela berat lumpur |
 | 7 | Lian dkk., Chem. Technol. Fuels Oils (2015) | Flush fluid oksidasi alkali untuk meluruhkan cake |
 | 8 | Koch, J. Pet. Technol. (1953), SPE 208-G | Hidrolika string, pemilihan nozzle dan liner pompa |
+| 9 | Magzoub dkk. | Filter cake pada formasi karbonat |
 
 ## File lain (2)
 
