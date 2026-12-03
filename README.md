@@ -51,3 +51,4 @@ Ganti file di branch `main`. GitHub Pages akan menerbitkannya dalam 1–2 menit.
 
 ## Masukan
 
+Saran, koreksi rumus, atau laporan bug silakan buka **[GitHub Issues](https://github.com/rifqisyafiqa/fluid-aio/issues/new)**. Tulis tab dan alat yang dipakai, angka yang dimasukkan, hasil yang muncul, dan hasil yang seharusnya. Tangkapan layar juga sangat membantu.
