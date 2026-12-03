@@ -299,6 +299,10 @@ body[data-mode="rumus"] .dock,body[data-mode="home"] .dock{display:none!importan
 .rxsearch input:focus{outline:none;border-color:var(--ink);box-shadow:0 0 0 3px var(--tag)}
 .rxrec,.rxg,.rxsib{margin-top:26px}
 .rxrec h3,.rxg h3,.rxsib h3{font-size:1.1rem;font-weight:600;margin:0 0 2px}
+.rxabbr{margin:0 0 14px;max-width:70ch;font-size:.88rem;border:1px solid var(--line,#ddd);border-radius:8px;padding:6px 10px}
+.rxabbr summary{cursor:pointer;font-weight:600}.rxabbr summary small{font-weight:400;color:var(--muted);margin-left:6px}
+.rxabbr dl{margin:6px 0 2px;display:grid;gap:4px}.rxabbr dl div{display:grid;grid-template-columns:minmax(4.5em,auto) 1fr;gap:8px}
+.rxabbr dt{font-weight:600;white-space:nowrap}.rxabbr dd{margin:0;color:var(--muted)}.rxabbr dd b{color:var(--fg,inherit);font-weight:500}
 .rxg .gd{color:var(--muted);font-size:.88rem;margin:0 0 8px;max-width:70ch}
 .rxlist{list-style:none;margin:8px 0 0;padding:0 16px;background:var(--surface);border:1px solid var(--hair);border-radius:12px}
 .rxlist li{border-bottom:1px solid var(--hair)}.rxlist li:last-child{border-bottom:0}
@@ -2429,6 +2433,62 @@ const RXK={
 };
 const RXNAT={m:{vol:'m³',dens:'SG',mass:'ton',flow:'L/min',len:'m',len2:'cm',vel:'m/min',wps:'g/L'},f:{vol:'bbl',dens:'ppg',mass:'lb',flow:'gpm',len:'ft',len2:'in',vel:'ft/min',wps:'ppm'}};
 const RXPRESET={f:{vol:'bbl',dens:'ppg',mass:'lb',flow:'gpm',len:'ft',len2:'in',vel:'ft/min',wps:'ppm'},m:{vol:'m³',dens:'SG',mass:'kg',flow:'L/min',len:'m',len2:'cm',vel:'m/min',wps:'g/L'}};
+/* ---------- singkatan di Rumus Excel ---------- */
+const RXABBR=[
+ ['MW','Mud Weight','berat jenis (densitas) lumpur'],
+ ['SG','Specific Gravity','berat jenis relatif terhadap air (air = 1,00)'],
+ ['WPS','Water Phase Salinity','kadar garam (CaCl₂) di fasa air oil mud, dalam ppm, mg/L, atau g/L'],
+ ['OWR','Oil/Water Ratio','perbandingan minyak dan air dari hasil retort, misalnya 80/20'],
+ ['OBM','Oil-Based Mud','lumpur dasar minyak (oil mud / SOBM)'],
+ ['WBM','Water-Based Mud','lumpur dasar air'],
+ ['AgNO₃','Perak nitrat','titran untuk uji klorida; 0,282 N atau 0,0282 N (N = normalitas)'],
+ ['CaCl₂','Kalsium klorida','garam utama di fasa air oil mud'],
+ ['NaCl','Natrium klorida','garam dapur'],
+ ['KCl','Kalium klorida','garam penghambat shale'],
+ ['NaOH','Natrium hidroksida','caustic soda, penaik pH'],
+ ['KOH','Kalium hidroksida','caustic potash, penaik pH'],
+ ['THTS','Total High-gravity and Total Solids','isian WS-2000 untuk memisahkan padatan berat dan ringan'],
+ ['WS-2000','Worksheet WS-2000','lembar hitung analisis padatan dan salinitas oil mud'],
+ ['HGS','High-Gravity Solids','padatan berat (barite atau hematite), % vol'],
+ ['LGS','Low-Gravity Solids','padatan ringan (drilled solids dan bentonite), % vol'],
+ ['ASG','Average Specific Gravity','SG rata-rata padatan di lumpur'],
+ ['OM','Oil Mud','dipakai pada "CaCl₂ OM": kadar CaCl₂ per barrel oil mud'],
+ ['SCE','Solids Control Efficiency','persen drilled solids yang terbuang oleh alat solids control'],
+ ['PV','Plastic Viscosity','viskositas plastik, cP (dial 600 − dial 300)'],
+ ['YP','Yield Point','yield point, lb/100 ft² (dial 300 − PV)'],
+ ['ECD','Equivalent Circulating Density','berat lumpur efektif saat sirkulasi (MW + rugi tekanan annulus)'],
+ ['EDC','Equivalent Density Change','kenaikan densitas setara karena cutting atau rugi tekanan'],
+ ['CTE','Cutting Transport Efficiency','efisiensi pengangkatan cutting: (v annulus − v slip) ÷ v annulus'],
+ ['N Re','Bilangan Reynolds','penentu aliran laminar atau turbulen'],
+ ['n','Indeks power law','indeks perilaku aliran (flow behavior index)'],
+ ['Dial','Pembacaan viskometer','pembacaan Fann pada 600, 300, 100, atau 3 rpm'],
+ ['rpm','Revolutions per minute','putaran per menit'],
+ ['DP','Drill Pipe','pipa bor'],
+ ['DC','Drill Collar','pipa pemberat'],
+ ['Dh','Hole Diameter','diameter lubang atau ID casing'],
+ ['OD','Outside Diameter','diameter luar pipa'],
+ ['ID','Inside Diameter','diameter dalam'],
+ ['V1','Volume awal',''],['V2','Volume akhir',''],
+ ['% vol','Persen volume','bagian volume dari total lumpur'],
+ ['ppb','Pounds per barrel','lb bahan per bbl lumpur'],
+ ['ppm','Parts per million','bagian per sejuta (mg/kg)'],
+ ['ppg','Pounds per gallon','lb per galon, satuan berat lumpur'],
+ ['bbl','Barrel','1 bbl = 42 gal = 0,159 m³'],
+ ['gal','Galon (US)','1 gal = 3,785 L'],
+ ['gpm','Gallons per minute','galon per menit'],
+ ['bpm','Barrels per minute','barrel per menit'],
+ ['lb/ft³','Pounds per cubic foot','1 ppg = 7,48 lb/ft³'],
+ ['mg/L','Milligram per liter',''],['g/L','Gram per liter',''],
+ ['lb','Pound','1 lb = 0,4536 kg'],
+ ['ft','Feet','1 ft = 0,3048 m'],['in','Inch','1 in = 2,54 cm'],
+ ['sak 100 lb','Satu sak 100 pound','sekitar 45,4 kg']
+];
+function rxAbbrFind(txt){const re=k=>new RegExp('(^|[^A-Za-z0-9])'+k.replace(/[.*+?^${}()|[\]\\\/]/g,'\\$&')+'(?![A-Za-z0-9])');
+  return RXABBR.filter(a=>a[0].length>1?re(a[0]).test(txt):re(a[0]+' ').test(txt+' ')&&/\bn\b/.test(txt.replace(/<[^>]*>/g,'')))}
+function rxAbbrText(c){const kinds=new Set([].concat(c.inp||[],c.out||[]).map(x=>x[2]));
+  return [c.t,c.d,c.note||''].concat((c.inp||[]).map(i=>i[1]),(c.out||[]).map(o=>o[1]+' '+(o[4]||''))).join(' ')+' '+[...kinds].filter(k=>RXK[k]).map(k=>RXPREF[k]).join(' ')}
+function rxAbbrHtml(list,cls){if(!list.length)return'';
+  return `<details class="rxabbr"${cls?' open':''}><summary>Singkatan <small>${list.map(a=>esc(a[0])).join(', ')}</small></summary><dl>${list.map(a=>`<div><dt>${esc(a[0])}</dt><dd><b>${esc(a[1])}</b>${a[2]?': '+esc(a[2]):''}</dd></div>`).join('')}</dl></details>`}
 const sgb=w=>0.99707+0.007923e-4*w+4.964e-13*w*w;
 function rxToC(x,k,u){if(!(typeof x==='number'&&isFinite(x)))return NaN;if(!RXK[k])return x;
   if(k==='wps'&&u!=='ppm'){const mgl=u==='g/L'?x*1000:x;let w=mgl;for(let i=0;i<30;i++)w=mgl/sgb(w);return w}
@@ -2479,7 +2539,7 @@ function rxRenderList(){const p=G('p-rumus');if(!p)return;
   <details class="rxunits"><summary><span>Satuan bawaan</span> <small id="rx_usum"></small></summary><div class="rxpre"><button type="button" class="btn ghost sm" data-rxpre="f">Lapangan: bbl, ppg, lb, gpm, ft</button><button type="button" class="btn ghost sm" data-rxpre="m">Metrik: m³, SG, kg, L/min, m</button></div>
    <div class="grid">${['vol','dens','mass','flow','len','len2','vel','wps'].map(k=>`<div class="f"><label for="rx_pref_${k}">${RXK[k].l}</label><select id="rx_pref_${k}" data-rxpref="${k}">${Object.keys(RXK[k].u).map(o=>`<option value="${o}"${o===RXPREF[k]?' selected':''}>${o}</option>`).join('')}</select></div>`).join('')}</div>
    <p class="hint">Dipakai di semua hitungan. Satuan juga bisa diganti langsung di tiap kolom; angka yang sudah diisi ikut dikonversi.</p></details>
-  ${RXG.map(g=>`<section class="rxg" data-g="${g[0]}"><h3>${g[1]}</h3><p class="gd">${g[2]}</p><ul class="rxlist">${RX.filter(c=>c.g===g[0]).map(rxRow).join('')}</ul></section>`).join('')}
+  ${RXG.map(g=>`<section class="rxg" data-g="${g[0]}"><h3>${g[1]}</h3><p class="gd">${g[2]}</p>${rxAbbrHtml(rxAbbrFind(g[1]+' '+g[2]+' '+RX.filter(c=>c.g===g[0]).map(c=>c.t+' '+c.d).join(' ')))}<ul class="rxlist">${RX.filter(c=>c.g===g[0]).map(rxRow).join('')}</ul></section>`).join('')}
   <p class="rxnone hide" id="rx_none">Tidak ada hitungan yang cocok. Coba kata lain, misalnya "barite" atau "WPS".</p>`;
   G('rx_usum').textContent=[RXPREF.vol,RXPREF.dens,RXPREF.mass,RXPREF.flow,RXPREF.len].join(', ');
   try{if(LANG==='en')applyLang()}catch(e){}}
@@ -2491,7 +2551,7 @@ function rxOpen(id){const c=rxById(id),p=G('p-rxcalc');if(!c||!p)return false;RX
   RXREC=[id].concat(RXREC.filter(x=>x!==id)).slice(0,6);rxSave();
   const g=RXG.find(x=>x[0]===c.g),sib=RX.filter(x=>x.g===c.g&&x.id!==c.id);
   p.innerHTML=`<a class="rxback" href="#rumus"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Semua rumus</span></a>
-  <div class="rxtitle"><p class="rxgrp">${g[1]}</p><h2>${c.t}</h2><div class="phstar">${favBtn('rx:'+c.id,1)}</div><p class="rxd">${c.d}</p></div>
+  <div class="rxtitle"><p class="rxgrp">${g[1]}</p><h2>${c.t}</h2><div class="phstar">${favBtn('rx:'+c.id,1)}</div><p class="rxd">${c.d}</p>${rxAbbrHtml(rxAbbrFind(rxAbbrText(c)),"open")}</div>
   <div class="rxwork"><div class="blk rxin"><h3 class="rxh3">Data lapangan</h3><div id="rxf"></div>
    <div class="row-btn">${rxHasEx(c)?`<button type="button" class="btn ghost sm" data-rxex="${c.id}">Isi contoh Excel</button>`:''}<button type="button" class="btn ghost sm" data-rxclr="${c.id}">Kosongkan</button></div></div>
    <div class="rxout"><div class="blk"><h3 class="rxh3">Hasil</h3><div id="rxo"></div><div class="row-btn"><button type="button" class="btn sm" data-rxcopy="${c.id}">Salin hasil</button><span class="rxcopied hide" id="rx_copied" role="status">Tersalin. Tinggal tempel di laporan atau chat.</span></div></div></div></div>
