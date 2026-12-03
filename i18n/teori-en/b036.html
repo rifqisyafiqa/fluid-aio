@@ -4,84 +4,96 @@
 <x-ui k="Sudut pandang mud engineer: apa yang dibaca dari lumpur, pill apa yang disiapkan, dan kapan harus berhenti mengubah lumpur. Prosedur tanggap darurat ringkas ada di tab Hazard.">The mud engineer's view: what to read from the mud, which pills to prepare, and when to stop changing the mud. Short emergency response procedures are in the Hazard tab.</x-ui>
 <x-ui k="Pekerjaan harian mud engineer: uji, laporan, rencana treatment, perhitungan pemberat, pill, penyemenan, biaya, dan keselamatan.">The mud engineer's daily work: testing, reporting, treatment plans, weighting calculations, pills, cementing, cost, and safety.</x-ui>
 <details data-k="masalah|Strategi lost circulation: dari seepage sampai total"><summary>Lost circulation strategy: from seepage to total</summary><div class="body">
-<p>The first step is always the same: establish what is being lost, where to, and why. A pill that works on sand pores will not hold an open fracture, and a fracture pill can plug the nozzles if its size is not checked.</p>
+<p>First step: establish what is being lost, where to, and why. M-I classifies losses as in the table below; each class has different options.</p>
 <div class="tw"><table>
-<tr><th>Severity</th><th>Most likely cause</th><th>Options on the mud side</th></tr>
-<tr><td>Seepage (below about 10 bbl/hr)</td><td>Large pores, loose sand, micro-fractures</td><td>Fine to medium LCM in the active system (sized carbonate, fine fibre, graphite); lower ECD; temporarily coarser shaker screens or a controlled bypass so the LCM is not discarded</td></tr>
-<tr><td>Partial</td><td>Induced fracture or narrow natural fracture</td><td>Blended LCM pill at 30–80 lb/bbl with a broad size distribution; pull into casing and wait if an induced fracture is suspected</td></tr>
-<tr><td>Total</td><td>Wide fractures, caverns, vugs</td><td>Coarse LCM pill, high fluid loss squeeze, cross-linked polymer pill, gunk squeeze, or cement; consider drilling blind / mud cap if the zone cannot be sealed</td></tr>
+<tr><th>Class (M-I)</th><th>Range</th><th>Options on the mud side</th></tr>
+<tr><td>Seepage</td><td>1–10 bbl/hr</td><td>Fine LCM in the active system, e.g. for OBM: 2–6 lb/bbl fine fibre, 2–5 lb/bbl CaCO₃, 1–10 lb/bbl fine NUT PLUG</td></tr>
+<tr><td>Partial</td><td>10–500 bbl/hr</td><td>LCM slug/pill; pull the pipe above the zone and wait</td></tr>
+<tr><td>Complete</td><td>Fluid level drops 200–500 ft</td><td>LCM pill, high fluid loss squeeze, soft plug</td></tr>
+<tr><td>Severe complete</td><td>Fluid level 500–1,000 ft or more</td><td>Cement, DOB/DOBC plug, or drilling blind / aerated mud if the zone cannot be sealed</td></tr>
 </table></div>
-<p><b>Choosing LCM size.</b> For pores, use the bridging rules (Abrams, ideal packing; see the Glossary). For fractures, the fracture width governs: the largest particles in the blend should be about as wide as, or slightly wider than, the fracture, with smaller particles filling the gaps. A granular + fibre + flake blend is more reliable than a single type.</p>
-<p><b>Before pumping:</b> check the maximum size allowed through the MWD, motor, and nozzles (ask the vendors for limits); if in doubt, pump through open-ended pipe or a bypass sub. Calculate the pill volume (loss zone plus excess) and the placement strokes.</p>
-<p><b>After the losses stop:</b> raise the pump rate in steps, watch pit volume at each step, and keep a background LCM concentration while the zone is still open. Record loss rate against pump rate; that is the data you will need if losses return.</p>
-<p><b>Common mistakes:</b> cutting mud weight straight away without checking whether another zone in the same hole needs that weight; adding a lot of viscosity so that ECD actually rises; or mistaking ballooning for losses and pumping LCM again and again.</p>
-<p class="ref"><b>Further reading:</b> M-I ch. 14 (PDF p. 425–451); Amoco ch. 11 (PDF p. 377–412); Caenn ch. 9 (PDF p. 387–473); Moore ch. 3 (PDF p. 72–99).</p>
+<p><b>The first technique is always:</b> pull the pipe to a safe place (above the zone) and wait about 4–8 hours. Induced fractures often close by themselves once the pressure is released.</p>
+<p><b>LCM blend and concentration (M-I):</b></p>
+<ul>
+<li>A recommended blend is roughly 3–6 parts granular : 2 parts fibrous : 1 part flake.</li>
+<li>In the active system or in a high fluid loss slurry there is no added benefit above 15–20 lb/bbl. A slug can go up to about 30 lb/bbl.</li>
+<li>If it does not work, increase the particle <b>size</b>, not the concentration; above 20–30 lb/bbl there is no improvement.</li>
+<li>Bridging materials handle fractures up to about 1/8–1/4 in. Fractures from about 1/3 in up to 1 ft need cement or a similar plug.</li>
+<li>Large LCM concentrations in the whole system are not recommended because they raise ECD.</li>
+</ul>
+<p><b>Before pumping:</b> pump through open-ended pipe if possible, and check the size limits of the nozzles, MWD, and motor. In the reservoir use acid-soluble materials.</p>
+<p><b>WBM and OBM differ:</b> fractures in shale drilled with WBM tend to heal themselves; fractures in OBM do not, propagate easily, and reopen at a lower pressure. Prevention (low ECD and surge) therefore matters more with OBM.</p>
+<p><b>Common mistakes:</b> taking ballooning for losses and pumping LCM again and again, or adding a lot of viscosity so that ECD goes up instead.</p>
+<p class="ref"><b>Further reading:</b> M-I ch. 14 (PDF p. 433–451, especially 433, 436–439, 443, 447–448); Amoco ch. 11 (PDF p. 377–412); Caenn ch. 9 (PDF p. 387–473); Moore ch. 3 (PDF p. 72–99).</p>
 </div></details>
 <details data-k="masalah|Wellbore strengthening: menaikkan batas rekah lubang"><summary>Wellbore strengthening: raising the hole's fracture limit</summary><div class="body">
-<p>The idea: if small fractures in the borehole wall are plugged close to their mouth straight away, the surrounding rock is squeezed harder (the circumferential or hoop stress rises), so the hole can hold slightly more pressure than its original fracture limit. The concept is often called a stress cage.</p>
+<p>The concept (Bridges and Robinson): the hoop stress around the hole can be raised if small fractures are propped open by large solids. The hole is "strengthened", or a <i>stress cage</i> forms, so a higher pressure is needed to open the fracture again. For this the mud must carry large particles, usually calcium carbonate or limestone.</p>
 <ul>
-<li>Materials: a blend of sized calcium carbonate and resilient graphite; graphite stays tight as pressure cycles.</li>
-<li>Size: chosen from the estimated width of fractures that could form at working pressure; the stiffer the rock and the larger the excess ECD, the wider the fracture.</li>
-<li>Concentration must be maintained while drilling the zone. Fine shaker screens discard the coarse particles; measure the PSD of the active mud regularly and replace what is lost.</li>
-<li>Most effective when mud filtrate is low, because the plugged fracture must be "isolated" from wellbore pressure.</li>
-<li>It does not change the pore pressure or the natural stresses of the formation; the gain is limited, and results in one well do not guarantee the same in another.</li>
+<li><b>Basis in M-I:</b> 15–30 lb/bbl of medium/coarse NUT PLUG, G-SEAL, or extra-coarse CaCO₃ can limit fracture growth in weak sandstones (fracture tip screen-out).</li>
+<li><b>Materials tested by Ezeakacha et al.:</b> calcium carbonate (fine, medium, coarse) with a little graphite, in OBM and WBM. They stress the role of the blend's PSD and of the mud cake formed at the pore wall.</li>
+<li><b>Keeping the particles in the system:</b> fine shaker screens discard the large particles. Bridges and Robinson mention triple deck shakers so the strengthening particles can be returned to the system while cuttings are discarded.</li>
+<li><b>Mechanics:</b> hoop stress is highest at the hole wall and falls off into the formation, reaching only a few hole diameters (Caenn).</li>
 </ul>
-<p>In depleted reservoirs, wellbore strengthening often makes the difference between being able or unable to drill with the mud weight the overlying shale needs.</p>
-<p class="ref"><b>Further reading:</b> M-I ch. 14 (PDF p. 425–451); Ezeakacha, Salehi &amp; Hayatdavoudi paper (calcium carbonate and graphite); Caenn ch. 8 (PDF p. 330–386).</p>
+<p>The library does not give a formula for particle size from fracture width. Size and concentration follow the programme and laboratory tests.</p>
+<p class="ref"><b>Further reading:</b> Bridges and Robinson (PDF p. 402–403); M-I ch. 14 (PDF p. 439); Ezeakacha, Salehi &amp; Hayatdavoudi (PDF p. 1–8); Caenn ch. 8 (PDF p. 341).</p>
 </div></details>
-<details data-k="masalah|Loss, ballooning, atau kick: cara membedakan"><summary>Losses, ballooning, or kick: telling them apart</summary><div class="body">
-<p>Ballooning (wellbore breathing) happens when micro-fractures in the borehole wall open at high ECD, take a little mud, then close and give it back when the pumps are off. It looks like losses with the pumps on and like a kick with the pumps off, so it is easy to mishandle.</p>
+<details data-k="masalah|Loss, ballooning, atau kick: cara membedakan"><summary>Losses, ballooning, or a kick: telling them apart</summary><div class="body">
+<p>M-I calls ballooning a controversial phenomenon: mud seems to be lost while circulating and comes back when the pump is off. The cause may be fractures that open and close, or plastic deformation of the hole wall. It looks like losses with the pump on and like a kick with the pump off.</p>
 <div class="tw"><table>
-<tr><th>Symptom</th><th>Ballooning</th><th>Kick</th></tr>
-<tr><td>Pumps on</td><td>Returns slightly reduced, pit volume drops</td><td>Returns increase, pit gain</td></tr>
-<tr><td>Pumps off</td><td>Well flows back, flow rate keeps decreasing</td><td>Well flows at a steady or rising rate</td></tr>
-<tr><td>Volume returned</td><td>About equal to what was lost</td><td>More than was lost</td></tr>
-<tr><td>Returned mud</td><td>Normal weight, perhaps a little gas</td><td>Gas-cut, formation water (chloride changes), or oil</td></tr>
-<tr><td>Pressure after shut-in</td><td>May rise a little, then fall when partly bled off</td><td>Stable or rising</td></tr>
+<tr><th>Observation</th><th>What to consider</th></tr>
+<tr><td>Returns drop with the pump on</td><td>Losses, or ballooning if the volume comes back when the pump is off</td></tr>
+<tr><td>Well flows with the pump off</td><td>A kick until proven otherwise; flow check</td></tr>
+<tr><td>Pit gain or more flow</td><td>M-I: the flow sensor and the PVT are the first two kick indicators; stop drilling and flow check</td></tr>
+<tr><td>Returns gas-cut, chloride changes</td><td>Formation fluid is entering</td></tr>
 </table></div>
-<p><b>Fingerprinting:</b> record the flowback profile (volume against time) at every connection while the well is behaving normally. A deviation from that profile is easier to spot than a single number.</p>
-<p><b>Why it matters:</b> raising mud weight because ballooning was taken for a kick increases ECD and makes the losses worse. Taking a kick for ballooning is dangerous. If in doubt, treat it as a kick and follow the well control procedure; the well site supervisor makes the decision.</p>
-<p class="ref"><b>Further reading:</b> M-I ch. 14 (PDF p. 425–451) and ch. 18 (PDF p. 522–583); Moore ch. 14 (PDF p. 519–567).</p>
+<p><b>M-I's advice:</b> handle it as a well control problem. Taking a kick for ballooning is dangerous; on the other hand, raising the mud weight because ballooning is taken for a kick can make the losses worse. The decision belongs to the wellsite supervisor.</p>
+<p class="ref"><b>Further reading:</b> M-I ch. 16 (PDF p. 493) and ch. 18 (PDF p. 530–531); Moore ch. 13 (PDF p. 486).</p>
 </div></details>
 <details data-k="masalah|Pill untuk loss berat: squeeze, cross-linked, gunk, semen"><summary>Pills for severe losses: squeeze, cross-linked, gunk, cement</summary><div class="body">
 <div class="tw"><table>
-<tr><th>Pill</th><th>How it works</th><th>Notes</th></tr>
-<tr><td>High fluid loss squeeze (diatomaceous earth, fibre, lime)</td><td>Liquid is lost quickly to the formation, leaving a solid plug in the fracture</td><td>Pumped to the zone, then squeezed with low pressure in stages; suits WBM and OBM with the right recipe</td></tr>
-<tr><td>Cross-linked polymer pill</td><td>The polymer forms a stiff gel after a set time or with temperature</td><td>Crosslink time must exceed placement time; test at bottomhole temperature</td></tr>
-<tr><td>Gunk squeeze (bentonite in oil/diesel)</td><td>When it meets water in the loss zone, the bentonite swells suddenly into a stiff mass</td><td>Must be kept apart from water-base mud by an oil spacer until it reaches the zone; risk of plugging the string if it mixes too early</td></tr>
-<tr><td>Reverse gunk (organophilic clay in water)</td><td>The opposite of gunk, for OBM: thickens on contact with oil</td><td>Same principle: keep it separate until the zone</td></tr>
-<tr><td>Cement or thixotropic cement</td><td>Permanent plug</td><td>Last resort for total losses that do not respond to LCM; needs waiting time and drilling out</td></tr>
+<tr><th>Pill (M-I)</th><th>Core recipe</th><th>Notes</th></tr>
+<tr><td>High fluid loss squeeze</td><td>About 50 lb/bbl diatomaceous earth (Diaseal M: diatomaceous earth, lime, paper) plus 10–30 lb/bbl LCM</td><td>For seepage, squeeze at about 50 psi maximum; M-I gives a table of squeeze pressure by depth</td></tr>
+<tr><td>Cross-linked polymer pill</td><td>Cross-linked polymer; without retarder it sets at about 115 °F in about 60 minutes</td><td>Salt slows the crosslink; cannot be used with calcium brines; a pilot test is required</td></tr>
+<tr><td>DOB soft plug (diesel-oil-bentonite)</td><td>About 4 sacks of bentonite per bbl of diesel, mixed 1:1 with mud in the hole</td><td>For induced fractures. Caenn: mixes that never set hard form a "breathing seal" that deforms under a surge</td></tr>
+<tr><td>DOBC (diesel-oil-bentonite-cement)</td><td>About 11.5 ppg; 1.39 bbl per bbl of diesel; slurry : mud 2:1</td><td>A harder plug than DOB</td></tr>
+<tr><td>Gunk for OBM</td><td>250 lb/bbl organophilic clay (VG-69) and 0.5 lb/bbl XCD in water; 2:1 with mud</td><td>Thickens when it meets oil; M-I calls 200–250 lb/bbl VG-69 per bbl of water a "reverse gunk"</td></tr>
+<tr><td>Cement</td><td>Neat 15.6 ppg; bentonite cement 14.5–15.0 ppg; gilsonite 25–100 lb/sk</td><td>Large fractures and caverns; balanced plug; wait on cement (WOC) at least 8 hours</td></tr>
 </table></div>
-<p>For every pill: mix to the calculated volume and density, record mixing time, and make sure tanks and pump lines are cleaned of pill residue afterwards. Exact recipes and concentrations follow the product data sheets and the well programme.</p>
-<p class="ref"><b>Further reading:</b> M-I ch. 14 (PDF p. 425–451); Amoco ch. 11 (PDF p. 377–412); Fink ch. 8 (PDF p. 419–443) for gelling agents.</p>
+<p>For very severe losses that cannot be sealed, M-I mentions drilling blind or aerated mud.</p>
+<p>For every pill: calculate volume and density, record the mixing time, and clean the tanks and pump lines afterwards. Exact concentrations follow the product data sheet and the well programme.</p>
+<p class="ref"><b>Further reading:</b> M-I ch. 14 (PDF p. 441–447 and 450) and ch. 11 (PDF p. 365); Caenn ch. 9 (PDF p. 433); Amoco ch. 11 (PDF p. 377–412).</p>
 </div></details>
 <details data-k="masalah|Stuck pipe: peran lumpur sebelum dan sesudah terjepit"><summary>Stuck pipe: the mud's role before and after sticking</summary><div class="body">
-<p>Most stuck pipe events can be linked to the mud: thick cake (differential), dirty hole (pack-off), uninhibited shale (tight or collapsing hole), or a mud weight outside the stability window.</p>
-<p><b>Mud indicators to watch</b>, especially before drilling through low-pressure permeable zones:</p>
+<p>Many stuck pipe events are tied to the mud: a thick cake across permeable zones (differential), a dirty hole (pack-off), uninhibited shale, or moving salt.</p>
+<p><b>Warning signs</b> before drilling through a low-pressure permeable zone: filtrate and solids rising (thicker cake), fewer cuttings at the shaker than the drilling rate implies, overpull and torque rising on successive trips.</p>
+<p><b>Differential sticking according to M-I:</b></p>
 <ul>
-<li>LGS and MBT rising; HTHP filtrate rising; cake thicker than 2/32 in.</li>
-<li>Fewer cuttings at the shaker than the drilling rate suggests; angular cavings (underbalance) or platy cavings (natural fractures).</li>
-<li>Overpull and torque increasing on successive trips.</li>
+<li>Jar down with torque immediately.</li>
+<li>Spot a spotting fluid from the bit to the free point, with 50–200 % extra volume. Example M-I product: PIPE-LAX at about 1 gal per bbl of oil.</li>
+<li>The spotting fluid is weighted <b>the same</b> as the mud so it does not migrate.</li>
+<li>While soaking, pump 1–2 bbl periodically, and leave at least about 25 bbl inside the pipe.</li>
+<li>Lowering the differential pressure by spotting diesel above the stuck point is also listed as an option.</li>
 </ul>
-<p><b>Pills once stuck</b> (by mechanism):</p>
+<p><b>Other mechanisms:</b></p>
 <ul>
-<li>Differential: spotting fluid to break up the cake and reduce contact area; the sooner the better. Consider lowering mud weight if safe.</li>
-<li>Squeezing salt: fresh water pill to dissolve salt around the string.</li>
-<li>Carbonate or cement around the string: acid pill (by the responsible party, with corrosion inhibitor).</li>
+<li>Moving salt: a freshwater pill to dissolve the salt around the string.</li>
+<li>Carbonate formations: an HCl pill with corrosion inhibitor; CO₂ is generated, so circulate it out through the choke.</li>
 <li>Pack-off: circulation and pipe movement matter more than a pill.</li>
 </ul>
-<p>Make the pill slightly heavier than the mud so it stays in place, leave a reserve inside the string, and pump small volumes during the soak.</p>
-<p class="ref"><b>Further reading:</b> M-I ch. 15 (PDF p. 452–478); Amoco ch. 11 (PDF p. 377–412); Caenn ch. 9 (PDF p. 387–473).</p>
+<p class="ref"><b>Further reading:</b> M-I ch. 15 (PDF p. 452–478, especially 462–470 and 476); Amoco ch. 11 (PDF p. 377–412); Caenn ch. 9 (PDF p. 387–473).</p>
 </div></details>
-<details data-k="masalah|Gas di lumpur: gas-cut, kelarutan di OBM, dan riser"><summary>Gas in mud: gas cut, solubility in OBM, and the riser</summary><div class="body">
-<p>Gas is almost insoluble in WBM, so gas entering shows up quickly as pit gain and light mud at surface. In OBM and SBM, gas dissolves in the base oil, especially at high pressure. As a result:</p>
+<details data-k="masalah|Gas di lumpur: gas-cut, kelarutan di OBM, dan riser"><summary>Gas in the mud: gas-cut, solubility in OBM, and the riser</summary><div class="body">
+<p><b>OBM and SBM:</b> according to M-I, base oils dissolve large amounts of methane, CO₂, and H₂S. As a result:</p>
 <ul>
-<li>The pit gain from a gas kick in OBM can be much smaller than the actual gas volume.</li>
-<li>Gas stays in solution until the pressure falls below its bubble point, often high in the hole or in the riser, and then breaks out quickly. Flow checks in OBM need to be longer and more careful.</li>
-<li>Gas-cut mud at surface does not always mean formation pressure exceeds hydrostatic; gas from drilled cuttings (drilled gas) also lightens flowline mud. The resulting loss of hydrostatic is usually small, because the gas expands only near surface.</li>
+<li>Kick detection and well control are harder, because dissolved gas does not show as a pit gain.</li>
+<li>The gas only comes out of solution as the pressure falls while the mud rises up the annulus; most of the expansion happens in roughly the last 1,000 ft below surface.</li>
+<li>Watch the pit levels very closely; M-I mentions being able to detect kicks down to about 5 bbl.</li>
+<li>Gas stripping of barite: liquefied gas downhole dissolves in the oil phase, thins the mud, weakens the gels, and barite can settle. Signs: settling in one part of the hole, the well flowing slightly, and gas-cut mud on circulating.</li>
 </ul>
-<p><b>The mud engineer's job:</b> weigh mud with a pressurised mud balance when gas is present, log background, connection, and trip gas with the mud logger, make sure the degasser is working before mud returns to the active tank, and report trends, not just peaks.</p>
-<p class="ref"><b>Further reading:</b> M-I ch. 18 (PDF p. 522–583) and ch. 22A (PDF p. 688–697); Bridges and Robinson ch. 18 (PDF p. 422–431).</p>
+<p><b>Gas-cut mud (M-I):</b> the drop in mud weight from entrained gas, measured at the flowline. Degassing equipment and surface retention time normally remove that gas. A continued drop in mud weight from gas points to rising gas content in the formations and possibly rising pore pressure.</p>
+<p><b>Types of gas (M-I):</b> background gas, connection gas (from swab while making a connection), and trip gas. Connection gas that keeps increasing from one connection to the next shows pore pressure approaching the hydrostatic pressure.</p>
+<p>Weigh the mud with a pressurised mud balance when gas is present, and report trends together with the mud logger.</p>
+<p class="ref"><b>Further reading:</b> M-I ch. 11 (PDF p. 359–360) and ch. 18 (PDF p. 533–534); Bridges and Robinson ch. 18 (PDF p. 422–431).</p>
 </div></details>
 <details data-k="operasi|Merancang program lumpur per seksi lubang"><summary>Designing a mud programme by hole section</summary><div class="body">
 <p>A mud programme is the written answer to: for each section, which mud, what weight, which properties to hold, and what the plan is if problems occur.</p>
@@ -108,7 +120,7 @@
 <ol>
 <li><b>Take the sample</b> from the flowline (before the shakers) for the properties of mud leaving the hole, and from the suction for mud going in. Record time, depth, and temperature.</li>
 <li><b>Mud weight and funnel viscosity</b> immediately, before gas escapes or the mud cools.</li>
-<li><b>Rheology</b> at the programme's standard temperature (often 120 °F, or 150 °F for OBM). Comparing rheology measured at different temperatures is misleading.</li>
+<li><b>Rheology</b> at the same temperature every time; the M-I procedure heats or cools the sample to 120 °F. Comparing rheology measured at different temperatures is misleading.</li>
 <li><b>API filtrate</b> (and HTHP when required), then filtrate chemistry: pH, Pf/Mf, chloride, hardness, K⁺.</li>
 <li><b>Retort, sand content, MBT</b> for solids.</li>
 <li>OBM: ES, whole-mud alkalinity, whole-mud chloride, then calculate OWR and water phase salinity.</li>
@@ -122,7 +134,7 @@
 <li>Filtrate contaminated with mud through a torn filter paper.</li>
 </ul>
 <p>Step-by-step test procedures are in the Mud testing tab.</p>
-<p class="ref"><b>Further reading:</b> M-I ch. 3 (PDF p. 31–95); Amoco ch. 3 (PDF p. 81–164); Baker Hughes ch. 1 (PDF p. 16–99).</p>
+<p class="ref"><b>Further reading:</b> M-I ch. 3 (PDF p. 31–95, rheology p. 36); Amoco ch. 3 (PDF p. 81–164); Baker Hughes ch. 1 (PDF p. 16–99).</p>
 </div></details>
 <details data-k="operasi|Membaca mud report dan menyusun treatment"><summary>Reading the mud report and planning treatment</summary><div class="body">
 <p>A mud report is more than a record. Compare each number with the programme and with the previous value, find the cause, then write a treatment that addresses that cause, not the symptom.</p>
@@ -141,25 +153,26 @@
 <p class="ref"><b>Further reading:</b> M-I ch. 4C (PDF p. 148–168) and ch. 9 (PDF p. 270–313); Baker Hughes ch. 2 (PDF p. 100–215).</p>
 </div></details>
 <details data-k="operasi|Weight-up, dilusi, dan mencampur dua lumpur"><summary>Weight-up, dilution, and blending two muds</summary><div class="body">
-<p>All the formulas below come from a mass and volume balance: final mud mass = sum of component masses, final volume = sum of component volumes (assuming no shrinkage).</p>
+<p>The formulas below come from mass and volume balances, and match those in M-I, Lapeyrouse, and Amoco.</p>
 <div class="tw"><table>
-<tr><th>Goal</th><th>Formula (field units)</th></tr>
-<tr><td>Barite (SG 4.2) to raise weight W₁ → W₂</td><td>lb barite per bbl of starting mud = 1470 × (W₂ − W₁) ÷ (35 − W₂)</td></tr>
-<tr><td>Volume increase from barite</td><td>bbl per bbl of starting mud = (W₂ − W₁) ÷ (35 − W₂)</td></tr>
-<tr><td>Hematite (SG about 4.8)</td><td>lb per bbl = 1680 × (W₂ − W₁) ÷ (40 − W₂)</td></tr>
-<tr><td>Calcium carbonate (SG 2.7)</td><td>lb per bbl = 945 × (W₂ − W₁) ÷ (22.5 − W₂)</td></tr>
-<tr><td>Water to reduce weight</td><td>bbl water = V₁ × (W₁ − W₂) ÷ (W₂ − 8.33)</td></tr>
+<tr><th>Purpose</th><th>Formula (field units)</th></tr>
+<tr><td>Barite (SG 4.2) to raise the weight W₁ → W₂</td><td>lb barite per bbl of starting mud = 1,470 × (W₂ − W₁) ÷ (35 − W₂)</td></tr>
+<tr><td>Volume increase from barite</td><td>bbl per bbl of starting mud = (W₂ − W₁) ÷ (35 − W₂); M-I: each sack of barite adds about 1/14.7 bbl</td></tr>
+<tr><td>Hematite</td><td>SG 5.0 (M-I, Baker Hughes): lb per bbl = 1,750 × (W₂ − W₁) ÷ (41.7 − W₂). Lapeyrouse uses SG 4.8: sacks per 100 bbl = 1,680 × (W₂ − W₁) ÷ (40 − W₂). Use the SG of the hematite actually supplied.</td></tr>
+<tr><td>Calcium carbonate (SG 2.7)</td><td>lb per bbl = 945 × (W₂ − W₁) ÷ (22.5 − W₂); Lapeyrouse: practical up to about 14.0 ppg</td></tr>
+<tr><td>M-I general formula</td><td>lb per bbl = ρ<sub>material</sub> (ppg) × 42 × (W₂ − W₁) ÷ (ρ<sub>material</sub> − W₂)</td></tr>
+<tr><td>Water to lower the weight</td><td>bbl water = V₁ × (W₁ − W₂) ÷ (W₂ − 8.33)</td></tr>
 <tr><td>Blending two muds</td><td>V₁W₁ + V₂W₂ = (V₁ + V₂) × W<sub>final</sub></td></tr>
 </table></div>
-<p>W in ppg, V in bbl. The numbers 35, 40, and 22.5 are the material densities in ppg (SG × 8.33); 1470, 1680, and 945 are the weight of one barrel of the solid material (SG × 350).</p>
+<p>W in ppg, V in bbl. The numbers 35, 41.7, and 22.5 are the material densities in ppg (SG × 8.345); 1,470, 1,750, and 945 are the weight of one barrel of solid material (SG × 350).</p>
 <p><b>Field practice:</b></p>
 <ul>
-<li>If tank volume cannot hold the volume increase, dump some mud first, or calculate for a constant final volume.</li>
-<li>Barite takes up water to wet its surface; in heavy mud, add enough water and thinner/wetting agent so viscosity does not jump.</li>
-<li>For kill mud, compare hopper mixing time with circulation rate. Weighting up in steps per circulation is safer than one big jump.</li>
+<li>If the tanks cannot hold the volume increase, dump some mud first, or calculate for a fixed final volume.</li>
+<li>For kill mud, compare the mixing time at the hopper with the circulation rate.</li>
+<li>Amoco: practical maximum mud weight is about 21 ppg with barite and about 24 ppg with hematite.</li>
 <li>The raise/lower MW calculator is in the Formulas tab.</li>
 </ul>
-<p class="ref"><b>Further reading:</b> M-I ch. 9 (PDF p. 270–313); Baker Hughes ch. 5 (PDF p. 382–491); Handbook section K (PDF p. 63–71).</p>
+<p class="ref"><b>Further reading:</b> M-I ch. 9 (PDF p. 292–299 and 308); Lapeyrouse (PDF p. 90–93); Amoco (PDF p. 56 and 338).</p>
 </div></details>
 <details data-k="operasi|Neraca volume dan material: ke mana lumpur pergi"><summary>Volume and material balance: where the mud goes</summary><div class="body">
 <p>The volume of mud built must equal the volume still on hand plus what was lost. This daily balance helps find small losses, check solids control performance, and explain costs.</p>
@@ -170,7 +183,7 @@
 <tr><td>Mud delivered from the plant or another well</td><td>Downhole losses (seepage, lost circulation)</td></tr>
 <tr><td></td><td>Deliberate dumps, tank bottoms on back-load, evaporation</td></tr>
 </table></div>
-<p><b>Volume of hole drilled:</b> bbl/ft = D² ÷ 1029.4 (D in inches). Volume of solid cuttings = hole volume × (1 − porosity).</p>
+<p><b>Volume of hole drilled:</b> bbl/ft = D² ÷ 1,029 (D in inches). Volume of solid cuttings = hole volume × (1 − porosity).</p>
 <p><b>Reading the result:</b></p>
 <ul>
 <li>An unexplained difference that keeps growing: suspect seepage losses.</li>
@@ -183,49 +196,56 @@
 <details data-k="operasi|Pill yang sering dipakai dan cara menghitungnya"><summary>Common pills and how to calculate them</summary><div class="body">
 <div class="tw"><table>
 <tr><th>Pill</th><th>Purpose</th><th>Design notes</th></tr>
-<tr><td>Hi-vis sweep</td><td>Lift cuttings in vertical hole</td><td>Viscosity well above the active mud; less effective in deviated hole, where a weighted sweep or combination is used</td></tr>
-<tr><td>Weighted sweep</td><td>Erode and lift cuttings beds in deviated hole</td><td>Usually a few ppg above the active mud; allow for the ECD increase while the sweep is in the annulus</td></tr>
-<tr><td>Low-vis / turbulent sweep</td><td>Scour beds with turbulent flow</td><td>Only if the hole resists erosion and ECD is still safe</td></tr>
-<tr><td>Slug before a trip</td><td>Empty the drill pipe so it pulls dry</td><td>1–2 ppg heavier than the mud; see formula below</td></tr>
-<tr><td>LCM pill</td><td>Seal a loss zone</td><td>Size to pores/fractures, check MWD and nozzle limits</td></tr>
-<tr><td>Spotting pill</td><td>Free differentially stuck pipe</td><td>Density slightly above the mud, volume to cover the zone plus excess</td></tr>
-<tr><td>Barite plug</td><td>Plug to stop an underground flow</td><td>Barite in water with dispersant so it settles fast and hard</td></tr>
+<tr><td>Hi-vis sweep</td><td>Lifting cuttings in a vertical hole</td><td>Less effective in deviated holes; see Hole cleaning</td></tr>
+<tr><td>Weighted sweep</td><td>Helping to lift cuttings beds in deviated holes</td><td>Allow for the ECD increase while the sweep is in the annulus</td></tr>
+<tr><td>Slug before a trip</td><td>Emptying the drill pipe so it pulls dry</td><td>Heavier than the mud; see the formula below</td></tr>
+<tr><td>LCM pill</td><td>Sealing a loss zone</td><td>See Lost circulation strategy</td></tr>
+<tr><td>Spotting pill</td><td>Freeing differential sticking</td><td>M-I: same weight as the mud; volume from the bit to the free point plus 50–200 %</td></tr>
+<tr><td>Barite plug</td><td>Holding a kick in open hole, e.g. below a loss zone</td><td>Moore: water at about pH 10, thinner, barite up to about 19 ppg; see the Glossary</td></tr>
 </table></div>
-<p><b>Length of dry pipe from a slug:</b> level drop in the drill pipe (ft) = V<sub>slug</sub> × (W<sub>slug</sub> − W<sub>mud</sub>) ÷ (W<sub>mud</sub> × DP capacity). V in bbl, capacity in bbl/ft. The volume of mud returned to the trip tank is roughly that length × DP capacity.</p>
-<p><b>Placing a pill:</b> strokes to bit = string capacity ÷ pump output per stroke. For spotting in the annulus, add annular strokes up to the top of the zone. The stroke calculator is in the Circulation tab.</p>
-<p><b>Afterwards:</b> sweeps and pills return to surface; decide beforehand whether they will be dumped, stored, or blended back, because a heavy or viscous pill can change the properties of the active system.</p>
-<p class="ref"><b>Further reading:</b> M-I ch. 20B (PDF p. 620–631), ch. 14 (PDF p. 425–451), ch. 15 (PDF p. 452–478), and ch. 9 (PDF p. 270–313).</p>
+<p><b>Length of dry pipe from a slug:</b> drop in level in the drill pipe (ft) = V<sub>slug</sub> × (W<sub>slug</sub> − W<sub>mud</sub>) ÷ (W<sub>mud</sub> × DP capacity). V in bbl, capacity in bbl/ft. This is equivalent to the steps in Lapeyrouse.</p>
+<p><b>Placing a pill:</b> strokes to the bit = string capacity ÷ pump output per stroke. Bottoms-up strokes = annular volume ÷ pump output per stroke (Lapeyrouse). The stroke calculator is in the Circulation tab.</p>
+<p><b>Afterwards:</b> decide first whether the pill will be dumped, stored, or blended back, because a heavy or viscous pill can change the active system.</p>
+<p class="ref"><b>Further reading:</b> Lapeyrouse (PDF p. 42–43); M-I ch. 15 (PDF p. 462–465) and ch. 20B (PDF p. 620–631); Moore (PDF p. 79–80).</p>
 </div></details>
-<details data-k="operasi|Kondisi lumpur sebelum casing dan penyemenan"><summary>Mud conditioning before casing and cementing</summary><div class="body">
-<p>A good cement job needs mud that can be fully displaced from the annulus. Thick, high-gel mud stays behind on the narrow side of the annulus (casing not centred) and forms mud channels in the cement.</p>
-<p><b>Before running casing:</b> make a wiper/conditioning trip to bottom if the hole has problems, circulate until the shakers are clean, and lower YP and gels as far as is still safe for barite suspension (check sag).</p>
-<p><b>Before cementing:</b></p>
+<details data-k="operasi|Kondisi lumpur sebelum casing dan penyemenan"><summary>Mud condition before casing and cementing</summary><div class="body">
+<p>A good cement job needs mud that can be displaced completely from the annulus. M-I separates two stages:</p>
 <ul>
-<li>Circulate at least one annular volume (more is better), at a rate as close as possible to the cement displacement rate.</li>
-<li>Move the casing (reciprocate or rotate) when possible, since it breaks the gel on the narrow side.</li>
-<li>Make sure there is no gas or loss before pumping cement.</li>
+<li><b>Before running casing:</b> it is common to <b>raise</b> the viscosity and gels so the hole stays clean and stable while the casing is run.</li>
+<li><b>Once the casing is on bottom:</b> mud properties are adjusted for cementing. Low viscosity is best for cementing because the mud is easier to displace.</li>
 </ul>
-<p><b>Fluid hierarchy</b> commonly used: density and rheology increase step by step from mud → spacer → cement, so each fluid pushes the one ahead without mixing easily. The spacer must be compatible with both mud and cement; test blends (for example several mud:spacer:cement ratios) for viscosity and thickening time. For OBM, the spacer contains surfactant so the casing and borehole wall become water-wet and the cement can bond.</p>
-<p><b>Contact time:</b> spacer volume is usually chosen so it passes a given point over a few minutes at the pump rate; follow the cementing programme.</p>
-<p class="ref"><b>Further reading:</b> M-I ch. 20C (PDF p. 632–641); Moore ch. 12 (PDF p. 422–482); Wang ch. 5 (PDF p. 198–265).</p>
+<p><b>Cement placement guidelines (M-I):</b></p>
+<ul>
+<li>Casing standoff about 70 %; hole 1.5–2 in larger than the casing.</li>
+<li>Rotating and reciprocating the casing helps displace mud from the narrow side.</li>
+<li>Use top and bottom plugs.</li>
+<li>If the flush can be turbulent: about 10 minutes contact time or about 1,000 ft of annular volume. If not turbulent, contact time is not a major factor.</li>
+<li>Density differences are not a major factor except in extremes, but the cement should be heavier than the mud.</li>
+<li>Wait-on-cement time comes from lab tests.</li>
+</ul>
+<p><b>Spacers (M-I):</b> a spacer should be more viscous than both fluids it separates, and the displacing fluid more viscous than the fluid displaced. With OBM, mud mixed with cement can form a viscous mass that cannot be pumped, and OBM leaves the casing oil-wet so the cement bonds poorly; special spacers make the surfaces water-wet. Without special spacers, use several spacers, each compatible with the fluid next to it.</p>
+<p class="ref"><b>Further reading:</b> M-I ch. 20C (PDF p. 632–641) and ch. 11 (PDF p. 368); Moore ch. 12 (PDF p. 422–482).</p>
 </div></details>
 <details data-k="operasi|Displacement antar sistem: WBM ke OBM dan sebaliknya"><summary>Displacing between systems: WBM to OBM and back</summary><div class="body">
-<p>Changing systems in the hole produces an interface, a blend of both muds that usually cannot be reused. The design goal: keep the interface as short as possible and capture all of it in a separate tank.</p>
-<ol>
-<li>Clean the tanks, lines, and pumps for the new system; water left in OBM tanks lowers ES and OWR.</li>
-<li>Condition the old mud (low YP and gels) so it displaces easily.</li>
-<li>Pump a spacer between them. WBM to OBM: a viscous oil-base or surfactant spacer; OBM to WBM or brine: a wash spacer (surfactant, solvent) followed by a viscous spacer.</li>
-<li>Pump at a high rate without stopping; move the string if possible.</li>
-<li>Split the returns: old mud → old mud tank, interface → interface tank, new mud → active system. Pick the cut points from weight, colour, ES, or chloride.</li>
-</ol>
-<p>Calculate the volume needed with an allowance for the interface, and make sure the density of the new mud maintains well control throughout the changeover. For displacement to completion brine, see Drill-in fluid and displacement in the Completion category.</p>
+<p>Changing systems in the hole creates an interface, a mixture of the two muds that usually cannot be reused. M-I guidance:</p>
+<ul>
+<li>The spacer is more viscous than both fluids; the displacing fluid is more viscous than the one displaced.</li>
+<li>With only one spacer: water to displace WBM with OBM; oil to displace OBM with WBM.</li>
+<li>Use a marker (for example NUT PLUG) to recognise the interface at surface.</li>
+<li>Rotate and reciprocate the string; displace at the highest rate possible without stopping.</li>
+<li>Clean the surface equipment before the new system comes in.</li>
+<li>When a lighter fluid displaces a heavier one, M-I mentions reverse circulation.</li>
+</ul>
+<p><b>WBM to OBM (M-I example sequence):</b> condition the WBM; pump a water spacer of 200–500 annular ft, then a viscosified oil spacer of 200–500 ft; use coarse screens as the interface arrives.</p>
+<p><b>OBM to brine:</b> the hole and casing must be made water-wet, and there is a risk of emulsion between oil and brine. M-I gives several example spacer sequences.</p>
+<p>For displacement to completion brine, see Drill-in fluid and displacement in the Completion category.</p>
 <p class="ref"><b>Further reading:</b> M-I ch. 20C (PDF p. 632–641) and ch. 21B (PDF p. 650–675).</p>
 </div></details>
 <details data-k="operasi|Kontrol biaya lumpur"><summary>Mud cost control</summary><div class="body">
 <p>The visible cost of mud (material prices) is often smaller than the cost it causes: rig time lost to hole problems, waste disposal, and formation damage.</p>
 <ul>
 <li><b>Measure the right thing:</b> cost per foot and per barrel of mud built, split by section; compare with offset wells.</li>
-<li><b>Solids control</b> is the biggest saver: every percent of LGS not removed forces dilution, and dilution buys back all the chemicals in that volume.</li>
+<li><b>Solids control:</b> Bridges and Robinson show that low removal efficiency forces heavy dilution, and that the real cost lies in lost rig time (NPT), not only in material prices.</li>
 <li><b>Do not keep treating symptoms</b>, for example adding thinner every day when the cause is drilled solids.</li>
 <li><b>Logistics:</b> enough stock for contingencies (barite, LCM) but not too much of materials with a shelf life or that spoil easily (damp polymer, torn sacks).</li>
 <li><b>Reuse:</b> expensive OBM/SBM and brine should be returned and reconditioned rather than discarded.</li>
@@ -237,7 +257,7 @@
 <details data-k="operasi|Keselamatan bahan kimia dan limbah lumpur"><summary>Chemical safety and mud waste</summary><div class="body">
 <p><b>On site:</b></p>
 <ul>
-<li>Read the SDS before using a new product; keep it at the mixing area.</li>
+<li>Read the SDS (MSDS) before using a new product. M-I: MSDS must be available at the work site, together with labelling and worker training.</li>
 <li>Caustic soda and KOH: heat up when dissolved and damage skin and eyes. Wear goggles/face shield, gloves, apron; add caustic to water a little at a time, never the other way round. Liquid caustic or a chemical barrel is safer still.</li>
 <li>Lime, cement, and other fine powders: dust mask; avoid contact with wet skin.</li>
 <li>Heavy bromide brines (ZnBr₂, CaBr₂): very corrosive to skin; full protective equipment and rinse water ready.</li>
@@ -245,6 +265,6 @@
 <li>Base oil: avoid breathing vapour at the shakers; ventilation and nitrile gloves.</li>
 <li>Lift sacks correctly; big bags only with lifting equipment.</li>
 </ul>
-<p><b>Waste:</b> cuttings and spent mud are handled under local regulations. Options include cuttings dryers and centrifuges to recover liquid, thermal desorption to separate oil, cuttings reinjection into a formation, solidification, or landfarming where permitted. For OBM/SBM, the oil retained on cuttings (ROC) is often the regulated limit.</p>
-<p class="ref"><b>Further reading:</b> M-I ch. 23 (PDF p. 735–788); Caenn ch. 12 (PDF p. 613–696); Amoco ch. 12 (PDF p. 413–432); Fink ch. 20 (PDF p. 898–922).</p>
+<p><b>Waste:</b> cuttings and spent mud are handled under local regulations. Options covered by Caenn and Fink: cuttings dryers and centrifuges to recover liquid, thermal treatment, slurry fracture injection, solidification, and landfarming where permitted. For NADF cuttings that may be discharged offshore, Caenn quotes base fluid on cuttings limits: below 6.9 wt % for olefins and below 8.0 % for esters.</p>
+<p class="ref"><b>Further reading:</b> M-I ch. 23 (PDF p. 747); Caenn ch. 12 (PDF p. 615–628); Fink ch. 20 (PDF p. 902); Amoco ch. 12 (PDF p. 413–432).</p>
 </div></details>
