@@ -1,5 +1,5 @@
 /* Fluid AIO: service worker. Semua file disimpan di HP saat pertama dibuka, lalu dipakai tanpa sinyal. */
-const VER='fluid-aio-b23c71963f';
+const VER='fluid-aio-7b0e3812ad';
 const FILES=["./", "fonts/ibm-plex-sans-latin-400-italic.woff2", "fonts/ibm-plex-sans-latin-400-normal.woff2", "fonts/ibm-plex-sans-latin-500-normal.woff2", "fonts/ibm-plex-sans-latin-600-normal.woff2", "fonts/ibm-plex-sans-latin-700-normal.woff2", "fonts/plex.css", "icons/icon-180.png", "icons/icon-192.png", "icons/icon-512.png", "icons/icon-maskable-512.png", "index.html", "manifest.webmanifest", "teori-index-2.json", "teori-index-3.json", "teori-index-4.json", "teori-index.json", "teori.html"];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(VER).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith('fluid-aio-')&&!k.startsWith('fluid-aio-v1-')&&k!==VER).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
