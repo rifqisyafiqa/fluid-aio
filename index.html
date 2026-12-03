@@ -1055,7 +1055,8 @@ const pkTxt=p=>p.kms?`${p.kms[0]} ${p.kms[1]}/${p.kms[2]}`:p.pk?`${fmt(p.pk,p.pk
 /* jumlah volume produk (gal) dari konsentrasi asli, untuk kemasan bervolume */
 function prodGal(c,u,vol,lb,sg){return u==='% v/v'?c/100*vol*42:u==='gal/bbl'?c*vol:sg>0&&isFinite(lb)?lb/(sg*8.3454):NaN}
 const azCmp=(a,b)=>a.localeCompare(b,'id',{sensitivity:'base',numeric:true});
-DB.sort((a,b)=>azCmp(a.g,b.g)||azCmp(a.n,b.n));
+/* produk dari daftar stok pengguna (punya kms) jadi pilihan pertama di grupnya */
+DB.sort((a,b)=>azCmp(a.g,b.g)||(!!b.kms-!!a.kms)||azCmp(a.n,b.n));
 const FAMS=[...new Set(DB.map(p=>p.g))],famOf=g=>DB.filter(p=>p.g===g);
 const CU=[['ppb','ppb (lb/bbl)'],['kg/m³','kg/m³'],['% v/v','% volume'],['% b/v','% berat/volume'],['ppm','ppm (mg/L)'],['gal/bbl','gal/bbl']];
 function concToPpb(x,u,sg){return u==='ppb'?x:u==='kg/m³'?x*0.350507:u==='% b/v'?x*3.50507:u==='ppm'?x*0.000350507:u==='gal/bbl'?x/42*350.507*sg:x/100*350.507*sg}
@@ -1104,8 +1105,8 @@ function onProd(){
   if(p.hi)G('mt_conc').value=trim((p.lo+p.hi)/2);
   G('mt_sg').value=p.sg?p.sg:'';
   const v=p.kms&&p.pkv;G('mt_pkt').value=v?'v':'m';
-  if(v){G('mt_packv_u').value='gal';G('mt_packv_u').dataset.prev='gal';setV('mt_packv',p.pkv/42)}
-  if(p.kms&&!v){const u=p.kms[1];G('mt_pack_u').value=u;G('mt_pack_u').dataset.prev=u;G('mt_pack').value=p.kms[0]}else if(p.pk)setV('mt_pack',p.pk*2.2046226);
+  if(v){const vu=p.kms[1]==='L'?'L':'gal';G('mt_packv_u').value=vu;G('mt_packv_u').dataset.prev=vu;G('mt_packv').value=p.kms[0]}
+  if(p.kms&&!v){const u=p.kms[1];G('mt_pack_u').value=u;G('mt_pack_u').dataset.prev=u;G('mt_pack').value=p.kms[0]}else if(p.pk){G('mt_pack_u').value='kg';G('mt_pack_u').dataset.prev='kg';G('mt_pack').value=trim(+p.pk.toFixed(2))}
 }
 function calcMat(){
   const p=curProd();
