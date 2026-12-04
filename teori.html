@@ -4,7 +4,8 @@
 <title>Fluid AIO Teori</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="fonts/plex.css">
-<style>:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
+<style>:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}details.t-hit>summary{outline:2px solid var(--focus);outline-offset:2px;border-radius:6px}
+</style>
 <style>
 :root{
   --bg:#EDEEEB;--surface:#FFFFFF;--sunk:#EDEEEB;--ink:#31393C;--muted:#5F6664;--rule:#CCC7BF;--hair:#E1DFDA;
@@ -2116,6 +2117,39 @@ mark{background:color-mix(in srgb,var(--amber) 35%,transparent);color:inherit;bo
 <p>Lihat juga topik Cement contamination dan Thickening time.</p>
 <p class="ref"><b>Pendalaman:</b> Rabia bab 11 (PDF hlm. 233–242).</p>
 </div></details>
+<details><summary>Membaca datasheet drill pipe dan casing</summary><div class="body">
+<p>Bagian Data sumur di tab Sirkulasi memilih ukuran pipa dan casing dari datasheet API. Angka di datasheet itu punya arti dan dasar hitung masing-masing.</p>
+<div class="tw"><table>
+<tr><th>Kolom datasheet</th><th>Artinya</th></tr>
+<tr><td>OD dan wall thickness (t)</td><td>Diameter luar dan tebal dinding. ID = OD − 2t</td></tr>
+<tr><td>Nominal weight (lb/ft)</td><td>Untuk identifikasi saat memesan, bukan berat sebenarnya. Pada casing dihitung secara teoretis untuk satu joint 20 ft lengkap dengan ulir dan coupling</td></tr>
+<tr><td>Plain-end weight (lb/ft)</td><td>Berat badan pipa tanpa ulir, coupling, atau tool joint: 10,68 × (OD − t) × t (Rabia), sama dengan 2,67 × (OD² − ID²) (Lapeyrouse)</td></tr>
+<tr><td>Grade</td><td>Jenis baja; menentukan kekuatan luluh minimum</td></tr>
+<tr><td>Collapse, burst (internal yield), body yield</td><td>Batas tekanan dari luar, tekanan dari dalam, dan beban tarik</td></tr>
+<tr><td>Range</td><td>Kelas panjang per joint</td></tr>
+</table></div>
+<p><b>Drill pipe.</b> Rabia menyebut grade API D, E, X95, G105, dan S135, dengan OD 2⅜ sampai 6⅝ in. Upset (penebalan dinding di ujung untuk sambungan) bisa internal (IU), external (EU), atau keduanya (IEU). Range 1: 18–22 ft; range 2: 27–30 ft; range 3: 38–45 ft. Karena aus, drill pipe diklasifikasi menurut sisa dinding:</p>
+<div class="tw"><table>
+<tr><th>Kelas</th><th>Kondisi (Rabia)</th></tr>
+<tr><td>Baru (class one)</td><td>Belum dipakai</td></tr>
+<tr><td>Premium</td><td>Aus merata, dinding minimum 80 %. Pipa yang sudah pernah masuk lubang dalam praktik diturunkan ke premium</td></tr>
+<tr><td>Class two</td><td>Dinding minimum 65 %, aus di satu sisi, luas penampang sama dengan premium</td></tr>
+<tr><td>Class three</td><td>Dinding minimum 55 %, aus di satu sisi</td></tr>
+</table></div>
+<p><b>Casing.</b> Angka pada nama grade adalah kekuatan luluh minimum dalam ribuan psi: H40 = 40.000 psi, J55 dan K55 = 55.000, C-75 = 75.000, N-80 dan L-80 = 80.000, C-95 = 95.000, P110 = 110.000. Range 1: 16–25 ft (rata-rata 22); range 2: 25–34 ft (31); range 3: di atas 34 ft (42). Burst minimum dihitung dengan rumus Barlow: 0,875 × 2 × yield × t ÷ OD, dengan 0,875 untuk toleransi tebal dinding 12,5 %.</p>
+<p><b>Contoh (hitungan kami).</b> DP 5 in 19,5 lb/ft, ID 4,276 in: t = 0,362 in; plain-end weight ≈ 17,93 lb/ft; kapasitas = ID² ÷ 1029,4 ≈ 0,01776 bbl/ft; volume baja (displacement ujung terbuka) = (OD² − ID²) ÷ 1029,4 ≈ 0,0065 bbl/ft. Casing 9⅝ in 47 lb/ft N-80, t = 0,472 in: ID = 8,681 in; burst Barlow ≈ 6865 psi.</p>
+<div class="tw"><table>
+<tr><th>Jenis casing (Rabia)</th><th>Tugas</th><th>Ukuran yang lazim disebut</th></tr>
+<tr><td>Stove pipe / conductor laut</td><td>Mencegah washout formasi dangkal, jalur balik lumpur</td><td>26–42 in</td></tr>
+<tr><td>Conductor</td><td>Menahan formasi dangkal lepas, air dangkal, gas dangkal; dipasang diverter atau BOP</td><td>18⅝ atau 20 in (Timur Tengah), 30 in (Laut Utara)</td></tr>
+<tr><td>Surface</td><td>Mencegah runtuhnya formasi dangkal yang lemah; tempat BOP. Dipasang di batuan kompeten</td><td>13⅜ in (Timur Tengah), 18⅝ atau 20 in (Laut Utara)</td></tr>
+<tr><td>Intermediate</td><td>Menutup zona transisi tekanan, zona loss, garam, atau shale runtuh</td><td>9⅝ in</td></tr>
+<tr><td>Production</td><td>Mengisolasi zona produksi; tempat komplesi</td><td>7 in</td></tr>
+<tr><td>Liner</td><td>Tidak sampai permukaan, digantung di casing sebelumnya. Lebih murah dan cepat, tetapi hanger bisa bocor dan penyemenan sulit karena annulus sempit</td><td>—</td></tr>
+</table></div>
+<p>Catatan untuk kalkulator: Fluid AIO memakai ID badan pipa dan tidak menghitung tool joint, connection, atau upset, jadi volume dan rugi tekanan di dalam pipa sedikit berbeda dari kenyataan.</p>
+<p class="ref"><b>Pendalaman:</b> Rabia bab 2 (PDF hlm. 31–33) dan bab 10 (PDF hlm. 192–197); Lapeyrouse bab 2 (PDF hlm. 83).</p>
+</div></details>
 </div>
 <div class="blk" data-cat="kamus"><h3>Kamus istilah</h3>
 <p class="hint">Definisi singkat yang ditulis ulang dari buku sumber, urut abjad. Ketik istilahnya di kotak cari untuk langsung melihat definisinya.</p>
@@ -2860,14 +2894,20 @@ async function i18n(){
   let EN;try{EN=await fetch('teori-en.json').then(r=>{if(!r.ok)throw 0;return r.json()})}catch(e){return}
   let miss=0;
   $$(TSEL+', #ext details').forEach(d=>{const bk=d.closest('.blk'),k=(d.closest('#ext')?'ext':bk?bk.dataset.cat:'')+'|'+$('summary',d).textContent,h=EN.d[k];
-    if(!h){miss++;return}const tp=document.createElement('template');tp.innerHTML=h.trim();const n=tp.content.firstElementChild;if(n){n.removeAttribute('data-k');if(d.open)n.open=true;d.replaceWith(n)}});
+    if(!h){miss++;return}const tp=document.createElement('template');tp.innerHTML=h.trim();const n=tp.content.firstElementChild;if(n){n.removeAttribute('data-k');if(d.dataset.s)n.dataset.s=d.dataset.s;if(d.open)n.open=true;d.replaceWith(n)}});
   $$('#app_top p, #app_top a, #p-teori > h2, #p-teori > p, #p-teori .blk > h3, #p-teori .blk > p, #p-teori .blk label, #t_cats button').forEach(el=>{const t=EN.ui[el.textContent.trim()];if(t!=null)el.innerHTML=t});
   const q=G('ts_q');if(EN.ui[q.placeholder])q.placeholder=EN.ui[q.placeholder];
   const c=G('t_cats');if(EN.ui[c.getAttribute('aria-label')])c.setAttribute('aria-label',EN.ui[c.getAttribute('aria-label')]);
   if(miss){const p=document.createElement('p');p.className='note';p.id='t_partial';p.textContent=`English translation in progress: ${miss} of ${EN.total} sections are still shown in Indonesian.`;$('#p-teori .lead').after(p)}
   if(q.value)tsRun();
 }
-i18n();
+const tSlug=t=>t.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'');
+$$(TSEL).forEach(d=>{const s=$('summary',d);if(s&&!d.dataset.s)d.dataset.s=tSlug(s.textContent)});
+function tOpenHash(){const m=/^#t=([a-z0-9-]+)/.exec(location.hash);if(!m)return false;const d=$(`${TSEL}[data-s="${m[1]}"]`);if(!d)return false;
+  const bk=d.closest('.blk');if(bk&&bk.hidden)tcSet('all');let p=d.parentElement;while(p){if(p.tagName==='DETAILS')p.open=true;p=p.parentElement}
+  $$('details.t-hit').forEach(x=>x.classList.remove('t-hit'));d.open=true;d.classList.add('t-hit');setTimeout(()=>{d.scrollIntoView({block:'start'});setTimeout(()=>d.classList.remove('t-hit'),2400)},40);return true}
+i18n().then(tOpenHash);
+addEventListener('hashchange',tOpenHash);
 addEventListener('storage',e=>{if(e.key==='faio.lang')location.reload()});
 G('ts_q').addEventListener('input',()=>{TS.more=false;clearTimeout(TS.timer);TS.timer=setTimeout(tsRun,180)});
 
@@ -2879,7 +2919,7 @@ document.addEventListener('click',e=>{
   else if(t.dataset.tcat){tcSet(t.dataset.tcat)}
   else if(t.dataset.tsopen!==undefined){const d=$$(TSEL)[+t.dataset.tsopen];if(d){const bk=d.closest('.blk');if(bk&&bk.hidden)tcSet('all');d.open=true;setTimeout(()=>d.scrollIntoView({block:'start'}),30)}}
 });
-setTimeout(()=>{if(location.hash.length>1){const el=G(location.hash.slice(1));if(el)el.scrollIntoView()}},30);
+setTimeout(()=>{if(location.hash.length>1&&!location.hash.startsWith('#t=')){const el=G(location.hash.slice(1));if(el)el.scrollIntoView()}},30);
 })();
 </script>
 <script>if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});</script></body></html>

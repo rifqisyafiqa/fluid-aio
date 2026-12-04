@@ -1,0 +1,33 @@
+<details data-k="operasi|Membaca datasheet drill pipe dan casing"><summary>Reading drill pipe and casing datasheets</summary><div class="body">
+<p>The Well data section in the Circulation tab picks pipe and casing sizes from an API datasheet. Each number on that datasheet has its own meaning and basis.</p>
+<div class="tw"><table>
+<tr><th>Datasheet column</th><th>Meaning</th></tr>
+<tr><td>OD and wall thickness (t)</td><td>Outside diameter and wall thickness. ID = OD − 2t</td></tr>
+<tr><td>Nominal weight (lb/ft)</td><td>For identification when ordering, not the actual weight. For casing it is calculated theoretically for a 20 ft joint with threads and coupling</td></tr>
+<tr><td>Plain-end weight (lb/ft)</td><td>Weight of the pipe body without threads, coupling, or tool joint: 10.68 × (OD − t) × t (Rabia), equal to 2.67 × (OD² − ID²) (Lapeyrouse)</td></tr>
+<tr><td>Grade</td><td>Steel type; sets the minimum yield strength</td></tr>
+<tr><td>Collapse, burst (internal yield), body yield</td><td>Limits for external pressure, internal pressure, and tensile load</td></tr>
+<tr><td>Range</td><td>Length class per joint</td></tr>
+</table></div>
+<p><b>Drill pipe.</b> Rabia lists API grades D, E, X95, G105, and S135, from 2⅜ to 6⅝ in OD. The upset (thickened wall at the ends for the connection) can be internal (IU), external (EU), or both (IEU). Range 1: 18–22 ft; range 2: 27–30 ft; range 3: 38–45 ft. Because of wear, drill pipe is classed by remaining wall:</p>
+<div class="tw"><table>
+<tr><th>Class</th><th>Condition (Rabia)</th></tr>
+<tr><td>New (class one)</td><td>Unused</td></tr>
+<tr><td>Premium</td><td>Uniform wear, minimum wall 80 %. In practice, pipe that has been in the hole is downgraded to premium</td></tr>
+<tr><td>Class two</td><td>Minimum wall 65 %, wear on one side, same cross-section as premium</td></tr>
+<tr><td>Class three</td><td>Minimum wall 55 %, wear on one side</td></tr>
+</table></div>
+<p><b>Casing.</b> The number in the grade name is the minimum yield strength in thousands of psi: H40 = 40,000 psi, J55 and K55 = 55,000, C-75 = 75,000, N-80 and L-80 = 80,000, C-95 = 95,000, P110 = 110,000. Range 1: 16–25 ft (average 22); range 2: 25–34 ft (31); range 3: over 34 ft (42). Minimum burst comes from Barlow's formula: 0.875 × 2 × yield × t ÷ OD, where 0.875 allows for a 12.5 % wall-thickness tolerance.</p>
+<p><b>Example (our calculation).</b> 5 in 19.5 lb/ft DP, ID 4.276 in: t = 0.362 in; plain-end weight ≈ 17.93 lb/ft; capacity = ID² ÷ 1029.4 ≈ 0.01776 bbl/ft; steel volume (open-end displacement) = (OD² − ID²) ÷ 1029.4 ≈ 0.0065 bbl/ft. 9⅝ in 47 lb/ft N-80 casing, t = 0.472 in: ID = 8.681 in; Barlow burst ≈ 6865 psi.</p>
+<div class="tw"><table>
+<tr><th>Casing type (Rabia)</th><th>Job</th><th>Sizes mentioned</th></tr>
+<tr><td>Stove pipe / marine conductor</td><td>Prevents washout of shallow formations, return path for mud</td><td>26–42 in</td></tr>
+<tr><td>Conductor</td><td>Holds back loose shallow formations, shallow water, shallow gas; carries a diverter or BOP</td><td>18⅝ or 20 in (Middle East), 30 in (North Sea)</td></tr>
+<tr><td>Surface</td><td>Prevents caving of weak shallow formations; BOPs sit on it. Set in competent rock</td><td>13⅜ in (Middle East), 18⅝ or 20 in (North Sea)</td></tr>
+<tr><td>Intermediate</td><td>Seals off pressure transition zones, loss zones, salt, or caving shale</td><td>9⅝ in</td></tr>
+<tr><td>Production</td><td>Isolates producing zones; the completion runs through it</td><td>7 in</td></tr>
+<tr><td>Liner</td><td>Does not reach surface; hung from the previous casing. Cheaper and faster, but the hanger can leak and cementing is hard in the narrow annulus</td><td>—</td></tr>
+</table></div>
+<p>Note for the calculator: Fluid AIO uses the pipe body ID and does not account for tool joints, connections, or upsets, so volumes and pipe pressure losses differ slightly from reality.</p>
+<p class="ref"><b>Further reading:</b> Rabia ch. 2 (PDF pp. 31–33) and ch. 10 (PDF pp. 192–197); Lapeyrouse ch. 2 (PDF p. 83).</p>
+</div></details>
