@@ -1,0 +1,64 @@
+<details data-k="operasi|Memilih pompa lumpur: debit, tekanan, dan horsepower"><summary>Selecting a mud pump: flow rate, pressure, and horsepower</summary><div class="body">
+<p>A mud pump has to pass two extreme cases. The large surface hole demands the highest <b>flow rate</b> to lift cuttings; total depth (TD) demands the highest <b>pressure</b>, because the string and open hole are longest, the mud is usually heaviest, and the rate is often raised to clean the hole before pulling out. In the Guo and Liu example the surface hole needs about 990 gpm while TD at 10,000 ft needs 350 gpm at much higher pressure; the largest horsepower falls at TD.</p>
+<p><b>Minimum pump pressure</b> = system (parasitic) pressure loss + bit pressure drop. For pump selection Guo and Liu assume turbulent flow throughout (a conservative result), ignore MWD/LWD losses, and give the mud motor a fixed 200–600 psi depending on its size. The bit pressure drop is not calculated from the nozzles but from an optimisation criterion:</p>
+<div class="tw"><table>
+<tr><th>Criterion</th><th>Share of pump pressure at the bit</th><th>Required pump pressure</th></tr>
+<tr><td>Maximum bit horsepower</td><td>m ÷ (m + 1); with m = 1.75 about 64 %</td><td>(m + 1) × system loss</td></tr>
+<tr><td>Maximum impact force</td><td>m ÷ (m + 2); with m = 1.75 about 47 %</td><td>(m + 2) ÷ 2 × system loss</td></tr>
+</table></div>
+<p>m is the flow-rate exponent of the system pressure loss; 1.75 comes from the Blasius correlation.</p>
+<p><b>Horsepower.</b> Hydraulic power = pressure (psi) × flow rate (gpm) ÷ 1714. From the pump rating and efficiency, the maximum flow at maximum working pressure = 1714 × efficiency × rating ÷ maximum pressure; at a lower rate the maximum available pressure = 1714 × efficiency × rating ÷ rate, but it must still stay below the pump's maximum working pressure.</p>
+<div class="tw"><table>
+<tr><th>Pump</th><th>Flow rate (gpm)</th><th>Volume per stroke (bbl)</th><th>Notes</th></tr>
+<tr><td>Triplex (single-action)</td><td>0.01 × e<sub>v</sub> × d² × L × SPM</td><td>e<sub>v</sub> × d² × L ÷ 4118</td><td>Higher pressure. 1 ÷ 4118 = 0.000243, the same as the Lapeyrouse formula in the Pump output topic</td></tr>
+<tr><td>Duplex (double-action)</td><td>0.0068 × e<sub>v</sub> × (2d₁² − d₂²) × L × SPM</td><td>—</td><td>Higher flow; d₂ is the piston rod diameter</td></tr>
+</table></div>
+<p>d = liner diameter (in), L = stroke length (in), e<sub>v</sub> = volumetric efficiency (depends on mud properties). Input power from the prime mover for a triplex = pressure × d² × L × SPM ÷ (168,067 × mechanical efficiency).</p>
+<p><b>Guo and Liu example.</b> Two identical triplex pumps, 8.5 in stroke, 4.5 in liners, volumetric efficiency 0.95, 350 gpm total: each pump gives 175 gpm, so SPM = 175 ÷ (0.01 × 0.95 × 4.5² × 8.5) ≈ 107 spm.</p>
+<p>Pump output and circulation time calculations are in the Circulation tab.</p>
+<p class="ref"><b>Further reading:</b> Guo and Liu ch. 3 (PDF pp. 86–98).</p>
+</div></details>
+<details data-k="tekanan|Densitas lumpur di dalam lubang: suhu, tekanan, dan cuttings"><summary>Mud density downhole: temperature, pressure, and cuttings</summary><div class="body">
+<p>Mud weight measured at surface is not necessarily the average density of the column downhole. Skalle names three effects: temperature rising with depth (lowers density), hydrostatic pressure rising (raises density), and formation gas expanding near surface (small effect deeper down, where the gas is compressed). In practice the temperature and pressure effects usually cancel each other and are small.</p>
+<p><b>When it matters.</b> Mud, especially OBM, is sensitive to temperature and pressure, and trouble comes when the two change independently. With the pumps off, the mud column heats up (more heating at the bottom than cooling at the top), so hydrostatic pressure falls. In a static OBM column, heat transfer from the formation can take up to a day. During a trip this slow density drop plus swab can cause a kick. Conversely, BOP pressure tests or kick circulation make compressible OBM denser.</p>
+<div class="tw"><table>
+<tr><th>Fluid (Skalle tests)</th><th>Density (ppg); T in °F, p in psi</th></tr>
+<tr><td>Water</td><td>8.5 − 0.0026 × T + 0.000025 × p</td></tr>
+<tr><td>Base oil (Clairsol)</td><td>7.0 − 0.0030 × T + 0.000044 × p</td></tr>
+</table></div>
+<p>These constants can rise by up to 50 % as viscosity and solids content increase. Oil-based fluids are about twice as compressible as water, while the thermal expansion of OBM and WBM differs less. Water reacts more slowly to temperature changes because of its higher heat capacity.</p>
+<p><b>Effect of cuttings.</b> Skalle admits the amount of suspended cuttings is almost impossible to know exactly, and gives a rough estimate:</p>
+<ul>
+<li>Initial concentration at bottom ≈ cuttings volume rate (bit area × ROP) ÷ pump rate.</li>
+<li>In the inclined section (above 60°), cuttings beds typically occupy 2–6 % of the cross-section; assume the concentration fluctuates around the initial value.</li>
+<li>In the vertical section (below 60°), cuttings travel slower than the mud, so concentration = initial concentration ÷ transport ratio (1 − slip velocity ÷ annular velocity).</li>
+<li>Cuttings density about 2.3 SG (2.0 at shallow, high-porosity depths, close to 2.8 below about 5000 m TVD).</li>
+<li>Average density = mud density × (1 − c) + cuttings density × c.</li>
+</ul>
+<p><b>Illustration (our calculation using Skalle's method).</b> 8.5 in bit, ROP 100 ft/hr, 500 gpm: about 4.9 gpm of cuttings, so initial c ≈ 1 %. With a transport ratio of 0.7, c in the vertical section ≈ 1.4 %. A 10.0 ppg mud with 2.3 SG cuttings (19.2 ppg) gives an average density of about 10.13 ppg, or about 0.13 ppg added to ECD. If the concentration function becomes too complex, Skalle advises relying on measured ECD (PWD) where available.</p>
+<p>See also the topic ECD: where it comes from and how to manage it.</p>
+<p class="ref"><b>Further reading:</b> Skalle, Drilling Fluid Engineering, ch. 7.2 (PDF pp. 84–87).</p>
+</div></details>
+<details data-k="reologi|Rugi tekanan peralatan permukaan dan singularitas"><summary>Surface equipment and singularity pressure losses</summary><div class="body">
+<p>Pressure is not lost only in long pipe. The standpipe, rotary hose, swivel, and kelly (or top drive) also use pressure, and every change of cross-section, bend, or valve adds a further loss.</p>
+<p><b>Surface equipment.</b> Guo and Liu do not calculate it component by component; they replace it with the length of drill pipe that gives the same loss. The larger the equipment ID, the shorter the equivalent length.</p>
+<div class="tw"><table>
+<tr><th>Combination</th><th>Standpipe</th><th>Rotary hose</th><th>Swivel</th><th>Kelly</th><th>Equivalent drill pipe length</th></tr>
+<tr><td>1</td><td>3 in, 40 ft</td><td>2 in, 45 ft</td><td>2 in, 4 ft</td><td>2.25 in, 40 ft</td><td>437 ft of 3.5 in DP (13.3 lb/ft)</td></tr>
+<tr><td>2</td><td>3.5 in, 40 ft</td><td>2.5 in, 55 ft</td><td>2.5 in, 5 ft</td><td>3.3 in, 40 ft</td><td>161 ft of 3.5 in DP; 761 ft of 4.5 in DP (16.6 lb/ft)</td></tr>
+<tr><td>3</td><td>4 in, 45 ft</td><td>3 in, 55 ft</td><td>2.5 in, 5 ft</td><td>3.3 in, 40 ft</td><td>479 ft of 4.5 in DP; 816 ft of 5 in DP (19.5 lb/ft)</td></tr>
+<tr><td>4</td><td>4 in, 45 ft</td><td>3 in, 55 ft</td><td>3 in, 6 ft</td><td>4 in, 40 ft</td><td>340 ft of 4.5 in DP; 576 ft of 5 in DP</td></tr>
+</table></div>
+<p>The general procedure in Guo and Liu for each section of the circulating path: calculate the velocity or Reynolds number, calculate its critical value to decide laminar or turbulent, then apply the pressure-loss equation that matches the rheological model and flow regime. If the actual and critical Reynolds numbers are nearly equal, calculate both and use the larger result.</p>
+<p><b>Singularity (minor) losses.</b> Valves, bends, tees, pipe entrances, and sudden expansions and contractions have no length, so their loss is expressed as a fraction of the dynamic pressure: Δp = K<sub>L</sub> × ½ ρ v². The flow is practically always turbulent, so inertia dominates over viscosity, and K<sub>L</sub> is found by experiment.</p>
+<div class="tw"><table>
+<tr><th>Geometry</th><th>K<sub>L</sub> according to Skalle</th></tr>
+<tr><td>Sudden expansion (A₁ to A₂)</td><td>(1 − A₁/A₂)²; up to 100 % of the kinetic-energy change can be lost</td></tr>
+<tr><td>Sudden contraction</td><td>About half the expansion value for the same area ratio; up to 50 % of the kinetic-energy change is lost</td></tr>
+<tr><td>Exit into a submerged tank</td><td>1.0, independent of geometry</td></tr>
+<tr><td>Entrance</td><td>Strongly dependent on how well the edge is rounded</td></tr>
+</table></div>
+<p>In field units, ½ ρ v² (psi) = density (ppg) × velocity² (ft/s) ÷ about 1239 (our conversion). For Bingham fluids Skalle notes that the transition to turbulence is not determined well enough by the Reynolds number alone; the Hedstrom number is used to find the critical Reynolds number.</p>
+<p>See also the topics Pressure loss (system pressure loss) and Flow regimes.</p>
+<p class="ref"><b>Further reading:</b> Guo and Liu ch. 2 (PDF pp. 58–59); Skalle ch. 4.3–4.4 (PDF pp. 50–52).</p>
+</div></details>

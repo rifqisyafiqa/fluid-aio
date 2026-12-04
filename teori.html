@@ -678,6 +678,29 @@ mark{background:color-mix(in srgb,var(--amber) 35%,transparent);color:inherit;bo
 <p>Tujuan optimasi hidrolika menurut M-I adalah menyeimbangkan well control, hole cleaning, tekanan pompa, ECD, dan rugi tekanan di bit. Bila densitas sudah minimum yang aman dan alat bawah sumur menuntut laju alir minimum, reologi adalah satu-satunya variabel yang tersisa. Kalkulator ada di tab Sirkulasi dan hidrolika.</p>
 <p class="ref"><b>Pendalaman:</b> M-I bab 5 (PDF hlm. 178–191).</p>
 </div></details>
+<details><summary>Rugi tekanan peralatan permukaan dan singularitas</summary><div class="body">
+<p>Rugi tekanan tidak hanya terjadi di pipa panjang. Standpipe, rotary hose, swivel, dan kelly (atau top drive) juga makan tekanan, dan setiap perubahan penampang, belokan, atau katup menimbulkan rugi tambahan.</p>
+<p><b>Peralatan permukaan.</b> Guo dan Liu tidak menghitungnya per komponen, melainkan menggantinya dengan panjang drill pipe yang memberi rugi tekanan sama. Makin besar diameter dalam peralatan, makin pendek panjang ekuivalennya.</p>
+<div class="tw"><table>
+<tr><th>Kombinasi</th><th>Standpipe</th><th>Rotary hose</th><th>Swivel</th><th>Kelly</th><th>Panjang drill pipe ekuivalen</th></tr>
+<tr><td>1</td><td>3 in, 40 ft</td><td>2 in, 45 ft</td><td>2 in, 4 ft</td><td>2,25 in, 40 ft</td><td>437 ft DP 3,5 in (13,3 lb/ft)</td></tr>
+<tr><td>2</td><td>3,5 in, 40 ft</td><td>2,5 in, 55 ft</td><td>2,5 in, 5 ft</td><td>3,3 in, 40 ft</td><td>161 ft DP 3,5 in; 761 ft DP 4,5 in (16,6 lb/ft)</td></tr>
+<tr><td>3</td><td>4 in, 45 ft</td><td>3 in, 55 ft</td><td>2,5 in, 5 ft</td><td>3,3 in, 40 ft</td><td>479 ft DP 4,5 in; 816 ft DP 5 in (19,5 lb/ft)</td></tr>
+<tr><td>4</td><td>4 in, 45 ft</td><td>3 in, 55 ft</td><td>3 in, 6 ft</td><td>4 in, 40 ft</td><td>340 ft DP 4,5 in; 576 ft DP 5 in</td></tr>
+</table></div>
+<p>Langkah umum menurut Guo dan Liu untuk setiap bagian sirkulasi: hitung kecepatan atau bilangan Reynolds, hitung nilai kritisnya untuk menentukan laminer atau turbulen, lalu pakai persamaan rugi tekanan yang sesuai dengan model reologi dan rezim aliran. Bila bilangan Reynolds aktual dan kritis hampir sama, hitung keduanya dan pakai hasil yang lebih besar.</p>
+<p><b>Rugi singularitas (minor loss).</b> Katup, belokan, tee, mulut pipa, pelebaran dan penyempitan mendadak tidak punya panjang, jadi rugi tekanannya dinyatakan sebagai bagian dari tekanan dinamis: Δp = K<sub>L</sub> × ½ ρ v². Alirannya praktis selalu turbulen, sehingga inersia lebih dominan daripada viskositas, dan K<sub>L</sub> ditentukan dari percobaan.</p>
+<div class="tw"><table>
+<tr><th>Geometri</th><th>K<sub>L</sub> menurut Skalle</th></tr>
+<tr><td>Pelebaran mendadak (A₁ ke A₂)</td><td>(1 − A₁/A₂)²; sampai 100 % perubahan energi kinetik bisa hilang</td></tr>
+<tr><td>Penyempitan mendadak</td><td>Sekitar setengah nilai pelebaran untuk rasio luas yang sama; sampai 50 % perubahan energi kinetik hilang</td></tr>
+<tr><td>Keluar ke tangki terendam</td><td>1,0, tidak bergantung pada geometri</td></tr>
+<tr><td>Mulut masuk</td><td>Sangat bergantung pada seberapa bulat tepinya</td></tr>
+</table></div>
+<p>Dalam satuan lapangan, ½ ρ v² (psi) = densitas (ppg) × kecepatan² (ft/s) ÷ sekitar 1239 (konversi kami). Untuk fluida Bingham, Skalle mencatat transisi ke turbulen tidak cukup ditentukan oleh bilangan Reynolds saja; bilangan Hedstrom dipakai untuk mencari Reynolds kritisnya.</p>
+<p>Lihat juga topik Pressure loss (rugi tekanan sistem) dan Rezim aliran.</p>
+<p class="ref"><b>Pendalaman:</b> Guo dan Liu bab 2 (PDF hlm. 58–59); Skalle bab 4.3–4.4 (PDF hlm. 50–52).</p>
+</div></details>
 </div>
 
 <div class="blk" data-cat="wbm"><h3>Sistem water-base mud</h3>
@@ -1187,6 +1210,27 @@ mark{background:color-mix(in srgb,var(--amber) 35%,transparent);color:inherit;bo
 <p><b>Trip margin (M-I):</b> tambahan berat lumpur untuk mengimbangi turunnya tekanan dasar lubang karena swab saat pipa dicabut. Perkiraan sederhana: trip margin (ppg) = YP ÷ [11,7 × (D<sub>lubang</sub> − D<sub>pipa</sub>)]. M-I menganjurkan trip margin serendah mungkin karena berat berlebih menaikkan surge dan menurunkan ROP.</p>
 <p>Riser margin tidak dibahas di buku-buku pustaka aplikasi ini.</p>
 <p class="ref"><b>Pendalaman:</b> Lapeyrouse (PDF hlm. 130–131); M-I bab 18 (PDF hlm. 541–542).</p>
+</div></details>
+<details><summary>Densitas lumpur di dalam lubang: suhu, tekanan, dan cuttings</summary><div class="body">
+<p>Berat lumpur yang ditimbang di permukaan belum tentu sama dengan densitas rata-rata kolom di lubang. Skalle menyebut tiga pengaruh: suhu yang naik dengan kedalaman (menurunkan densitas), tekanan hidrostatik yang naik (menaikkan densitas), dan gas formasi yang mengembang dekat permukaan (pengaruhnya kecil di bawah karena gas tertekan). Dalam praktik pengaruh suhu dan tekanan biasanya saling meniadakan dan kecil.</p>
+<p><b>Kapan jadi penting.</b> Lumpur, terutama OBM, peka terhadap suhu dan tekanan, dan masalah muncul bila keduanya berubah tidak bersamaan. Saat pompa mati, kolom lumpur memanas (pemanasan di bagian bawah lebih besar daripada pendinginan di atas), sehingga tekanan hidrostatik turun. Pada kolom OBM yang diam, perpindahan panas dari formasi bisa makan waktu sampai sehari. Selama trip, penurunan densitas pelan ini ditambah swab bisa memicu kick. Sebaliknya, uji tekanan BOP atau sirkulasi kick membuat OBM yang kompresibel menjadi lebih padat.</p>
+<div class="tw"><table>
+<tr><th>Fluida (uji Skalle)</th><th>Densitas (ppg); T dalam °F, p dalam psi</th></tr>
+<tr><td>Air</td><td>8,5 − 0,0026 × T + 0,000025 × p</td></tr>
+<tr><td>Base oil (Clairsol)</td><td>7,0 − 0,0030 × T + 0,000044 × p</td></tr>
+</table></div>
+<p>Konstanta itu bisa naik sampai 50 % bila viskositas dan kandungan padatan bertambah. Fluida berbasis minyak kira-kira dua kali lebih kompresibel daripada air, sedangkan ekspansi termal OBM dan WBM tidak jauh berbeda. Air bereaksi lebih lambat terhadap perubahan suhu karena kapasitas panasnya lebih besar.</p>
+<p><b>Pengaruh cuttings.</b> Skalle mengakui jumlah cuttings yang tersuspensi hampir mustahil diketahui pasti, lalu memberi taksiran kasar:</p>
+<ul>
+<li>Konsentrasi awal di dasar ≈ laju volume cuttings (luas bit × ROP) ÷ debit pompa.</li>
+<li>Di bagian miring (lebih dari 60°), cuttings bed biasanya menempati 2–6 % luas penampang; anggap konsentrasi berfluktuasi di sekitar nilai awal.</li>
+<li>Di bagian tegak (kurang dari 60°), cuttings bergerak lebih lambat daripada lumpur, jadi konsentrasinya = konsentrasi awal ÷ transport ratio (1 − slip velocity ÷ kecepatan annulus).</li>
+<li>Densitas cuttings sekitar 2,3 SG (2,0 di kedalaman dangkal yang porositasnya tinggi, mendekati 2,8 di bawah sekitar 5000 m TVD).</li>
+<li>Densitas rata-rata = densitas lumpur × (1 − c) + densitas cuttings × c.</li>
+</ul>
+<p><b>Contoh ilustrasi (hitungan kami dengan cara Skalle).</b> Bit 8,5 in, ROP 100 ft/jam, 500 gpm: cuttings sekitar 4,9 gpm, jadi c awal ≈ 1 %. Dengan transport ratio 0,7, c di bagian tegak ≈ 1,4 %. Lumpur 10,0 ppg dengan cuttings 2,3 SG (19,2 ppg) memberi densitas rata-rata sekitar 10,13 ppg, atau tambahan sekitar 0,13 ppg pada ECD. Bila fungsi konsentrasi menjadi terlalu rumit, Skalle menyarankan bersandar pada ECD terukur (PWD) bila ada.</p>
+<p>Lihat juga topik ECD: dari mana asalnya dan cara mengelolanya.</p>
+<p class="ref"><b>Pendalaman:</b> Skalle, Drilling Fluid Engineering, bab 7.2 (PDF hlm. 84–87).</p>
 </div></details>
 </div>
 
@@ -1843,6 +1887,26 @@ mark{background:color-mix(in srgb,var(--amber) 35%,transparent);color:inherit;bo
 <p><b>Di permukaan.</b> Scalping shaker dengan screen kasar menangkap serpihan sebelum shaker utama; flowline dibuat dengan kemiringan cukup tanpa belokan 90°; magnet dipasang di possum belly dan di flowline. Timbang baja yang tertangkap untuk neraca: tangkapan di atas 70 % dianggap memuaskan. Serpihan halus yang lolos merusak pompa lumpur.</p>
 <p><b>Catatan sistem MMH.</b> Bentonite terflokulasi diencerkan oleh bahan anionik (PAC, lignosulfonate, tannin) dan oleh lumpur lama atau spacer semen di balik casing. Menurut M-I, viskositas sistem MMH tidak bisa dipulihkan begitu bahan anionik masuk; M-I menyarankan segera beralih ke xanthan. Untuk fluid loss pakai starch yang benar-benar non-ionik.</p>
 <p class="ref"><b>Pendalaman:</b> M-I bab 22D (PDF hlm. 720–723).</p>
+</div></details>
+<details><summary>Memilih pompa lumpur: debit, tekanan, dan horsepower</summary><div class="body">
+<p>Pompa lumpur harus lolos dua kondisi ekstrem. Lubang permukaan yang besar menuntut <b>debit</b> tertinggi agar cuttings terangkat; kedalaman akhir (TD) menuntut <b>tekanan</b> tertinggi karena rangkaian pipa dan open hole paling panjang, lumpur biasanya paling berat, dan debit sering dinaikkan untuk membersihkan lubang sebelum cabut. Contoh Guo dan Liu: lubang permukaan butuh sekitar 990 gpm, sedangkan TD 10.000 ft butuh 350 gpm pada tekanan jauh lebih tinggi; horsepower terbesar justru jatuh di TD.</p>
+<p><b>Tekanan pompa minimum</b> = rugi tekanan sistem (parasitic) + pressure drop bit. Untuk seleksi pompa, Guo dan Liu menganggap aliran turbulen di seluruh sistem (hasilnya konservatif), rugi di MWD/LWD diabaikan, dan motor lumpur diberi nilai tetap 200–600 psi sesuai ukurannya. Pressure drop bit tidak dihitung dari nozzle, melainkan dari kriteria optimasi:</p>
+<div class="tw"><table>
+<tr><th>Kriteria</th><th>Bagian tekanan pompa untuk bit</th><th>Tekanan pompa yang dibutuhkan</th></tr>
+<tr><td>Horsepower bit maksimum</td><td>m ÷ (m + 1); dengan m = 1,75 sekitar 64 %</td><td>(m + 1) × rugi sistem</td></tr>
+<tr><td>Impact force maksimum</td><td>m ÷ (m + 2); dengan m = 1,75 sekitar 47 %</td><td>(m + 2) ÷ 2 × rugi sistem</td></tr>
+</table></div>
+<p>m adalah eksponen debit pada rugi tekanan sistem; 1,75 berasal dari korelasi Blasius.</p>
+<p><b>Horsepower.</b> Daya hidrolik = tekanan (psi) × debit (gpm) ÷ 1714. Dengan rating pompa dan efisiensi pompa, debit maksimum pada tekanan kerja maksimum = 1714 × efisiensi × rating ÷ tekanan maksimum; pada debit lebih kecil, tekanan maksimum yang tersedia = 1714 × efisiensi × rating ÷ debit, tetapi tetap tidak boleh melewati tekanan kerja maksimum pompa.</p>
+<div class="tw"><table>
+<tr><th>Pompa</th><th>Debit (gpm)</th><th>Volume per stroke (bbl)</th><th>Catatan</th></tr>
+<tr><td>Triplex (single-action)</td><td>0,01 × e<sub>v</sub> × d² × L × SPM</td><td>e<sub>v</sub> × d² × L ÷ 4118</td><td>Tekanan lebih tinggi. 1 ÷ 4118 = 0,000243, sama dengan rumus Lapeyrouse di topik Pump output</td></tr>
+<tr><td>Duplex (double-action)</td><td>0,0068 × e<sub>v</sub> × (2d₁² − d₂²) × L × SPM</td><td>—</td><td>Debit lebih besar; d₂ adalah diameter rod piston</td></tr>
+</table></div>
+<p>d = diameter liner (in), L = panjang stroke (in), e<sub>v</sub> = efisiensi volumetrik (bergantung pada sifat lumpur). Daya masukan dari penggerak untuk triplex = tekanan × d² × L × SPM ÷ (168.067 × efisiensi mekanis).</p>
+<p><b>Contoh Guo dan Liu.</b> Dua pompa triplex identik, stroke 8,5 in, liner 4,5 in, efisiensi volumetrik 0,95, total 350 gpm: tiap pompa 175 gpm, sehingga SPM = 175 ÷ (0,01 × 0,95 × 4,5² × 8,5) ≈ 107 spm.</p>
+<p>Hitungan output pompa dan waktu sirkulasi ada di tab Sirkulasi.</p>
+<p class="ref"><b>Pendalaman:</b> Guo dan Liu bab 3 (PDF hlm. 86–98).</p>
 </div></details>
 </div>
 <div class="blk" data-cat="kamus"><h3>Kamus istilah</h3>
