@@ -2150,6 +2150,47 @@ mark{background:color-mix(in srgb,var(--amber) 35%,transparent);color:inherit;bo
 <p>Catatan untuk kalkulator: Fluid AIO memakai ID badan pipa dan tidak menghitung tool joint, connection, atau upset, jadi volume dan rugi tekanan di dalam pipa sedikit berbeda dari kenyataan.</p>
 <p class="ref"><b>Pendalaman:</b> Rabia bab 2 (PDF hlm. 31–33) dan bab 10 (PDF hlm. 192–197); Lapeyrouse bab 2 (PDF hlm. 83).</p>
 </div></details>
+<details><summary>Survey sumur: dari MD, inklinasi, dan azimuth ke TVD</summary><div class="body">
+<p>Alat survey (single shot, MWD) hanya mengukur tiga hal di tiap stasiun: kedalaman terukur sepanjang lubang (MD), inklinasi (I, sudut dari vertikal), dan azimuth (A, arah dari utara). TVD, pergeseran horizontal, serta koordinat utara (N) dan timur (E) harus dihitung dengan menganggap bentuk lintasan di antara dua stasiun. Survey biasanya diambil tiap 100 ft (30 m), jadi anggapan bentuk itu yang membedakan hasil antar metode.</p>
+<div class="tw"><table>
+<tr><th>Metode (Rabia, ch. 8)</th><th>Anggapan di antara dua stasiun</th><th>Catatan</th></tr>
+<tr><td>Tangential</td><td>Garis lurus dengan sudut stasiun bawah saja</td><td>Paling sederhana; pergeseran lateral terlalu besar, TVD terlalu kecil. Sudah usang</td></tr>
+<tr><td>Balanced tangential</td><td>Dua garis lurus: separuh atas memakai sudut stasiun atas, separuh bawah sudut stasiun bawah</td><td>Lintasan lebih halus</td></tr>
+<tr><td>Angle averaging</td><td>Satu garis lurus dengan rata-rata I dan A</td><td>Sederhana dan cukup teliti</td></tr>
+<tr><td>Radius of curvature</td><td>Busur yang lengkungnya tetap di bidang vertikal dan horizontal</td><td>Kurang peka bila ada dogleg tajam</td></tr>
+<tr><td>Minimum curvature</td><td>Busur lingkaran paling halus yang menyambung dua arah stasiun</td><td>Termasuk paling teliti; dipakai luas</td></tr>
+<tr><td>Mercury</td><td>Balanced tangential, dengan panjang alat survey dihitung lurus</td><td>—</td></tr>
+</table></div>
+<p><b>Minimum curvature.</b> Bentuk rumusnya sama dengan balanced tangential, lalu dikalikan ratio factor (RF) yang menghaluskan dua garis lurus menjadi busur:</p>
+<ul>
+<li>Sudut dogleg: cos DL = cos(I₂ − I₁) − sin I₁ · sin I₂ · [1 − cos(A₂ − A₁)]</li>
+<li>RF = (2 ÷ DL) · tan(DL ÷ 2), dengan DL dalam radian. Untuk DL kecil, RF ≈ 1</li>
+<li>ΔTVD = ΔMD/2 · (cos I₁ + cos I₂) · RF</li>
+<li>ΔN = ΔMD/2 · (sin I₁ cos A₁ + sin I₂ cos A₂) · RF</li>
+<li>ΔE = ΔMD/2 · (sin I₁ sin A₁ + sin I₂ sin A₂) · RF</li>
+</ul>
+<p><b>Contoh (hitungan kami).</b> Stasiun 1: I = 10°, A = 40°. Stasiun 2, 100 ft lebih dalam: I = 15°, A = 50°. DL ≈ 5,43°, RF ≈ 1,0007. ΔTVD ≈ 97,6 ft, ΔN ≈ 15,0 ft, ΔE ≈ 15,5 ft. Metode tangential memberi ΔTVD ≈ 96,6 ft, jadi selisihnya sekitar 1 ft per 100 ft; selisih ini menumpuk sepanjang sumur.</p>
+<p><b>Dogleg severity (DLS).</b> Dogleg adalah perubahan mendadak inklinasi, arah, atau keduanya. DLS adalah DL dibagi panjang interval, biasanya per 100 ft atau per 30 m. Saat pipa berputar di dogleg, sisi luar lengkungan tertarik dan sisi dalam tertekan bergantian, sehingga pipa bisa patah karena fatigue. Lubinski menunjukkan bahwa makin besar tarikan pada pipa di dogleg, makin kecil DLS yang aman. Dogleg juga menjadi tempat key seat dan alur aus pada casing.</p>
+<p><b>Kaitan dengan lumpur.</b> TVD dari survey dipakai untuk tekanan hidrostatik dan ECD, sedangkan MD dipakai untuk volume dan rugi tekanan gesek. Inklinasi tiap bagian menentukan cara cuttings mengendap (lihat Hole cleaning menurut inklinasi).</p>
+<p>Catatan untuk kalkulator: bagian Survey sumur di Fluid AIO memakai metode minimum curvature, dan menambahkan titik permukaan (MD 0, tegak) secara otomatis.</p>
+<p class="ref"><b>Pendalaman:</b> Rabia, <i>Oilwell Drilling Engineering</i>, ch. 8 (Straight and directional hole drilling: calculation methods, dog-leg).</p>
+</div></details>
+<details><summary>Kapasitas tangki lumpur: persegi, silinder tegak, dan silinder rebah</summary><div class="body">
+<p>Volume sistem permukaan dihitung dari ukuran tangki dan tinggi cairan. Satuannya kaki kubik dulu, lalu dibagi 5,615 untuk menjadi barel (1 bbl = 5,615 ft³ = 42 gal; 1 ft³ = 7,48 gal).</p>
+<div class="tw"><table>
+<tr><th>Bentuk tangki</th><th>Volume (ft³)</th><th>Catatan</th></tr>
+<tr><td>Persegi, dasar rata</td><td>panjang × lebar × tinggi cairan</td><td>Isi berbanding lurus dengan tinggi cairan</td></tr>
+<tr><td>Persegi, sisi miring</td><td>panjang × tinggi × (lebar atas + lebar bawah) ÷ 2</td><td>Ini luas trapesium × panjang. Rumus dan contoh di Lapeyrouse tidak memuat ÷ 2, sehingga hasilnya dua kali lipat; periksa sebelum dipakai</td></tr>
+<tr><td>Silinder tegak</td><td>π × r² × tinggi cairan</td><td>Isi berbanding lurus dengan tinggi</td></tr>
+<tr><td>Silinder tegak dengan dasar kerucut</td><td>bagian silinder + bagian kerucut terpancung: π h/3 × (r₁² + r₂² + r₁r₂)</td><td>Bagian kerucut tidak linier terhadap tinggi</td></tr>
+<tr><td>Silinder rebah</td><td>Penuh: π r² × panjang. Sebagian: panjang × [r² · arccos((r − h)/r) − (r − h) · √(2rh − h²)]</td><td>Tidak linier: tiap inci di dekat tengah tangki lebih banyak isinya daripada di dekat dasar atau puncak</td></tr>
+</table></div>
+<p><b>Contoh (hitungan kami, data dari Lapeyrouse).</b> Tangki persegi 30 × 10 ft, isi 8 ft: 2400 ft³ ≈ 427 bbl. Silinder tegak diameter 10 ft, tinggi 15 ft: ≈ 210 bbl. Silinder rebah r = 4 ft, panjang 30 ft: penuh ≈ 269 bbl; dengan cairan 2 ft (seperempat diameter) hanya ≈ 52,5 bbl, yaitu sekitar 20 % dari kapasitas, bukan 25 %.</p>
+<p>Lapeyrouse menulis rumus isi sebagian silinder rebah hanya untuk tinggi cairan sampai setengah tangki; di atasnya, hitung ruang kosong dengan rumus yang sama lalu kurangkan dari kapasitas penuh. Rumus segmen lingkaran di atas sebenarnya berlaku untuk seluruh rentang 0 sampai 2r.</p>
+<p><b>Di lapangan.</b> Ukur tinggi cairan di beberapa titik bila lumpur bergolak atau tangki miring. Kurangkan volume mati di bawah suction pompa bila yang dicari volume yang bisa dipompa. Untuk pengamatan kick dan loss, volume yang penting adalah perubahan, jadi faktor bbl per inci tiap tangki lebih berguna daripada volume totalnya (lihat Pit volume totalizer (PVT)).</p>
+<p>Catatan untuk kalkulator: tab Tangki menghitung persegi, silinder tegak, dan silinder rebah dengan ujung rata (tanpa dished head).</p>
+<p class="ref"><b>Pendalaman:</b> Lapeyrouse, <i>Formulas and Calculations for Drilling, Production and Workover</i>, Appendix A (Tank capacity determinations).</p>
+</div></details>
 </div>
 <div class="blk" data-cat="kamus"><h3>Kamus istilah</h3>
 <p class="hint">Definisi singkat yang ditulis ulang dari buku sumber, urut abjad. Ketik istilahnya di kotak cari untuk langsung melihat definisinya.</p>

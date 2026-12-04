@@ -1,0 +1,41 @@
+<details data-k="operasi|Survey sumur: dari MD, inklinasi, dan azimuth ke TVD"><summary>Well survey: from MD, inclination, and azimuth to TVD</summary><div class="body">
+<p>A survey tool (single shot, MWD) measures only three things at each station: measured depth along the hole (MD), inclination (I, angle from vertical), and azimuth (A, direction from north). TVD, horizontal departure, and the north (N) and east (E) coordinates must be calculated by assuming a path shape between two stations. Surveys are usually taken every 100 ft (30 m), so that assumed shape is what separates the methods.</p>
+<div class="tw"><table>
+<tr><th>Method (Rabia, ch. 8)</th><th>Assumed path between two stations</th><th>Note</th></tr>
+<tr><td>Tangential</td><td>A straight line using only the lower station angles</td><td>Simplest; overstates lateral departure, understates TVD. Obsolete</td></tr>
+<tr><td>Balanced tangential</td><td>Two straight lines: the upper half uses the upper station angles, the lower half the lower station angles</td><td>Smoother path</td></tr>
+<tr><td>Angle averaging</td><td>One straight line using the average I and A</td><td>Simple and reasonably accurate</td></tr>
+<tr><td>Radius of curvature</td><td>An arc of constant curvature in the vertical and horizontal planes</td><td>Less sensitive when a sharp dogleg is present</td></tr>
+<tr><td>Minimum curvature</td><td>The smoothest circular arc joining the two station directions</td><td>Among the most accurate; widely used</td></tr>
+<tr><td>Mercury</td><td>Balanced tangential, with the survey tool length taken as straight</td><td>—</td></tr>
+</table></div>
+<p><b>Minimum curvature.</b> The equations have the same form as balanced tangential, then are multiplied by a ratio factor (RF) that smooths the two straight lines into an arc:</p>
+<ul>
+<li>Dogleg angle: cos DL = cos(I₂ − I₁) − sin I₁ · sin I₂ · [1 − cos(A₂ − A₁)]</li>
+<li>RF = (2 ÷ DL) · tan(DL ÷ 2), with DL in radians. For small DL, RF ≈ 1</li>
+<li>ΔTVD = ΔMD/2 · (cos I₁ + cos I₂) · RF</li>
+<li>ΔN = ΔMD/2 · (sin I₁ cos A₁ + sin I₂ cos A₂) · RF</li>
+<li>ΔE = ΔMD/2 · (sin I₁ sin A₁ + sin I₂ sin A₂) · RF</li>
+</ul>
+<p><b>Example (our calculation).</b> Station 1: I = 10°, A = 40°. Station 2, 100 ft deeper: I = 15°, A = 50°. DL ≈ 5.43°, RF ≈ 1.0007. ΔTVD ≈ 97.6 ft, ΔN ≈ 15.0 ft, ΔE ≈ 15.5 ft. The tangential method gives ΔTVD ≈ 96.6 ft, about 1 ft difference per 100 ft; that difference accumulates along the well.</p>
+<p><b>Dogleg severity (DLS).</b> A dogleg is a sudden change in inclination, direction, or both. DLS is DL divided by the interval length, usually per 100 ft or per 30 m. As pipe rotates through a dogleg, the outer side of the bend is alternately stretched and compressed, so the pipe can fail in fatigue. Lubinski showed that the higher the tension in the pipe at the dogleg, the lower the safe DLS. Doglegs are also where key seats and casing wear grooves form.</p>
+<p><b>Link to the mud.</b> TVD from the survey is used for hydrostatic pressure and ECD, while MD is used for volumes and frictional pressure loss. The inclination of each section sets how cuttings settle (see Hole cleaning by inclination).</p>
+<p>Note for the calculator: the Well survey section in Fluid AIO uses the minimum curvature method and adds a surface point (MD 0, vertical) automatically.</p>
+<p class="ref"><b>Further reading:</b> Rabia, <i>Oilwell Drilling Engineering</i>, ch. 8 (Straight and directional hole drilling: calculation methods, dog-leg).</p>
+</div></details>
+<details data-k="operasi|Kapasitas tangki lumpur: persegi, silinder tegak, dan silinder rebah"><summary>Mud tank capacity: rectangular, vertical cylinder, and horizontal cylinder</summary><div class="body">
+<p>Surface system volume is calculated from tank dimensions and fluid height. Work in cubic feet first, then divide by 5.615 to get barrels (1 bbl = 5.615 ft³ = 42 gal; 1 ft³ = 7.48 gal).</p>
+<div class="tw"><table>
+<tr><th>Tank shape</th><th>Volume (ft³)</th><th>Note</th></tr>
+<tr><td>Rectangular, flat bottom</td><td>length × width × fluid height</td><td>Contents are directly proportional to fluid height</td></tr>
+<tr><td>Rectangular, sloping sides</td><td>length × height × (top width + bottom width) ÷ 2</td><td>This is trapezoid area × length. The formula and example in Lapeyrouse omit the ÷ 2, so the result is doubled; check before using it</td></tr>
+<tr><td>Vertical cylinder</td><td>π × r² × fluid height</td><td>Contents are directly proportional to height</td></tr>
+<tr><td>Vertical cylinder with conical bottom</td><td>cylinder section + frustum section: π h/3 × (r₁² + r₂² + r₁r₂)</td><td>The conical section is not linear with height</td></tr>
+<tr><td>Horizontal cylinder</td><td>Full: π r² × length. Partial: length × [r² · arccos((r − h)/r) − (r − h) · √(2rh − h²)]</td><td>Not linear: each inch near the middle of the tank holds more than an inch near the bottom or top</td></tr>
+</table></div>
+<p><b>Example (our calculation, data from Lapeyrouse).</b> Rectangular tank 30 × 10 ft, filled to 8 ft: 2400 ft³ ≈ 427 bbl. Vertical cylinder 10 ft diameter, 15 ft tall: ≈ 210 bbl. Horizontal cylinder r = 4 ft, 30 ft long: full ≈ 269 bbl; with 2 ft of fluid (a quarter of the diameter) only ≈ 52.5 bbl, about 20 % of capacity, not 25 %.</p>
+<p>Lapeyrouse gives the partial horizontal cylinder formula only up to half full; above that, calculate the empty space with the same formula and subtract it from full capacity. The circular segment formula above actually holds over the whole range 0 to 2r.</p>
+<p><b>In the field.</b> Measure fluid height at several points if the mud is agitated or the tank is not level. Subtract the dead volume below the pump suction when you need the pumpable volume. For kick and loss monitoring the change in volume is what matters, so the bbl-per-inch factor of each tank is more useful than its total volume (see Pit volume totalizer (PVT)).</p>
+<p>Note for the calculator: the Tanks tab calculates rectangular, vertical cylinder, and horizontal cylinder tanks with flat ends (no dished heads).</p>
+<p class="ref"><b>Further reading:</b> Lapeyrouse, <i>Formulas and Calculations for Drilling, Production and Workover</i>, Appendix A (Tank capacity determinations).</p>
+</div></details>
