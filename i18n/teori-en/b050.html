@@ -1,0 +1,64 @@
+<details data-k="operasi|Tekanan diferensial saat penyemenan dan casing terangkat"><summary>Differential pressure after cementing and casing hydraulicing</summary><div class="body">
+<p>Once the plug bumps, the annulus holds cement that is heavier than the mud inside the casing. The pressure difference pushes upward below the shoe and loads the float equipment. Lapeyrouse works it out column by column: hydrostatic pressure = density × 0.052 × column height.</p>
+<p><b>Lapeyrouse example</b> (9⅝ in casing at 8000 ft, 13.8 ppg lead over 2000 ft, 15.8 ppg tail over 1000 ft, 10.0 ppg mud, float collar 44 ft above the shoe):</p>
+<div class="tw"><table>
+<tr><th>Column</th><th>Height</th><th>Pressure</th></tr>
+<tr><td>Annulus: mud</td><td>5000 ft</td><td>2600 psi</td></tr>
+<tr><td>Annulus: lead</td><td>2000 ft</td><td>1435 psi</td></tr>
+<tr><td>Annulus: tail</td><td>1000 ft</td><td>822 psi</td></tr>
+<tr><td><b>Annulus total</b></td><td></td><td><b>4857 psi</b></td></tr>
+<tr><td>Casing: mud</td><td>7956 ft</td><td>4137 psi</td></tr>
+<tr><td>Casing: cement in shoe track</td><td>44 ft</td><td>36 psi</td></tr>
+<tr><td><b>Casing total</b></td><td></td><td><b>4173 psi</b></td></tr>
+</table></div>
+<p>Differential pressure = 4857 − 4173 = 684 psi, held by the float equipment until the cement sets.</p>
+<p><b>Casing hydraulicing.</b> On short, large casing, such as a shallow conductor or surface string, the upward force from the pressure difference can exceed the casing weight. Lapeyrouse steps:</p>
+<ul>
+<li>Gradient difference = (cement density − mud density) × 0.052; differential pressure = gradient difference × casing length.</li>
+<li>Upward force = differential pressure × area below the shoe (OD² × 0.7854).</li>
+<li>Downward force = casing weight (lb/ft) × length × buoyancy factor.</li>
+<li>If the upward force is larger, the casing can be pushed up unless it is tied down or stuck. Balancing pressure = force difference ÷ area; mud weight increase = that pressure ÷ 0.052 ÷ casing length.</li>
+</ul>
+<p><b>Lapeyrouse example:</b> 13⅜ in casing set at 164 ft (50 m), 15.8 ppg cement, 8.8 ppg mud, buoyancy factor 0.8656. A pressure difference of about 60 psi on 140.5 in² gives about 8430 lb upward, while the buoyed casing weighs about 7737 lb; the net is about 693 lb upward. About 4.9 psi is needed, or raising mud weight by about 0.6 ppg to 9.4 ppg; the net force then becomes about 69 lb downward.</p>
+<p>See also the topic Cement volumes, sack counts, and balanced plugs.</p>
+<p class="ref"><b>Further reading:</b> Lapeyrouse ch. 2 (PDF pp. 74–78).</p>
+</div></details>
+<details data-k="masalah|Hitungan cepat saat masalah: washout, loss, free point, dan spotting fluid"><summary>Quick trouble calculations: washouts, losses, free point, and spotting fluid</summary><div class="body">
+<p>Lapeyrouse gives several simple calculations that are useful when hole problems occur. All are based on pipe or annular capacity (bbl/ft) and pump output (bbl/stroke).</p>
+<div class="tw"><table>
+<tr><th>Need</th><th>Method (Lapeyrouse)</th><th>Book example</th></tr>
+<tr><td>Depth of a drill-pipe washout, method 1</td><td>Pump soft plugging material; note the strokes until pressure rises. Depth = strokes × output ÷ pipe capacity</td><td>360 strokes × 0.112 ÷ 0.00742 ≈ 5434 ft</td></tr>
+<tr><td>Washout depth, method 2</td><td>Pump a material easy to spot at the shaker (carbide, corn starch, glass beads, bright paint); depth = strokes × output ÷ (pipe capacity + annular capacity)</td><td>2680 strokes × 0.112 ÷ 0.0657 ≈ 4569 ft</td></tr>
+<tr><td>Overbalance lost when the annulus is filled with water</td><td>Water height = water volume ÷ annular capacity; BHP drop = (mud weight − water weight) × 0.052 × water height; EMW = mud weight − drop ÷ 0.052 ÷ TVD</td><td>12.5 ppg mud, 150 bbl of water in a 0.1279 bbl/ft annulus: 1173 ft, 254 psi drop, EMW about 12.0 ppg at 10,000 ft</td></tr>
+<tr><td>Maximum height of light spotting fluid</td><td>Height = overbalance ÷ ((mud weight − spotting fluid weight) × 0.052); use less than that as a margin against a kick</td><td>11.2 ppg mud, 7.0 ppg spotting fluid, 225 psi overbalance: less than about 1030 ft</td></tr>
+</table></div>
+<p><b>Free point from pipe stretch.</b> Pull the pipe at two loads and measure the difference in stretch. Free pipe length = stretch (in) × free point constant ÷ pull difference (thousands of lb). Free point constant = pipe wall cross-sectional area (in²) × 2500. Lapeyrouse example: 3½ in 13.30 lb/ft DP (constant 9052.5), 20 in of stretch at 35,000 lb pull: about 5173 ft of free pipe.</p>
+<p>Second method: free pipe length = 735,294 × stretch (in) × plain-end pipe weight (lb/ft) ÷ pull difference (lb), with plain-end weight = 2.67 × (OD² − ID²). Example: 5 in DP, ID 4.276 in (17.93 lb/ft plain-end), 24 in of stretch at 30,000 lb: about 10,547 ft.</p>
+<p><b>Spotting a pill.</b> Annular volume = annular capacity × interval length × washout factor; add the volume left in the string. Strokes to pump = pill volume ÷ pump output; chase volume = string volume − volume left inside, plus the surface system volume.</p>
+<p>See also the topics Stuck pipe: the mud's role before and after sticking, and Spotting fluid.</p>
+<p class="ref"><b>Further reading:</b> Lapeyrouse ch. 2 (PDF pp. 79–85).</p>
+</div></details>
+<details data-k="reologi|Mekanisme cuttings bed: kecepatan kritis, bed setimbang, dan washout"><summary>Cuttings bed mechanics: critical velocity, equilibrium bed, and washouts</summary><div class="body">
+<p>In an inclined well, cuttings still fall vertically while the vertical component of mud velocity shrinks. Once on the low side, cuttings struggle to rejoin the flow because fluid velocity near the wall is small. Their residence time in the annulus grows, concentration rises, and a bed forms. Skalle notes that problems show up most often while tripping and reaming.</p>
+<p><b>Mechanistic model.</b> A particle on the bed surface feels drag and lift from the flow, and cohesion (partly from the mud's yield strength) and gravity holding it down. It lifts when lift exceeds cohesion plus its weight component, or rolls when the torque of drag and lift exceeds that of weight and cohesion. Rolling is the dominant mechanism; dragging is less likely.</p>
+<p><b>Equilibrium bed height.</b> Each flow rate has a critical velocity. If velocity over the bed is below critical, the bed grows; the flow area narrows so velocity above it rises until it reaches critical, and the bed stops growing. Extra cuttings are eroded and carried downstream. So every flow rate has its own equilibrium bed height.</p>
+<p><b>Washouts as a source of overpull.</b> In a washout the section is wider and velocity lower, so the equilibrium bed is thicker. On a trip the BHA shovels that pile of cuttings from the washout into normal-gauge hole, and the string sees severe overpull there. Skalle considers this the most probable cause of restrictions when tripping in either direction.</p>
+<div class="tw"><table>
+<tr><th>Particle size (Skalle)</th><th>Transport pattern</th></tr>
+<tr><td>Below 40 µm</td><td>Homogeneous suspension</td></tr>
+<tr><td>40–150 µm</td><td>Heterogeneous suspension held by turbulence</td></tr>
+<tr><td>150–1500 µm</td><td>Higher rheology increases the sizes that can still be carried in heterogeneous suspension</td></tr>
+<tr><td>Above 2500 µm</td><td>Moves by saltation (hopping); otherwise a stationary bed</td></tr>
+</table></div>
+<p>Higher flow rate provides energy for saltation and turbulent cross-flow; higher viscosity lowers slip velocity and lengthens each hop. Pipe rotation grinds cuttings smaller and induces cross-flow in laminar profiles; stabilizers help break up beds. In University of Tulsa experiments cited by Skalle, a moving bed travelled on average at about 45 % of the average mud velocity, and rotation raised that by about 15 %.</p>
+<p><b>Barite sag in the inclined section.</b> With mud static or in laminar flow, barite settles only a few centimetres before reaching the low side, then layers of barite and cuttings slide down in the build section. After a round trip, returning mud density can vary by up to 0.5 kg/l (about 4 ppg), which can cause a kick, losses, or stuck pipe.</p>
+<p><b>Good practice according to Skalle:</b></p>
+<ul>
+<li>Use micro barite or similar; a top drive so the pipe can be rotated while tripping and drilling.</li>
+<li>Maximum fluid velocity while drilling and reaming; rheology that promotes annular turbulence where ECD allows.</li>
+<li>Monitor the rate and look of returning cuttings, PWD, and the difference between pick-up and slack-off weight; run regular wiper trips.</li>
+<li>Keep ROP steady without peaks. Circulate clean at maximum rate and RPM, reciprocating and racking back one stand per hour.</li>
+</ul>
+<p>See also the topics Hole cleaning by inclination and Barite sag.</p>
+<p class="ref"><b>Further reading:</b> Skalle ch. 6.2 (PDF pp. 72–80).</p>
+</div></details>
