@@ -701,6 +701,25 @@ mark{background:color-mix(in srgb,var(--amber) 35%,transparent);color:inherit;bo
 <p>Lihat juga topik Pressure loss (rugi tekanan sistem) dan Rezim aliran.</p>
 <p class="ref"><b>Pendalaman:</b> Guo dan Liu bab 2 (PDF hlm. 58–59); Skalle bab 4.3–4.4 (PDF hlm. 50–52).</p>
 </div></details>
+<details><summary>Uji dua laju pompa: memisahkan rugi parasitik dan rugi bit</summary><div class="body">
+<p>Skalle memakai cara sederhana untuk optimasi hidrolika di lapangan. Tekanan pompa = rugi tekanan di bit + rugi tekanan di bagian sirkulasi lainnya (rugi parasitik). Rugi parasitik dianggap sebanding dengan panjang sumur dan naik sebagai pangkat dari debit: Δp<sub>loss</sub> = K₁ × D × q<sup>m</sup>.</p>
+<p><b>Cara mencari m dan K₁.</b> Pada kedalaman yang sama, catat tekanan pompa pada dua debit. Kurangi masing-masing dengan rugi bit hasil hitungan nozzle, sehingga didapat dua rugi parasitik. Lalu:</p>
+<ul>
+<li>m = (log Δp<sub>loss2</sub> − log Δp<sub>loss1</sub>) ÷ (log q₂ − log q₁)</li>
+<li>K₁ = Δp<sub>loss2</sub> ÷ (D × q₂<sup>m</sup>)</li>
+</ul>
+<p><b>Contoh ilustrasi (angka kami).</b> Rugi parasitik 1500 psi pada 400 gpm dan 2230 psi pada 500 gpm memberi m = log(2230 ÷ 1500) ÷ log(1,25) ≈ 1,78.</p>
+<p><b>Membaca m.</b> Bila aliran di drill string dan annulus sebagian besar turbulen, m mendekati 2,0; bila seluruhnya laminer, m mendekati indeks power law n. Biasanya di antara keduanya tetapi lebih dekat ke 2,0, karena rugi turbulen di dalam pipa lebih dominan daripada rugi laminer di annulus. Nilai m inilah yang dipakai di kriteria horsepower dan impact force bit.</p>
+<p><b>Batas kecepatan annulus di sumur tegak menurut Skalle:</b></p>
+<ul>
+<li>Atas: tidak boleh turbulen di sekitar drill collar. Di sumur horizontal, turbulen di annulus BHA biasanya diterima karena membantu mengangkat cuttings, asal ECD mengizinkan.</li>
+<li>Bawah: konsentrasi cuttings di annulus terbesar harus di bawah 4 % volume; di atas itu masalah akibat akumulasi cuttings, seperti pipa terjepit, cenderung naik. Debit minimum ini disebut required flow rate.</li>
+</ul>
+<p><b>Pilih liner dulu.</b> Required flow rate menentukan liner: pilih liner terkecil yang masih bisa memberi debit itu, karena liner kecil memberi tekanan maksimum tertinggi. Karena kebutuhan hole cleaning, Skalle menilai debit sering lebih penting daripada tekanan, jadi pakai debit dan RPM maksimum yang dianjurkan untuk tiap trayek, asal tidak melewati batas peralatan atas, alat bawah, dan tekanan rekah.</p>
+<p>Untuk tiga nozzle, diameter nozzle ekuivalen tunggal: d<sub>e</sub>² = d₁² + d₂² + d₃²; bila ketiganya sama, d<sub>e</sub> = d₁ × √3.</p>
+<p>Lihat juga topik Hidrolika bit: HSI, impact force, dan batasnya.</p>
+<p class="ref"><b>Pendalaman:</b> Skalle bab 5.1–5.3 (PDF hlm. 54–60).</p>
+</div></details>
 </div>
 
 <div class="blk" data-cat="wbm"><h3>Sistem water-base mud</h3>
@@ -1542,6 +1561,38 @@ mark{background:color-mix(in srgb,var(--amber) 35%,transparent);color:inherit;bo
 <tr><td>Surfaktan spacer</td><td>Membuat pipa kembali basah-air setelah lumpur dan solvent, tanpa membuat barite basah-air mengendap keras</td></tr>
 </table></div>
 <p class="ref"><b>Pendalaman:</b> M-I bab 21B (PDF hlm. 659–664).</p>
+</div></details>
+<details><summary>Masalah pemboran gas dan cara mengatasinya</summary><div class="body">
+<p>Pemboran dengan udara, nitrogen, atau gas alam dipakai untuk interval yang keras dan kering. Menurut Guo dan Liu, penyebab utama hampir semua masalahnya adalah <b>laju injeksi gas yang kurang</b>; sebaliknya, gas berlebih dan orifice bit yang kecil memicu bit balling es atau hidrat, washout, dan lubang bengkok.</p>
+<div class="tw"><table>
+<tr><th>Masalah</th><th>Penyebab</th><th>Cara mengatasi (Guo dan Liu)</th></tr>
+<tr><td>Lubang tidak stabil</td><td>Tekanan gas hampir tidak menopang dinding; formasi lunak atau kaya clay peka air</td><td>Mist berinhibisi (3–4 % KCl plus sabun), tambah polimer; untuk mencegah slug: per barel air 1/8 lb PAC atau CMC, 1/8 lb xanthan, dan foamer 1 % berat air. Bila tetap runtuh: bor cepat lalu pasang casing, atau pindah ke foam</td></tr>
+<tr><td>Mud ring</td><td>Cuttings menumpuk di atas bahu drill collar, tempat energi kinetik gas paling rendah; formasi lembab mengubahnya menjadi cincin lumpur yang menyempitkan aliran</td><td>Naikkan laju gas (paling efektif). Bila tidak bisa: tambah deterjen mulai 1–2 % (sekitar 1–2 qt/bbl) sampai busa tipis terlihat di blooey line, titik awal sekitar 8 bbl/jam air. Jangan matikan gas dan terus gerakkan pipa</td></tr>
+<tr><td>Air formasi</td><td>Cairan menumpuk di dasar, menaikkan tekanan, menekan gas, dan kecepatan gas turun</td><td>Naikkan laju gas sampai energi kinetiknya cukup, atau turunkan tegangan antarmuka dengan surfaktan; bila influx besar, pindah ke foam (ROP turun)</td></tr>
+<tr><td>Bit balling</td><td>Padatan terlalu banyak, gas kurang, formasi "menangis"</td><td>Naikkan laju gas, tambah deterjen atau drying agent, atau pindah ke mist</td></tr>
+<tr><td>Bit balling es atau hidrat</td><td>Gas yang mengembang di orifice bit mendingin (Joule-Thomson) sampai di bawah titik beku atau titik embun</td><td>Kurangi laju gas agar tidak sonik, pakai bit dengan orifice besar tanpa nozzle</td></tr>
+<tr><td>Washout dan lubang bengkok</td><td>Gas berkecepatan tinggi dari bit, gas dingin, atau erosi di bagian atas</td><td>Kurangi laju gas, orifice besar, flow diverging joint di bahu collar; casing lebih dalam bila formasi atas lunak</td></tr>
+</table></div>
+<p><b>Kenapa air lebih sulit daripada cuttings.</b> Guo dan Liu memakai kriteria energi kinetik minimum: untuk mengangkat cairan dibutuhkan 0,0576 × √(tegangan antarmuka × densitas cairan). Untuk air (60 dyne/cm, 65 lb/ft³) hasilnya sekitar 3,6 lbf-ft/ft³, lebih besar dari 3 yang cukup untuk cuttings. Untuk minyak (20 dyne/cm, 45 lb/ft³) hanya sekitar 1,7, sehingga influx minyak jarang menjadi masalah. Contoh di buku: menurunkan tegangan antarmuka dari 60 ke 40 dyne/cm dengan surfaktan menurunkan kebutuhan udara dari 1200 ke 1000 scf/menit.</p>
+<p><b>Aliran sonik di bit.</b> Bila rasio tekanan hilir terhadap hulu di orifice turun di bawah rasio kritis (sekitar 0,53 untuk udara), aliran menjadi sonik dan tekanan di bawah bit tidak lagi terbaca di standpipe. Cuttings atau mud ring bisa menumpuk di annulus sementara tekanan standpipe tampak normal, lalu pipa terjepit beberapa menit kemudian. Pada rasio kritis itu suhu absolut gas tinggal sekitar 84 %. Karena itu Guo dan Liu menyarankan nozzle atau orifice besar di semua pemboran gas.</p>
+<p><b>Korosi.</b> Terjadi di sistem basah (mist dan foam). Jaga pH di atas 9 di blooey line. KCl dinilai lebih baik daripada lime atau semen (yang meninggalkan kerak dan merusak foamer) dan caustic (buffernya lemah). Inhibitor anionik lebih cocok dengan foamer; inhibitor kationik cenderung merusak busa.</p>
+<p><b>Keselamatan.</b> Hindari udara saat menembus zona hidrokarbon karena kebakaran di lubang bisa terjadi saat hidrokarbon bertemu oksigen dan panas gesekan pipa dengan mud ring; bila terpaksa, pakai mist atau foam. Gas alam di permukaan harus di-flare. Pasang float sekitar setiap 12 joint, dua di antaranya dekat permukaan. Bila H₂S terdeteksi, hentikan pemboran.</p>
+<p class="ref"><b>Pendalaman:</b> Guo dan Liu bab 7 (PDF hlm. 174–190).</p>
+</div></details>
+<details><summary>Jendela laju gas dan cairan untuk UBD dengan cairan aerasi</summary><div class="body">
+<p>Pada underbalanced drilling dengan cairan aerasi, tekanan dasar lubang diatur oleh tiga hal: tekanan choke permukaan, laju cairan, dan laju injeksi gas. Guo dan Ghalambor merumuskan <b>gas-liquid rate window (GLRW)</b>: daerah kombinasi laju gas dan cairan yang aman dipakai.</p>
+<div class="tw"><table>
+<tr><th>Batas</th><th>Syarat</th><th>Artinya</th></tr>
+<tr><td>Kiri (gas minimum)</td><td>Tekanan dasar lubang saat mengalir = tekanan pori − selisih underbalance minimum</td><td>Gas kurang: sumur tidak lagi underbalanced</td></tr>
+<tr><td>Kanan (gas maksimum)</td><td>Tekanan dasar lubang saat sirkulasi berhenti (tanpa gesekan) = tekanan collapse formasi</td><td>Gas berlebih: saat sirkulasi berhenti lubang bisa runtuh</td></tr>
+<tr><td>Bawah (cairan minimum)</td><td>Energi kinetik cukup untuk mengangkat cuttings, konservatif 3 lbf-ft/ft³ dihitung dari cairan saja</td><td>Cairan kurang: hole cleaning buruk</td></tr>
+<tr><td>Atas</td><td>Batas washout; belum ada metode desain</td><td>Pakai log caliper dan pengalaman lokal</td></tr>
+</table></div>
+<p><b>Contoh Guo dan Liu</b> (lubang 7⅞ in, pipa 4½ in, 5000 ft, tekanan reservoir 2300 psia, underbalance 300 psi, collapse 1500 psia): kombinasi pada batas kiri mulai sekitar 90 scfm pada 100 gpm sampai 720 scfm pada 400 gpm; batas kanan sekitar 340 scfm pada 100 gpm sampai 790 scfm pada 400 gpm. Energi kinetik cairan 3 lbf-ft/ft³ dicapai sekitar 187 gpm. Daerah yang bisa dipakai ternyata sempit. Semua kombinasi di dalam jendela aman, tetapi yang dekat batas bawah paling hemat energi pompa dan kompresor.</p>
+<p><b>Berapa besar underbalance.</b> Menurut Guo dan Ghalambor, selisih tekanan harus cukup besar untuk melawan tekanan kapiler yang menyedot air ke zona produktif (di reservoir basah-air, imbibisi air menurunkan permeabilitas efektif hidrokarbon), tetapi cukup kecil agar open hole tidak runtuh dan separator serta tangki sanggup menampung influx. Tekanan kapiler awal biasanya terlalu tinggi untuk diimbangi; yang perlu diimbangi adalah tekanan kapiler kritis, titik ketika air mulai mengisi pori besar.</p>
+<p><b>Collapse.</b> Analisis butuh tegangan in-situ (besaran dan arah), tekanan pori, sifat elastis, dan parameter kekuatan batuan. Tegangan horizontal minimum bisa diperkirakan dari ISIP uji mini-frac. Contoh di buku: dengan fluida setara 6,41 ppg, lubang yang dibor ke arah tegangan horizontal minimum runtuh bila inklinasinya di atas 45°.</p>
+<p>Lihat juga topik Air, mist, foam, dan lumpur aerasi.</p>
+<p class="ref"><b>Pendalaman:</b> Guo dan Liu bab 9.3 (PDF hlm. 227–241).</p>
 </div></details>
 </div>
 
