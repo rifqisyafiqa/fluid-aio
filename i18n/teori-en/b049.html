@@ -1,0 +1,47 @@
+<details data-k="operasi|Hitungan bubur semen: aditif, air, yield, dan densitas"><summary>Cement slurry calculations: additives, water, yield, and density</summary><div class="body">
+<p>Field cement slurry calculations use one sack of cement (94 lb) as the basis. Dry additives are usually given as percent by weight of cement, so additive weight = percent × 94 lb per sack.</p>
+<ul>
+<li>Water per sack = cement water requirement + additive water requirement (gal/sk).</li>
+<li>Slurry volume per sack (gal) = 94 ÷ (cement SG × 8.33) + additive weight ÷ (additive SG × 8.33) + water volume.</li>
+<li>Yield (ft³/sk) = slurry volume (gal/sk) ÷ 7.48.</li>
+<li>Slurry density (lb/gal) = (94 + additive weight + 8.33 × water volume) ÷ slurry volume.</li>
+</ul>
+<div class="tw"><table>
+<tr><th>Cement or additive</th><th>Water (gal per 94 lb sack)</th><th>SG</th></tr>
+<tr><td>API class A and B cement</td><td>5.2</td><td>3.14</td></tr>
+<tr><td>Class C</td><td>6.3</td><td>3.14</td></tr>
+<tr><td>Class D, E, F, H</td><td>4.3</td><td>3.14</td></tr>
+<tr><td>Class G</td><td>5.0</td><td>3.14</td></tr>
+<tr><td>Hematite</td><td>0.34</td><td>5.02</td></tr>
+<tr><td>Ilmenite</td><td>0</td><td>4.67</td></tr>
+<tr><td>Barite</td><td>2.5</td><td>4.23</td></tr>
+<tr><td>Sand</td><td>0</td><td>2.63</td></tr>
+</table></div>
+<p><b>Lapeyrouse example 1</b> (class A + 4 % bentonite, bentonite SG 2.65): bentonite 3.76 lb/sk; water 5.1 (cement) + 2.6 (bentonite) = 7.7 gal/sk; slurry volume 3.59 + 0.17 + 7.7 = 11.46 gal/sk; yield 1.53 ft³/sk; density 14.13 lb/gal.</p>
+<p><b>Finding water for a target density (material balance).</b> When slurry density is fixed, water becomes the unknown y. Lapeyrouse example 2 (class H + 6 % bentonite, target 14.0 lb/gal): mass per sack = 94 + 5.64 + 8.33y; volume = 3.6 + 0.26 + y. From 99.64 + 8.33y = 14.0 × (3.86 + y), y ≈ 8.0 gal/sk, yield 1.59 ft³/sk, and the density check gives 14.0 lb/gal.</p>
+<p><b>Weighted cement.</b> The same method finds how many lb of weighting agent per sack reach a target density. Lapeyrouse example: raising class H to 17.5 lb/gal needs about 15 lb of hematite per sack.</p>
+<p>Some additives are calculated from the weight of mixing water rather than the weight of cement; follow the units written in the cement program.</p>
+<p>See also the topic Cement volumes, sack counts, and balanced plugs.</p>
+<p class="ref"><b>Further reading:</b> Lapeyrouse ch. 2 (PDF pp. 56–63).</p>
+</div></details>
+<details data-k="operasi|Volume semen, jumlah sak, dan balanced plug"><summary>Cement volumes, sack counts, and balanced plugs</summary><div class="body">
+<p>Capacities come from diameters in inches: ft³/ft = D² ÷ 183.35 and bbl/ft = D² ÷ 1029.4; for an annulus use (hole D² − pipe D²).</p>
+<p><b>Sacks when the cemented length is set:</b></p>
+<ul>
+<li>Lead sacks = lead length × annular capacity × excess factor ÷ lead yield.</li>
+<li>Tail sacks in the annulus = tail length × annular capacity × excess ÷ tail yield; plus sacks for the shoe track = float-collar-to-shoe length × casing capacity ÷ tail yield (no excess).</li>
+<li>Displacement to bump the plug = (casing depth − shoe-track length) × casing capacity (bbl/ft); strokes = volume ÷ pump output.</li>
+</ul>
+<p><b>Lapeyrouse example</b> (13⅜ in casing, ID 12.615 in, in 17½ in hole to 3000 ft; float collar 44 ft above the shoe; 50 % excess; lead 2000 ft at 1.59 yield; tail 1000 ft at 1.15 yield; pump 0.112 bbl/stroke): annular capacity 0.6946 ft³/ft; lead 1311 sacks; tail 906 + 33 = 939 sacks; displacement (3000 − 44) × 0.1545 ≈ 456.7 bbl, about 4078 strokes.</p>
+<p><b>When the sack count is set</b>, work backwards: slurry volume = sacks × yield; subtract the cement left in the casing (from the cementing tool to the shoe); the rest ÷ annular capacity ÷ excess = cement height in the annulus; top of cement = casing depth − that height.</p>
+<p><b>Balanced plug.</b> The aim is equal cement heights inside the pipe and in the annulus when pumping stops, so the plug does not move as the pipe is pulled. Lapeyrouse steps:</p>
+<ul>
+<li>Sacks = plug length × hole capacity × excess ÷ yield.</li>
+<li>Spacer behind the slurry = annular capacity (ft/bbl) ÷ excess × spacer ahead (bbl) × pipe capacity (bbl/ft), so the spacer height in the pipe matches the annulus.</li>
+<li>Plug length before pulling the pipe = sacks × yield ÷ (annular capacity × excess + pipe capacity).</li>
+<li>Mud to spot the plug = (pipe length − plug length) × pipe capacity − spacer behind.</li>
+</ul>
+<p><b>Lapeyrouse example:</b> 300 ft plug at 5000 ft, 8½ in hole, 3½ in DP (ID 2.764 in), 10 bbl water ahead, yield 1.15, 25 % excess: 129 sacks; spacer behind about 1.0 bbl; plug length before pulling about 329 ft; displacement mud about 33.6 bbl.</p>
+<p>Pipe and annular capacities can also be calculated in the Circulation and hydraulics tab.</p>
+<p class="ref"><b>Further reading:</b> Lapeyrouse ch. 2 (PDF pp. 63–74).</p>
+</div></details>

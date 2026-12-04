@@ -1959,6 +1959,53 @@ mark{background:color-mix(in srgb,var(--amber) 35%,transparent);color:inherit;bo
 <p>Hitungan output pompa dan waktu sirkulasi ada di tab Sirkulasi.</p>
 <p class="ref"><b>Pendalaman:</b> Guo dan Liu bab 3 (PDF hlm. 86–98).</p>
 </div></details>
+<details><summary>Hitungan bubur semen: aditif, air, yield, dan densitas</summary><div class="body">
+<p>Hitungan bubur semen di lapangan memakai satu sak semen (94 lb) sebagai basis. Aditif kering biasanya dinyatakan sebagai persen berat semen, jadi berat aditif = persen × 94 lb per sak.</p>
+<ul>
+<li>Air per sak = kebutuhan air semen + kebutuhan air aditif (gal/sak).</li>
+<li>Volume bubur per sak (gal) = 94 ÷ (SG semen × 8,33) + berat aditif ÷ (SG aditif × 8,33) + volume air.</li>
+<li>Yield (ft³/sak) = volume bubur (gal/sak) ÷ 7,48.</li>
+<li>Densitas bubur (lb/gal) = (94 + berat aditif + 8,33 × volume air) ÷ volume bubur.</li>
+</ul>
+<div class="tw"><table>
+<tr><th>Semen atau aditif</th><th>Air (gal per sak 94 lb)</th><th>SG</th></tr>
+<tr><td>Semen API kelas A dan B</td><td>5,2</td><td>3,14</td></tr>
+<tr><td>Kelas C</td><td>6,3</td><td>3,14</td></tr>
+<tr><td>Kelas D, E, F, H</td><td>4,3</td><td>3,14</td></tr>
+<tr><td>Kelas G</td><td>5,0</td><td>3,14</td></tr>
+<tr><td>Hematit</td><td>0,34</td><td>5,02</td></tr>
+<tr><td>Ilmenit</td><td>0</td><td>4,67</td></tr>
+<tr><td>Barite</td><td>2,5</td><td>4,23</td></tr>
+<tr><td>Pasir</td><td>0</td><td>2,63</td></tr>
+</table></div>
+<p><b>Contoh Lapeyrouse 1</b> (kelas A + 4 % bentonite, SG bentonite 2,65): bentonite 3,76 lb/sak; air 5,1 (semen) + 2,6 (bentonite) = 7,7 gal/sak; volume bubur 3,59 + 0,17 + 7,7 = 11,46 gal/sak; yield 1,53 ft³/sak; densitas 14,13 lb/gal.</p>
+<p><b>Mencari air untuk densitas target (neraca massa).</b> Bila densitas bubur sudah ditentukan, air dijadikan variabel y. Contoh Lapeyrouse 2 (kelas H + 6 % bentonite, target 14,0 lb/gal): massa per sak = 94 + 5,64 + 8,33y; volume = 3,6 + 0,26 + y. Dari 99,64 + 8,33y = 14,0 × (3,86 + y) didapat y ≈ 8,0 gal/sak, yield 1,59 ft³/sak, dan densitas cek 14,0 lb/gal.</p>
+<p><b>Semen berat.</b> Cara yang sama dipakai untuk mencari berapa lb pemberat per sak agar mencapai densitas target. Contoh Lapeyrouse: kelas H dinaikkan ke 17,5 lb/gal butuh sekitar 15 lb hematit per sak.</p>
+<p>Sebagian aditif dihitung dari berat air campuran, bukan dari berat semen; ikuti satuan yang tertulis di program semen.</p>
+<p>Lihat juga topik Volume semen, jumlah sak, dan balanced plug.</p>
+<p class="ref"><b>Pendalaman:</b> Lapeyrouse bab 2 (PDF hlm. 56–63).</p>
+</div></details>
+<details><summary>Volume semen, jumlah sak, dan balanced plug</summary><div class="body">
+<p>Kapasitas dihitung dari diameter dalam inci: ft³/ft = D² ÷ 183,35 dan bbl/ft = D² ÷ 1029,4; untuk annulus pakai (D lubang² − D pipa²).</p>
+<p><b>Jumlah sak bila panjang yang disemen sudah ditentukan:</b></p>
+<ul>
+<li>Sak lead = panjang lead × kapasitas annulus × faktor excess ÷ yield lead.</li>
+<li>Sak tail di annulus = panjang tail × kapasitas annulus × excess ÷ yield tail; ditambah sak untuk shoe track = panjang float collar ke shoe × kapasitas casing ÷ yield tail (tanpa excess).</li>
+<li>Volume pendorong sampai plug mendarat = (kedalaman casing − panjang shoe track) × kapasitas casing (bbl/ft); stroke = volume ÷ output pompa.</li>
+</ul>
+<p><b>Contoh Lapeyrouse</b> (casing 13⅜ in, ID 12,615 in, di lubang 17½ in sampai 3000 ft; float collar 44 ft di atas shoe; excess 50 %; lead 2000 ft yield 1,59; tail 1000 ft yield 1,15; pompa 0,112 bbl/stroke): kapasitas annulus 0,6946 ft³/ft; lead 1311 sak; tail 906 + 33 = 939 sak; pendorong (3000 − 44) × 0,1545 ≈ 456,7 bbl, sekitar 4078 stroke.</p>
+<p><b>Bila jumlah sak sudah ditentukan</b>, kebalikannya: volume bubur = sak × yield; kurangi semen yang tertinggal di casing (dari alat penyemenan sampai shoe); sisanya ÷ kapasitas annulus ÷ excess = tinggi semen di annulus; top of cement = kedalaman casing − tinggi itu.</p>
+<p><b>Balanced plug.</b> Tujuannya membuat tinggi semen di dalam pipa dan di annulus sama saat pemompaan berhenti, supaya plug tidak bergerak saat pipa dicabut. Langkah Lapeyrouse:</p>
+<ul>
+<li>Sak = panjang plug × kapasitas lubang × excess ÷ yield.</li>
+<li>Spacer di belakang semen = kapasitas annulus (ft/bbl) ÷ excess × spacer di depan (bbl) × kapasitas pipa (bbl/ft), supaya tinggi spacer di pipa sama dengan di annulus.</li>
+<li>Panjang plug sebelum pipa dicabut = sak × yield ÷ (kapasitas annulus × excess + kapasitas pipa).</li>
+<li>Volume lumpur pendorong = (panjang pipa − panjang plug) × kapasitas pipa − spacer di belakang.</li>
+</ul>
+<p><b>Contoh Lapeyrouse:</b> plug 300 ft di 5000 ft, lubang 8½ in, DP 3½ in (ID 2,764 in), air 10 bbl di depan, yield 1,15, excess 25 %: 129 sak; spacer di belakang sekitar 1,0 bbl; panjang plug sebelum cabut sekitar 329 ft; lumpur pendorong sekitar 33,6 bbl.</p>
+<p>Kapasitas pipa dan annulus juga bisa dihitung di tab Sirkulasi dan hidrolika.</p>
+<p class="ref"><b>Pendalaman:</b> Lapeyrouse bab 2 (PDF hlm. 63–74).</p>
+</div></details>
 </div>
 <div class="blk" data-cat="kamus"><h3>Kamus istilah</h3>
 <p class="hint">Definisi singkat yang ditulis ulang dari buku sumber, urut abjad. Ketik istilahnya di kotak cari untuk langsung melihat definisinya.</p>
