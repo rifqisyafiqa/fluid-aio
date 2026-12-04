@@ -1,0 +1,172 @@
+<details data-k="reologi|Hidrolika bit: HSI, impact force, dan batasnya"><summary>Bit hydraulics: HSI, impact force, and their limits</summary><div class="body">
+<p>Mud leaving the nozzles has two jobs: deliver energy to the rock face and sweep cuttings from under the bit before they are reground. The measures M-I uses:</p>
+<div class="tw"><table>
+<tr><th>Measure</th><th>Formula</th><th>M-I guideline</th></tr>
+<tr><td>Nozzle velocity</td><td>Vn (ft/sec) = 417.2 × Q ÷ (Dn1² + Dn2² + …), Q in gpm, Dn in 1/32 in</td><td>250–450 ft/sec; above 450 it can erode the bit cutting structure</td></tr>
+<tr><td>Hydraulic horsepower at the bit</td><td>hhpb = Q × Pbit ÷ 1,740</td><td>Cannot exceed system hhp = Ptotal × Q ÷ 1,714</td></tr>
+<tr><td>HSI</td><td>1.27 × hhpb ÷ (bit diameter)²</td><td>2.5–5.0 for most rock bits</td></tr>
+<tr><td>Impact force</td><td>IF (lb) = Vn × Q × ρ ÷ 1,930</td><td>Divide by bit area for IF per in²</td></tr>
+<tr><td>Pressure loss at the bit</td><td>Pbit ÷ Ptotal × 100</td><td>50–65 % of circulating pressure</td></tr>
+</table></div>
+<p><b>Two ways to optimize.</b> A system is considered optimized for impact force when about 50 % of circulating pressure is lost at the bit, and for hydraulic horsepower at about 65 %. In soft offshore formations where connection time limits progress, M-I favors flow rate and impact force so the bit and BHA do not ball and the hole stays clean. In hard shales at depth, chip hold-down and fines under the bit are the limit, so optimizing hydraulic horsepower (65 %) pays off. In hard rock, bit–formation interaction matters more to ROP than hydraulics.</p>
+<p><b>Limits:</b></p>
+<ul>
+<li>Nozzle shear rates above 100,000 s⁻¹ have been linked to hole washout.</li>
+<li>As the well deepens, string and annulus losses rise, so the share left for the bit shrinks. Flow rate may be reduced to keep the bit share, but it must stay high enough for hole cleaning.</li>
+<li>Do not size nozzles so small that LCM cannot pass. M-I mentions blanking one nozzle so the others can be larger.</li>
+<li>Part of the flow never reaches the bit: some MWD/LWD tools bypass up to 5 %, and motors (PDM, turbine) typically 2–10 % to cool the bearings. Subtract it when calculating bit hydraulics, but use the full rate for the string and annulus.</li>
+</ul>
+<p>Bottom-hole cleaning is also helped by extended nozzles, a blanked nozzle (better crossflow), or a center jet to prevent cone balling. The hydraulics calculator is in the Circulation and hydraulics tab.</p>
+<p class="ref"><b>Further reading:</b> M-I ch. 5 (PDF p. 194–197).</p>
+</div></details>
+<details data-k="korosi|Oksigen, scavenger, inhibitor, dan bakteri"><summary>Oxygen, scavengers, inhibitors, and bacteria</summary><div class="body">
+<p>According to M-I, dissolved oxygen is the leading cause of corrosion in water-base mud. It keeps entering through the shakers, hopper, pit agitators, leaking centrifugal pump packing and hydrocyclones, and it is always present in makeup water. Trapped air dissolves as soon as it is pressured downhole, so total oxygen can exceed the surface solubility. Cold surface mud holds more oxygen. Even traces cause pitting, and oxygen worsens attack by CO₂ and H₂S.</p>
+<p><b>Systems at risk.</b> Deflocculated mud with low gels releases air more easily. Non-dispersed polymer muds, seawater and saturated salt muds tend to trap air, and low salt levels (KCl, for example) accelerate corrosion. Lignosulfonate, tannin and lignite react with oxygen and so act as scavengers too.</p>
+<p><b>Cut air entry at surface</b> (M-I):</p>
+<ul>
+<li>Run the hopper only when needed, and avoid a foamy hopper discharge right in front of the pump suction.</li>
+<li>Use defoamer when needed.</li>
+<li>Keep the suction pit full so mixers do not form a vortex.</li>
+<li>Replace leaking centrifugal pump packing.</li>
+</ul>
+<p><b>Oxygen scavenger (sulfite).</b> Ammonium bisulfite or sodium sulfite converts oxygen to sulfate. Because oxygen content swings as equipment is switched on and off, M-I does not dose stoichiometrically but injects scavenger until a sulfite residual shows in the flow line filtrate:</p>
+<ul>
+<li>Start at about 2 gal/hr until 50–100 mg/L excess sulfite appears at the flow line, then hold it; maintenance is usually 24–50 gal/day.</li>
+<li>Seawater and KCl muds may need 200–500 mg/L.</li>
+<li>Free calcium consumes sulfite. M-I recommends Ca²⁺ below 200 mg/L, and pretreating makeup seawater with 1.5 lb/bbl caustic soda.</li>
+<li>Add it as close to the pump suction as possible, below the mud surface, with a chemical injection pump; not through the hopper or at the shaker. Turn the injection pump off while tripping.</li>
+</ul>
+<p><b>Inhibitors.</b> There are passivating inhibitors (M-I example: an organophosphorus product at 2–5 gal per 100 bbl of circulating mud, not for packer fluids) and filming amines that adsorb on steel as an oil-wet film. Amines work best sprayed on or slugged directly onto pipe that is clean of scale; they give no protection under scale or pipe rubbers.</p>
+<p><b>Scale.</b> CaCO₃ or CaSO₄ deposits on pipe shield the steel beneath from inhibitors and set up concentration-cell corrosion. The risk rises when CO₂ is treated with lime or gypsum, so M-I adds an organic phosphate scale inhibitor.</p>
+<p><b>Bacteria.</b> Sulfate-reducing bacteria turn sulfate into sulfide (a source of H₂S). They thrive in low-oxygen water at pH 5.5–8.5 and do the most damage in stored muds and packer fluids. M-I treatment: pH 11.5 or higher, salt to saturation if the mud is salty, and a biocide (for example 25 % glutaraldehyde at 0.4–8.0 gal per 100 bbl). Biocide also prevents starch fermentation. Treat the makeup water too, and track bacteria counts by serial dilution in broth bottles.</p>
+<p class="ref"><b>Further reading:</b> M-I ch. 19 (PDF p. 592–603), corrosive environments table on p. 597–598 and additives table on p. 603.</p>
+</div></details>
+<details data-k="komplesi|Coring fluid: menjaga inti tetap tidak terinvasi"><summary>Coring fluid: keeping the core uninvaded</summary><div class="body">
+<p>Cores are the largest formation samples that can be taken, usually in 30–90 ft sections, and are the most reliable data for lithology, saturation, porosity and permeability. Since coring is expensive, the mud is designed so that data is not spoiled. According to M-I a coring fluid must:</p>
+<ul>
+<li>deliver core with an uninvaded center;</li>
+<li>have a filtrate that does not change connate water saturation or rock wettability, nor affect geological interpretation;</li>
+<li>still have the properties needed to cut and retrieve the core and keep the hole stable and safe.</li>
+</ul>
+<div class="tw"><table>
+<tr><th>Element</th><th>M-I guidance</th></tr>
+<tr><td>Low HTHP filtrate</td><td>The best indicator of a tight cake on the core. WBM: prehydrated bentonite and fluid loss polymers; OBM: asphalt-type additives.</td></tr>
+<tr><td>Bridging agent</td><td>Calcium carbonate sized one-half to one-third of the largest pore throat; at least about 30 lb/bbl, some formations need more.</td></tr>
+<tr><td>Filtrate composition</td><td>Fresh water, brine or oil, decided by the planned core analysis.</td></tr>
+<tr><td>Organic material</td><td>Can distort geological interpretation; use it only if the coring program allows.</td></tr>
+<tr><td>Tracers</td><td>Quantify filtrate invasion and prove the core center is clean. WBM: nitrates or bromides; OBM: special tracers such as iodonaphthalene.</td></tr>
+</table></div>
+<p><b>Three types</b> (M-I):</p>
+<ul>
+<li><b>Modified drilling fluid.</b> Most common for heavy muds and exploration wells. In WBM, HTHP filtrate is lowered and bridging added; in an OBM containing asphalt, adding bridging is usually enough.</li>
+<li><b>"Bland" WBM.</b> No organic material: bentonite, fluid loss polymers and calcium carbonate.</li>
+<li><b>Oil-base coring fluid.</b> Usually water-free with limited emulsifier; used in oil-producing formations.</li>
+</ul>
+<p>Amoco explains the benefit of water-free oil coring fluids: the filtrate does not react with clays in sandstone pores, and without strong emulsifying surfactants there is less risk of emulsion block and the rock keeps its natural wettability.</p>
+<p>M-I recommends sampling the coring fluid and the materials used to build it on every coring job.</p>
+<p class="ref"><b>Further reading:</b> M-I ch. 21C (PDF p. 676–678); Amoco section 10 (PDF p. 371).</p>
+</div></details>
+<details data-k="komplesi|Packer fluid: syarat dan pilihannya"><summary>Packer fluid: requirements and options</summary><div class="body">
+<p>A packer fluid is left in the tubing–casing annulus after completion. It provides hydrostatic pressure on the annulus side so that pressure loads on tubing and casing are balanced. Since it may sit for years until the next workover, Amoco says its main requirement is stability:</p>
+<ul>
+<li>it must not set up or let solids settle on top of the packer;</li>
+<li>it must inhibit corrosion, through oil-wet surfaces or inhibitors;</li>
+<li>it must not damage the formation if the packer leaks;</li>
+<li>it must be heavy enough to balance the expected pressures.</li>
+</ul>
+<div class="tw"><table>
+<tr><th>Type</th><th>Amoco notes</th></tr>
+<tr><td>Drilling WBM</td><td>Generally not recommended, except light muds in shallow, cool wells. Can set up and settle; lime muds are prone to high-temperature gelation; lignosulfonates and other organics release CO₂ and H₂S as they degrade thermally. In Amoco's example table, pH dropped over the years and many tubing or casing strings failed.</td></tr>
+<tr><td>Clear brine</td><td>Solids-free, so it neither settles nor gels; available up to 19.2 lb/gal. Corrosive, reduced with high pH and inhibitors.</td></tr>
+<tr><td>OBM</td><td>The most widely applicable, especially in deep hot wells: stable to temperature and pressure, low corrosivity, not attacked by bacteria. It can still settle, so drill solids are removed and carrying capacity raised; Amoco gives minimum YP and gels for each density.</td></tr>
+</table></div>
+<p><b>Components of a water-based fluid (Amoco):</b></p>
+<ul>
+<li>Acid-soluble viscosifiers: xanthan, HEC, starch derivatives.</li>
+<li>Bridging: graded calcium carbonate, oil-soluble waxes or resins, or graded salt.</li>
+<li>Acid-soluble weighting: calcium carbonate (up to about 14 lb/gal) or iron compounds.</li>
+<li>High pH with caustic soda as the first line of defense against corrosion.</li>
+<li>Active inhibitors (such as oxygen-removing sulfites) or passive ones (film formers on steel).</li>
+</ul>
+<p><b>M-I note on brines:</b> a monovalent brine may be raised to pH 10 with caustic, but do not add caustic to divalent brines (CaCl₂, CaBr₂) because Ca and Mg will precipitate. Sulfate-reducing bacteria do the most damage in stored muds and packer fluids, so a biocide is strongly recommended.</p>
+<p class="ref"><b>Further reading:</b> Amoco section 10 (PDF p. 371–374); M-I ch. 19 (PDF p. 598 and 601–602).</p>
+</div></details>
+<details data-k="komplesi|Air, mist, foam, dan lumpur aerasi"><summary>Air, mist, foam, and aerated mud</summary><div class="body">
+<p>Air is the lightest circulating fluid, so it puts the least pressure on the formation. The result is high ROP, long bit life, and avoided losses. But air-based systems do not give enough bottom-hole pressure for pressured formations, let formation fluids in, and carry a risk of downhole fire. M-I limits them mainly to development wells in areas with well-known geology, especially hard, dry, competent formations.</p>
+<div class="tw"><table>
+<tr><th>System</th><th>Composition (M-I)</th><th>Suited to</th><th>Drawbacks</th></tr>
+<tr><td>Air (dust)</td><td>Air only</td><td>Hard, dry formations; areas with severe losses or slow ROP</td><td>Intolerant of water: wet cuttings form mud rings that can cause stuck pipe or fire; erosion in loose formations; no hydrostatic and no cake</td></tr>
+<tr><td>Mist</td><td>96–99 % air, 1–10 gpm water with 0.25–1 % foamer</td><td>Holes that make water; prevents mud rings; KCl, polymers and corrosion inhibitor can be added</td><td>Wets the wall so shales may slough; about 30 % more air and higher pressure than dust; water influx limited to about 100 gpm</td></tr>
+<tr><td>Foam (stable or stiff)</td><td>55–96 % air, fresh water with 0.5–1 % foamer; stiff foam adds bentonite and polymers</td><td>Low-pressure zones with water influx, severe losses, ECD of 2–4 lb/gal; stiff foam for large holes</td><td>Liquid usually cannot be reused, so chemical and water costs are high; air and foamer must be proportioned exactly</td></tr>
+<tr><td>Aerated mud</td><td>Air injected into a full mud</td><td>Subnormal formations and recurring losses; density 4–8 lb/gal</td><td>Corrosion often severe; unsteady flow (surging) in large holes; extra equipment needed</td></tr>
+</table></div>
+<p><b>Aerated mud</b> should have low gels and low viscosity so air breaks out easily, and good corrosion control. Air is injected directly at the standpipe (most common), through parasite tubing near the casing shoe, or through a microannulus between the casing and a temporary string. M-I says ROP can be 2–3 times that of conventional mud, with normal cake and cuttings.</p>
+<p><b>Hole cleaning with air</b> depends entirely on flow velocity, not viscosity. The common guideline for air drilling is an annular air velocity of at least 3,000 ft/min, calculated at the annular section that is hardest to clean.</p>
+<p><b>Corrosion:</b> M-I recommends raising the injected fluid to pH 11.5 or more, adding inhibitor, and pilot testing makeup water with the foamers for compatibility.</p>
+<p class="ref"><b>Further reading:</b> M-I ch. 21D (PDF p. 679–683) and ch. 19 (PDF p. 598–599).</p>
+</div></details>
+<details data-k="wbm|Glycol (cloud point) dan MMH"><summary>Glycol (cloud point) and MMH</summary><div class="body">
+<p><b>Polyglycol systems.</b> Polyglycol is fully soluble below a certain temperature (the cloud point) and becomes insoluble above it, forming colloidal droplets like a microemulsion. M-I calls this TAME (thermally activated mud emulsion) and treats it as the main inhibition mechanism, beyond simple chemical adsorption. Its effects:</p>
+<ul>
+<li>insoluble glycol adsorbs on shale and forms a barrier to water;</li>
+<li>the droplets and precipitate plug shale pores;</li>
+<li>the cake is thinner and less porous, and HTHP filtrate drops;</li>
+<li>it coats solids and metal surfaces, lubricating and reducing balling.</li>
+</ul>
+<p>How M-I applies it: match the glycol cloud point to the bottom-hole temperature or the formation being drilled, and choose the glycol grade by salinity (M-I lists grades for chlorides below 30,000 mg/L, 30,000–90,000 mg/L, and above 90,000 mg/L). It works better with an inhibitive salt (NaCl or KCl) and an encapsulating polymer. The system is mixed new, not converted from another mud. Glycol content is tracked with a two-stage retort (water distilled at 300 °F, glycol at 950 °F) or a refractometer, and MBT is kept below 20 lb/bbl. Uses named by M-I: depleted sands prone to differential sticking, deepwater, and high-angle wells in reactive formations.</p>
+<p><b>MMH (mixed metal hydroxide) system.</b> The opposite of a dispersed mud: fully hydrated bentonite is deliberately flocculated by positively charged MMH. The result is low PV, high YP, and high but fragile gels, giving excellent hole cleaning and suspension. Consequences:</p>
+<ul>
+<li>even small amounts of anionic material sharply reduce YP, low-shear viscosity and gels; filtration control is practically limited to special starches, and every material is pilot tested first;</li>
+<li>pH is kept at 10.5–11.5 (rheology drops below pH 10), and starch is protected from fermentation with a non-ionic biocide;</li>
+<li>very solids-sensitive: LGS 5 % or less, maximum mud weight about 13 lb/gal.</li>
+</ul>
+<p class="ref"><b>Further reading:</b> M-I ch. 10 (PDF p. 338–340).</p>
+</div></details>
+<details data-k="clay|Thinner dan deflocculant: kapan air, kapan bahan kimia"><summary>Thinners and deflocculants: when water, when chemicals</summary><div class="body">
+<p>The viscosity of a clay mud has two sources: friction between solids (seen in PV) and electrical attraction between particles (seen in YP and gels). Thinners act only on the second.</p>
+<p><b>How they work.</b> According to M-I, the broken edges of clay platelets carry positive charges. Anionic materials (phosphates, tannins, lignite, lignosulfonates, low-molecular-weight synthetic polymers) adsorb on those edges, turning attraction into repulsion. In general, chemicals reduce flocculation in one or more ways: precipitating the contaminant, sequestering it, neutralizing the positive charges on the clay, or encapsulating the particles.</p>
+<div class="tw"><table>
+<tr><th>Type</th><th>M-I notes</th></tr>
+<tr><td>Phosphates (SAPP pH 4.8; tetraphosphate pH 8.0)</td><td>Very strong at small doses, rarely more than 0.2 lb/bbl; also remove Ca and Mg. SAPP suits cement contamination but used continuously makes the mud acidic. Above about 175 °F they revert to orthophosphates and may become flocculants; less effective in salty muds.</td></tr>
+<tr><td>Lignite</td><td>Poorly soluble at low pH, so it is added with caustic (caustic : lignite 1:6 to 1:2); best at pH 9–10.5. Helps oil-in-water emulsions; less effective at high calcium and only moderately effective at high salt.</td></tr>
+<tr><td>Tannin (lignin)</td><td>More soluble at low pH, more effective at low temperature and high salinity than lignite; more expensive and shorter-lasting.</td></tr>
+<tr><td>Lignosulfonate</td><td>Works at all alkaline pH levels and tolerates more salt and calcium. Its pH is about 3, so caustic is added (usually 1 part caustic to 4 parts lignosulfonate). At sufficient concentration it also lowers filtrate.</td></tr>
+</table></div>
+<p><b>Read the symptoms before choosing a treatment</b> (from M-I's example test):</p>
+<ul>
+<li><b>YP up, PV unchanged:</b> chemical flocculation, for example calcium from cement. Water barely helps because it does not remove the cause; a thinner or calcium remover brings YP down.</li>
+<li><b>PV up, YP unchanged:</b> more solids, for example barite. A thinner helps only slightly; water or solids control brings it down.</li>
+<li><b>PV and YP up together:</b> a contaminant plus reactive solids. Both thinner and dilution are needed. Hydratable drill solids always raise viscosity more than the same volume of inert solids.</li>
+</ul>
+<p><b>pH.</b> A bentonite suspension is least viscous at pH 7–9.5; above 9.5 clay dispersion increases and viscosity rises. Muds are almost always kept alkaline (pH above 7). In clay-free xanthan polymer muds, YP and gels are much less affected by flocculation and anionic thinners.</p>
+<p class="ref"><b>Further reading:</b> M-I ch. 4B (PDF p. 141–147).</p>
+</div></details>
+<details data-k="masalah|Torsi, drag, dan lubricant"><summary>Torque, drag, and lubricants</summary><div class="body">
+<p>No hole is truly vertical and the drill string is flexible, so rotating pipe bears against the wall at many points. That friction adds torque; friction when raising and lowering pipe is called drag. In highly deviated holes, holes with frequent direction changes, undergauge holes, or with poor string dynamics, the power lost can become too large (Caenn).</p>
+<p><b>Coefficient of friction</b> μ = force parallel to the surface ÷ normal force. Mud lubricants are judged by how much they lower μ.</p>
+<p><b>Mondshine's test results (quoted by Caenn)</b> corrected some old assumptions:</p>
+<ul>
+<li>Bentonite lowered friction only at low loads (below about 100 psi) and raised it at high loads.</li>
+<li>Oil merely stirred into the mud reduced friction considerably, but had no effect once tightly emulsified.</li>
+<li>Of the many materials tested (diesel, asphalt, graphite, detergents, sulfonates, silicate, fine walnut hulls and others), only a fatty acid, a sulfurized fatty acid, and a blend of triglycerides and alcohols reduced friction in all test muds, including a seawater mud.</li>
+<li>OBM is an excellent torque reducer, but cost and pollution rule it out when torque is the only reason.</li>
+</ul>
+<p><b>Extreme pressure (EP) lubricants</b> based on fatty acids work differently from ordinary lubricants: at very hot metal-to-metal contacts they react with the metal surface and form a strongly bonded film that is not squeezed out.</p>
+<p><b>Tool joint against casing</b> (Bol, quoted by Caenn): small lubricity testers do not represent this contact. In full-scale tests, μ was about 0.15 for oil emulsion muds, 0.35–0.5 for unweighted WBM, and 0.25–0.35 for weighted WBM. Commercial lubricants at 0.5–2 % lowered μ of light muds to about 0.25 and reduced wear, while polymers, diesel and glass beads had no effect. In open hole what matters is friction between the pipe and the mud cake that holds the additives.</p>
+<p>Glass beads have been reported to reduce drag in the field (4 lb/bbl of 44–88 micron beads), although the mechanism is unclear.</p>
+<p><b>Link to differential sticking:</b> the force to pull stuck pipe is proportional to contact area, the difference between mud and pore pressure, and the friction coefficient between pipe and cake. Drag that keeps rising as pipe is pulled is a warning sign.</p>
+<p class="ref"><b>Further reading:</b> Caenn ch. 9 (PDF p. 388–392).</p>
+</div></details>
+<details data-k="masalah|Lumpur dan ROP: tekanan diferensial, viskositas, padatan, bit balling"><summary>Mud and ROP: differential pressure, viscosity, solids, bit balling</summary><div class="body">
+<p>Caenn names density as the mud property with the greatest effect on ROP. The larger the overbalance of mud pressure over pore pressure, the more firmly rock chips are held down on bottom (chip hold-down) and the more likely bottom-hole and bit balling become. The lab and field data Caenn quotes show ROP falling by more than 70 % as differential pressure rises from 0 to 1,000 psi.</p>
+<p><b>Practices recommended by Caenn:</b></p>
+<ul>
+<li>Carry the lowest density that is still safe; where possible use air, gas, foam, or an underbalanced column.</li>
+<li>In normally pressured formations, enough overbalance to build a cake on loose sands is sufficient (100–200 psi). At constant density this overbalance grows with depth: a 10 lb/gal mud with a 0.45 psi/ft pore gradient gives about 70 psi at 1,000 ft and 700 psi at 10,000 ft.</li>
+<li>In geopressured zones well safety comes first. Do not raise mud weight just because gas was swabbed in on a trip; lower the gels or the hoisting speed instead.</li>
+</ul>
+<p><b>Viscosity.</b> Low viscosity speeds ROP mainly by clearing cuttings from under the bit. What matters is the effective viscosity at the shear rate under the bit, not PV or funnel viscosity. Conventional oil muds tend to drill slower because they are thicker; a special low-viscosity invert emulsion (water phase no more than about 15 %) was reported to match water-base muds.</p>
+<p><b>Solids.</b> Solids raise density and viscosity, and even small amounts can cut ROP far more than their viscosity effect explains. In rock that stays in gauge, clear-water drilling uses a flocculant at the flow line and settling pits; settling efficiency falls quickly once solids exceed about 1 % by volume. Weighting materials with a higher SG than barite need less solids volume for the same density.</p>
+<p><b>Bit balling.</b> In hard formations, bit teeth partly clog with cuttings held by the pressure difference (much like differential sticking) that release once filtration equalizes the pressure. Far worse is balling in soft shales and gumbo that absorb water: ductile shale is pressed tightly onto the bit so adhesive forces act (probably hydrogen bonding through water layers), and a ball of shale can cover the whole bit. Field options: reduce bit weight, try to spud the ball off, or pull the bit. On the mud side, Caenn cites an aluminum lignosulfonate chelate that adsorbs on shale surfaces and breaks those hydrogen bonds without flocculating the mud. Bit hydraulics and glycol systems also help reduce balling (see the related topics).</p>
+<p class="ref"><b>Further reading:</b> Caenn ch. 9 (PDF p. 411–414); M-I ch. 5 (PDF p. 196–197).</p>
+</div></details>

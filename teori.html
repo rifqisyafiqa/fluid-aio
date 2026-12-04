@@ -300,6 +300,25 @@ mark{background:color-mix(in srgb,var(--amber) 35%,transparent);color:inherit;bo
 <p>Bila viskositas harus dibangun langsung di air asin, pakai clay berbentuk serat (attapulgite atau sepiolite). Viskositasnya berasal dari bentuk partikel, bukan dari hidrasi, tetapi clay ini tidak membantu filtrat.</p>
 <p class="ref"><b>Pendalaman:</b> M-I bab 4B (PDF hlm. 125–147); Amoco bagian 4 (PDF hlm. 165–200); Caenn bab 4 (PDF hlm. 139–179).</p>
 </div></details>
+<details><summary>Thinner dan deflocculant: kapan air, kapan bahan kimia</summary><div class="body">
+<p>Viskositas lumpur clay berasal dari dua sumber: gesekan antar-padatan (terlihat di PV) dan gaya tarik listrik antar-partikel (terlihat di YP dan gel). Thinner hanya bekerja pada sumber kedua.</p>
+<p><b>Cara kerja.</b> Menurut M-I, tepi lempeng clay yang patah bermuatan positif. Bahan anionik (fosfat, tannin, lignite, lignosulfonate, polimer sintetik berat molekul rendah) menempel di tepi itu, sehingga gaya tarik berubah menjadi tolak-menolak. Secara umum bahan kimia mengurangi flokulasi dengan satu atau beberapa cara: mengendapkan kontaminan, mengikatnya (sequestering), menetralkan muatan positif di clay, atau membungkus partikel.</p>
+<div class="tw"><table>
+<tr><th>Jenis</th><th>Catatan M-I</th></tr>
+<tr><td>Fosfat (SAPP pH 4,8; tetrafosfat pH 8,0)</td><td>Sangat kuat pada dosis kecil, jarang lebih dari 0,2 lb/bbl; juga mengikat Ca dan Mg. SAPP cocok untuk kontaminasi semen, tetapi bila dipakai terus membuat lumpur asam. Di atas sekitar 175 °F berubah menjadi ortofosfat dan bisa berbalik menjadi flokulan; kurang efektif di lumpur asin.</td></tr>
+<tr><td>Lignite</td><td>Kurang larut pada pH rendah, jadi diberi caustic (caustic : lignite 1:6 sampai 1:2); terbaik pada pH 9–10,5. Membantu emulsi minyak dalam air; kurang efektif pada kalsium tinggi dan hanya cukup efektif pada garam tinggi.</td></tr>
+<tr><td>Tannin (lignin)</td><td>Lebih larut pada pH rendah, lebih efektif pada suhu rendah dan salinitas tinggi dibanding lignite; lebih mahal dan efeknya lebih singkat.</td></tr>
+<tr><td>Lignosulfonate</td><td>Bekerja di semua pH basa, tahan garam dan kalsium lebih tinggi. pH-nya sekitar 3, jadi ditambah caustic (umumnya 1 bagian caustic untuk 4 bagian lignosulfonate). Dalam jumlah cukup juga menurunkan filtrat.</td></tr>
+</table></div>
+<p><b>Baca gejalanya sebelum memilih treatment</b> (dari contoh percobaan M-I):</p>
+<ul>
+<li><b>YP naik, PV tetap:</b> flokulasi kimia, misalnya kalsium dari semen. Air hampir tidak menolong karena tidak menghilangkan penyebabnya; thinner atau bahan pengikat kalsium yang menurunkan YP.</li>
+<li><b>PV naik, YP tetap:</b> padatan bertambah, misalnya barite. Thinner hanya sedikit membantu; air atau solids control yang menurunkannya.</li>
+<li><b>PV dan YP naik bersama:</b> kontaminan ditambah padatan reaktif. Perlu thinner dan dilusi. Padatan bor yang terhidrasi selalu menaikkan viskositas lebih banyak daripada padatan inert dengan volume sama.</li>
+</ul>
+<p><b>pH.</b> Viskositas suspensi bentonite paling rendah pada pH 7–9,5; di atas 9,5 dispersi clay bertambah dan viskositas naik. Lumpur hampir selalu dijaga basa (pH di atas 7). Pada lumpur polimer xanthan tanpa clay, YP dan gel jauh kurang terpengaruh flokulasi dan thinner anionik.</p>
+<p class="ref"><b>Pendalaman:</b> M-I bab 4B (PDF hlm. 141–147).</p>
+</div></details>
 </div>
 
 <div class="blk" data-cat="kontam"><h3>Kontaminasi dan penanganannya</h3>
@@ -533,6 +552,27 @@ mark{background:color-mix(in srgb,var(--amber) 35%,transparent);color:inherit;bo
 <p><b>Perhitungan (M-I):</b> saat trip, pipa dipercepat lalu diperlambat di setiap stand, jadi perhitungan surge/swab umumnya memakai kecepatan maksimum sekitar 1,5 kali kecepatan rata-rata pipa, lalu rumus hidrolika API biasa. Mud engineer menjaga reologi dan gel tidak lebih tinggi dari yang dibutuhkan dan memberi reologi terkini untuk perhitungan itu.</p>
 <p class="ref"><b>Pendalaman:</b> M-I bab 18 (PDF hlm. 541–542) dan bab 22A (PDF hlm. 692); Moore bab 7 (PDF hlm. 269–312).</p>
 </div></details>
+<details><summary>Hidrolika bit: HSI, impact force, dan batasnya</summary><div class="body">
+<p>Lumpur yang keluar dari nozzle punya dua tugas: memberi energi ke muka batuan dan menyapu cuttings dari bawah bit sebelum tergerus ulang. Ukuran yang dipakai M-I:</p>
+<div class="tw"><table>
+<tr><th>Ukuran</th><th>Rumus</th><th>Patokan M-I</th></tr>
+<tr><td>Kecepatan nozzle</td><td>Vn (ft/detik) = 417,2 × Q ÷ (Dn1² + Dn2² + …), Q dalam gpm, Dn dalam 1/32 in</td><td>250–450 ft/detik; di atas 450 bisa mengikis struktur potong bit</td></tr>
+<tr><td>Hydraulic horsepower di bit</td><td>hhpb = Q × Pbit ÷ 1.740</td><td>Tidak bisa melebihi hhp sistem = Ptotal × Q ÷ 1.714</td></tr>
+<tr><td>HSI</td><td>1,27 × hhpb ÷ (diameter bit)²</td><td>2,5–5,0 untuk kebanyakan rock bit</td></tr>
+<tr><td>Impact force</td><td>IF (lb) = Vn × Q × ρ ÷ 1.930</td><td>Dibagi luas bit untuk IF per in²</td></tr>
+<tr><td>Rugi tekanan di bit</td><td>Pbit ÷ Ptotal × 100</td><td>50–65 % dari tekanan sirkulasi</td></tr>
+</table></div>
+<p><b>Dua cara optimasi.</b> Sistem dianggap optimum untuk impact force bila sekitar 50 % tekanan sirkulasi hilang di bit, dan optimum untuk hydraulic horsepower bila sekitar 65 %. Di formasi lunak lepas pantai yang lajunya dibatasi waktu menyambung pipa, M-I mengutamakan laju alir dan impact force supaya bit dan BHA tidak balling dan lubang bersih. Di shale keras yang dalam, chip hold-down dan fines di bawah bit menjadi pembatas, jadi optimasi hydraulic horsepower (65 %) lebih menguntungkan. Di batuan keras, interaksi bit dan formasi lebih menentukan ROP daripada hidrolika.</p>
+<p><b>Batasnya:</b></p>
+<ul>
+<li>Laju geser nozzle di atas 100.000 s⁻¹ dikaitkan dengan washout lubang.</li>
+<li>Makin dalam, rugi tekanan di string dan annulus naik sehingga porsi untuk bit mengecil. Laju alir boleh dikurangi untuk menjaga porsi bit, tetapi tetap harus cukup untuk hole cleaning.</li>
+<li>Jangan memperkecil nozzle sampai LCM tidak bisa lewat. M-I menyebut cara menutup satu nozzle (blank) supaya nozzle lainnya bisa lebih besar.</li>
+<li>Sebagian aliran tidak sampai ke bit: beberapa MWD/LWD mem-bypass sampai 5 %, motor (PDM, turbin) umumnya 2–10 % untuk mendinginkan bearing. Kurangi volume itu saat menghitung hidrolika bit, tetapi pakai laju penuh untuk string dan annulus.</li>
+</ul>
+<p>Pembersihan dasar lubang juga dibantu nozzle yang diperpanjang, satu nozzle yang ditutup (aliran silang lebih baik), atau jet tengah untuk mencegah cone balling. Kalkulator hidrolika ada di tab Sirkulasi dan hidrolika.</p>
+<p class="ref"><b>Pendalaman:</b> M-I bab 5 (PDF hlm. 194–197).</p>
+</div></details>
 </div>
 
 <div class="blk" data-cat="wbm"><h3>Sistem water-base mud</h3>
@@ -600,6 +640,23 @@ mark{background:color-mix(in srgb,var(--amber) 35%,transparent);color:inherit;bo
 <p><b>Silicate mud (M-I):</b> silikat terlarut hanya stabil pada pH di atas 10,4 dan tanpa kation divalen. Di bawah pH itu atau bila bertemu Ca/Mg, silikat mengendap dan membentuk lapisan calcium/magnesium silicate yang menutup pori shale. Karena itu pH harus dijaga tinggi.</p>
 <p><b>Formate:</b> brine sodium, potassium, atau cesium formate memberi densitas tanpa padatan pemberat; Caenn membahasnya sebagai fluida pemboran dan komplesi. Cesium formate mahal.</p>
 <p class="ref"><b>Pendalaman:</b> M-I bab 10 (PDF hlm. 314–342, silikat hlm. 341); Caenn (PDF hlm. 523–529); Amoco bab 8 (PDF hlm. 273–334); Baker Hughes bab 2 (PDF hlm. 100–215).</p>
+</div></details>
+<details><summary>Glycol (cloud point) dan MMH</summary><div class="body">
+<p><b>Sistem polyglycol.</b> Polyglycol larut sempurna di bawah suhu tertentu (cloud point) dan menjadi tidak larut di atasnya, membentuk butiran koloid seperti mikroemulsi. M-I menyebut efek ini TAME (thermally activated mud emulsion) dan menjadikannya mekanisme utama inhibisi, lebih dari sekadar adsorpsi kimia. Efeknya:</p>
+<ul>
+<li>glycol yang tidak larut menempel di shale dan menjadi penghalang air;</li>
+<li>butiran dan endapannya menyumbat pori shale;</li>
+<li>cake lebih tipis dan kurang porous, filtrat HTHP turun;</li>
+<li>melapisi padatan dan permukaan logam sehingga melumasi dan mengurangi balling.</li>
+</ul>
+<p>Cara memakainya menurut M-I: samakan cloud point glycol dengan suhu dasar lubang atau formasi yang dibor, dan pilih jenis glycol menurut salinitas (M-I memberi jenis untuk klorida di bawah 30.000 mg/L, 30.000–90.000 mg/L, dan di atas 90.000 mg/L). Kinerjanya lebih baik bersama garam inhibitif (NaCl atau KCl) dan polimer pembungkus. Sistem dibuat baru, bukan dikonversi dari lumpur lain. Kadar glycol dipantau dengan retort dua tahap (air diuapkan pada 300 °F, glycol pada 950 °F) atau refraktometer, dan MBT dijaga di bawah 20 lb/bbl. Penerapan yang disebut M-I: pasir depleted yang rawan differential sticking, laut dalam, dan sumur miring tinggi di formasi reaktif.</p>
+<p><b>Sistem MMH (mixed metal hydroxide).</b> Kebalikan dari lumpur dispersed: bentonite yang sudah terhidrasi penuh sengaja diflokulasi oleh MMH yang bermuatan positif. Hasilnya PV rendah, YP tinggi, dan gel tinggi tetapi rapuh, sehingga hole cleaning dan suspensi sangat baik. Akibatnya:</p>
+<ul>
+<li>bahan anionik, walau sedikit, menurunkan YP, viskositas shear rendah, dan gel secara drastis; filtrasi praktis hanya dengan starch khusus, dan semua bahan diuji pilot dulu;</li>
+<li>pH dijaga 10,5–11,5 (reologi turun di bawah pH 10), dan starch dilindungi dari fermentasi dengan biocide non-ionik;</li>
+<li>sangat peka padatan: LGS 5 % atau kurang, berat lumpur maksimum sekitar 13 lb/gal.</li>
+</ul>
+<p class="ref"><b>Pendalaman:</b> M-I bab 10 (PDF hlm. 338–340).</p>
 </div></details>
 </div>
 
@@ -992,6 +1049,28 @@ mark{background:color-mix(in srgb,var(--amber) 35%,transparent);color:inherit;bo
 <p><b>Pemilihan material untuk lingkungan asam</b> mengikuti standar (NACE). Baja tahan SSC untuk tubing dan casing yang disebut Wan antara lain J55, K55, M65, L80 Type 1, C90 Type 1, dan T95 Type 1; untuk kondisi lebih berat dipakai paduan tahan korosi (baja tahan karat austenitic, martensitic, duplex, atau paduan berbasis nikel).</p>
 <p class="ref"><b>Pendalaman:</b> Wan bab 11 (PDF hlm. 638–721), mekanisme di hlm. 645–661, pemilihan material di hlm. 661–676.</p>
 </div></details>
+<details><summary>Oksigen, scavenger, inhibitor, dan bakteri</summary><div class="body">
+<p>Menurut M-I, oksigen terlarut adalah penyebab utama korosi di lumpur water-base. Oksigen terus masuk lewat shaker, hopper, agitator pit, packing pompa sentrifugal yang bocor, dan hydrocyclone, dan selalu ada di air campuran. Udara yang terperangkap langsung larut begitu tertekan di lubang, jadi kandungan oksigen total bisa melebihi kelarutannya di permukaan. Lumpur permukaan yang dingin menyimpan lebih banyak oksigen. Sedikit oksigen pun cukup untuk pitting, dan oksigen memperparah serangan CO₂ dan H₂S.</p>
+<p><b>Sistem yang rawan.</b> Lumpur deflocculated dengan gel rendah lebih mudah melepas udara. Lumpur polimer non-dispersed, air laut, dan garam jenuh cenderung memerangkap udara, dan garam berkadar rendah (misalnya KCl) mempercepat korosi. Lignosulfonate, tannin, dan lignite bereaksi dengan oksigen sehingga ikut berfungsi sebagai scavenger.</p>
+<p><b>Kurangi udara di permukaan</b> (M-I):</p>
+<ul>
+<li>Jalankan hopper hanya saat perlu, dan hindari buangan hopper berbusa tepat di depan suction pompa.</li>
+<li>Pakai defoamer bila perlu.</li>
+<li>Jaga level suction pit tetap penuh supaya mixer tidak membentuk vortex.</li>
+<li>Ganti packing pompa sentrifugal yang bocor.</li>
+</ul>
+<p><b>Oxygen scavenger (sulfit).</b> Ammonium bisulfite atau sodium sulfite mengikat oksigen menjadi sulfat. Karena kadar oksigen naik-turun saat alat dinyalakan dan dimatikan, M-I tidak memakai dosis stoikiometris, tetapi menginjeksikan scavenger sampai ada sisa sulfit di filtrat flow line:</p>
+<ul>
+<li>Mulai sekitar 2 gal/jam sampai sisa sulfit 50–100 mg/L di flow line, lalu pertahankan; perawatan umumnya 24–50 gal/hari.</li>
+<li>Lumpur air laut dan KCl bisa membutuhkan sisa sulfit 200–500 mg/L.</li>
+<li>Kalsium bebas memakan sulfit. M-I menganjurkan Ca²⁺ di bawah 200 mg/L, dan air laut pengganti diberi caustic soda 1,5 lb/bbl lebih dulu.</li>
+<li>Masukkan sedekat mungkin dengan suction pompa, di bawah permukaan lumpur, dengan pompa injeksi kimia; bukan lewat hopper atau di shaker. Matikan pompa injeksi saat trip.</li>
+</ul>
+<p><b>Inhibitor.</b> Ada inhibitor pasivasi (contoh M-I: produk organofosfor 2–5 gal per 100 bbl lumpur sirkulasi, tidak untuk packer fluid) dan filming amine yang menempel di baja membentuk lapisan oil-wet. Amine paling efektif disemprotkan atau di-slug langsung ke pipa yang bersih dari scale; amine tidak melindungi di bawah scale dan pipe rubber.</p>
+<p><b>Scale.</b> Endapan CaCO₃ atau CaSO₄ di pipa melindungi area di bawahnya dari inhibitor dan memicu korosi sel konsentrasi. Risikonya naik saat CO₂ ditangani dengan lime atau gypsum, sehingga M-I memakai scale inhibitor fosfat organik.</p>
+<p><b>Bakteri.</b> Bakteri pereduksi sulfat mengubah sulfat menjadi sulfida (sumber H₂S). Bakteri ini aktif di lingkungan miskin oksigen dengan pH 5,5–8,5, dan paling merusak di lumpur simpanan dan packer fluid. Penanganan M-I: pH 11,5 atau lebih, garam sampai jenuh bila lumpurnya asin, dan biocide (misalnya glutaraldehyde 25 % pada 0,4–8,0 gal per 100 bbl). Biocide juga mencegah fermentasi starch. Air campuran ikut diolah, dan populasi bakteri dipantau dengan serial dilution di broth bottle.</p>
+<p class="ref"><b>Pendalaman:</b> M-I bab 19 (PDF hlm. 592–603), tabel lingkungan korosif di hlm. 597–598 dan tabel aditif di hlm. 603.</p>
+</div></details>
 </div>
 
 <div class="blk" data-cat="komplesi"><h3>Komplesi dan kondisi khusus</h3>
@@ -1074,6 +1153,70 @@ mark{background:color-mix(in srgb,var(--amber) 35%,transparent);color:inherit;bo
 <p>Karena itu brine dipilih berdasarkan: kecocokan dengan fluida formasi, kecocokan antar garam bila dicampur, suhu kristalisasi, dan kontrol korosi. Packer fluid juga harus tidak korosif, tidak membiarkan padatan mengendap di atas packer, dan tetap stabil dalam waktu lama.</p>
 <p><b>Uji yang dipakai:</b> campur dengan air formasi dan amati endapan pada suhu reservoir; uji emulsi dengan minyak mentah; uji sensitivitas garam (critical salinity) pada core; dan return permeability di core dengan urutan fluida seperti di sumur.</p>
 <p class="ref"><b>Pendalaman:</b> M-I bab 21B (PDF hlm. 651–654); Wan Renpu bab 1 (PDF hlm. 49–55) dan bab 4 (PDF hlm. 192–241); Wang bab 6 (PDF hlm. 266–292).</p>
+</div></details>
+<details><summary>Coring fluid: menjaga inti tetap tidak terinvasi</summary><div class="body">
+<p>Core adalah sampel formasi terbesar yang bisa diambil, biasanya dalam potongan 30–90 ft, dan menjadi data paling andal untuk litologi, saturasi, porositas, dan permeabilitas. Karena coring mahal, lumpurnya dirancang supaya data itu tidak rusak. Menurut M-I, coring fluid harus:</p>
+<ul>
+<li>memberi core yang bagian tengahnya tidak terinvasi;</li>
+<li>punya filtrat yang tidak mengubah saturasi air konat atau wettability batuan, dan tidak mengganggu interpretasi geologi;</li>
+<li>tetap punya sifat yang diperlukan untuk memotong dan mengangkat core, serta menjaga lubang stabil dan aman.</li>
+</ul>
+<div class="tw"><table>
+<tr><th>Unsur</th><th>Panduan M-I</th></tr>
+<tr><td>Filtrat HTHP rendah</td><td>Indikator terbaik bahwa cake di permukaan core rapat. WBM: bentonite prehidrasi dan polimer fluid loss; OBM: aditif jenis asphalt.</td></tr>
+<tr><td>Bridging agent</td><td>Calcium carbonate; ukuran setengah sampai sepertiga pore throat terbesar; minimal sekitar 30 lb/bbl, sebagian formasi butuh lebih.</td></tr>
+<tr><td>Komposisi filtrat</td><td>Air tawar, brine, atau minyak, ditentukan oleh analisa core yang direncanakan.</td></tr>
+<tr><td>Bahan organik</td><td>Bisa mengganggu interpretasi geologi; dipakai hanya bila sesuai program coring.</td></tr>
+<tr><td>Tracer</td><td>Mengukur invasi filtrat dan membuktikan tengah core bersih. WBM: nitrat atau bromida; OBM: tracer khusus seperti iodonaphthalene.</td></tr>
+</table></div>
+<p><b>Tiga jenis</b> (M-I):</p>
+<ul>
+<li><b>Lumpur pemboran yang dimodifikasi.</b> Paling umum untuk lumpur berat dan sumur eksplorasi. Pada WBM, filtrat HTHP diturunkan dan bridging ditambah; pada OBM beraspal biasanya cukup menambah bridging.</li>
+<li><b>WBM "bland".</b> Tanpa bahan organik: bentonite, polimer fluid loss, dan calcium carbonate.</li>
+<li><b>Coring fluid berbasis minyak.</b> Umumnya bebas air dengan emulsifier dibatasi; dipakai di formasi penghasil minyak.</li>
+</ul>
+<p>Amoco menjelaskan keuntungan coring fluid minyak tanpa air: filtratnya tidak bereaksi dengan clay di pori batupasir, dan tanpa surfaktan emulsifier yang kuat, risiko emulsion block berkurang dan wettability alami batuan terjaga.</p>
+<p>M-I menganjurkan mengambil sampel coring fluid dan bahan pembuatnya di setiap proyek coring.</p>
+<p class="ref"><b>Pendalaman:</b> M-I bab 21C (PDF hlm. 676–678); Amoco bagian 10 (PDF hlm. 371).</p>
+</div></details>
+<details><summary>Packer fluid: syarat dan pilihannya</summary><div class="body">
+<p>Packer fluid ditinggalkan di annulus antara tubing dan casing setelah komplesi. Tugasnya memberi tekanan hidrostatik di sisi annulus supaya beban tekanan pada tubing dan casing seimbang. Karena bisa diam bertahun-tahun sampai workover berikutnya, syarat utamanya menurut Amoco adalah stabil:</p>
+<ul>
+<li>tidak memadat dan tidak membiarkan padatan mengendap di atas packer;</li>
+<li>menghambat korosi, lewat permukaan oil-wet atau inhibitor;</li>
+<li>tidak merusak formasi bila packer bocor;</li>
+<li>cukup berat untuk mengimbangi tekanan yang diperkirakan.</li>
+</ul>
+<div class="tw"><table>
+<tr><th>Jenis</th><th>Catatan Amoco</th></tr>
+<tr><td>WBM pemboran</td><td>Umumnya tidak dianjurkan, kecuali lumpur ringan di sumur dangkal bersuhu rendah. Bisa memadat dan mengendap; lime mud rawan gelasi suhu tinggi; lignosulfonate dan bahan organik lain melepas CO₂ dan H₂S saat terurai panas. Di tabel contoh Amoco, pH turun selama bertahun-tahun dan banyak tubing atau casing gagal.</td></tr>
+<tr><td>Clear brine</td><td>Bebas padatan sehingga tidak mengendap dan tidak menggelasi; tersedia sampai 19,2 lb/gal. Korosif, dikurangi dengan pH tinggi dan inhibitor.</td></tr>
+<tr><td>OBM</td><td>Paling luas dipakai, terutama di sumur dalam dan panas: stabil terhadap suhu dan tekanan, korosivitas rendah, tidak diserang bakteri. Masih bisa mengendap, jadi padatan bor dibuang dan daya suspensi dinaikkan; Amoco memberi YP dan gel minimum per densitas.</td></tr>
+</table></div>
+<p><b>Komponen fluida berbasis air (Amoco):</b></p>
+<ul>
+<li>Viskosifier yang larut asam: xanthan, HEC, turunan starch.</li>
+<li>Bridging: calcium carbonate bergradasi, lilin atau resin larut minyak, atau garam bergradasi.</li>
+<li>Pemberat larut asam: calcium carbonate (maksimal sekitar 14 lb/gal) atau senyawa besi.</li>
+<li>pH tinggi dengan caustic soda sebagai pertahanan pertama terhadap korosi.</li>
+<li>Inhibitor aktif (misalnya sulfit pengikat oksigen) atau pasif (pembentuk lapisan di baja).</li>
+</ul>
+<p><b>Catatan M-I untuk brine:</b> brine monovalen boleh dinaikkan pH-nya ke 10 dengan caustic, tetapi brine divalen (CaCl₂, CaBr₂) jangan diberi caustic karena Ca dan Mg akan mengendap. Bakteri pereduksi sulfat paling merusak di lumpur simpanan dan packer fluid, jadi biocide sangat dianjurkan.</p>
+<p class="ref"><b>Pendalaman:</b> Amoco bagian 10 (PDF hlm. 371–374); M-I bab 19 (PDF hlm. 598 dan 601–602).</p>
+</div></details>
+<details><summary>Air, mist, foam, dan lumpur aerasi</summary><div class="body">
+<p>Udara adalah fluida sirkulasi paling ringan, sehingga tekanan pada formasi paling rendah. Hasilnya ROP tinggi, umur bit panjang, dan loss bisa dihindari. Tetapi sistem berbasis udara tidak memberi tekanan dasar lubang yang cukup untuk formasi bertekanan, membiarkan fluida formasi masuk, dan berisiko kebakaran di lubang. M-I membatasinya untuk sumur pengembangan di area yang geologinya sudah dikenal, terutama formasi keras, kering, dan kompeten.</p>
+<div class="tw"><table>
+<tr><th>Sistem</th><th>Komposisi (M-I)</th><th>Cocok untuk</th><th>Kelemahan</th></tr>
+<tr><td>Air (dust)</td><td>Udara saja</td><td>Formasi keras dan kering; daerah dengan loss berat atau ROP rendah</td><td>Tidak tahan air: cuttings basah membentuk mud ring yang bisa menyebabkan pipa terjepit atau kebakaran; erosi di formasi lepas; tanpa hidrostatik dan tanpa cake</td></tr>
+<tr><td>Mist</td><td>96–99 % udara, 1–10 gpm air berisi 0,25–1 % foamer</td><td>Lubang yang menghasilkan air; mencegah mud ring; bisa ditambah KCl, polimer, dan inhibitor korosi</td><td>Membasahi dinding sehingga shale bisa runtuh; udara sekitar 30 % lebih banyak dan tekanan lebih tinggi daripada dust; influx air terbatas sekitar 100 gpm</td></tr>
+<tr><td>Foam (stabil atau stiff)</td><td>55–96 % udara, air tawar dengan 0,5–1 % foamer; stiff foam ditambah bentonite dan polimer</td><td>Zona bertekanan rendah dengan influx air, loss berat, ECD 2–4 lb/gal; stiff foam untuk lubang besar</td><td>Cairan umumnya tidak bisa dipakai ulang sehingga biaya kimia dan air tinggi; proporsi udara dan foamer harus tepat</td></tr>
+<tr><td>Lumpur aerasi</td><td>Udara diinjeksikan ke lumpur lengkap</td><td>Formasi subnormal dan loss berulang; densitas 4–8 lb/gal</td><td>Korosi sering berat; aliran tidak stabil (surging) di lubang besar; perlu peralatan tambahan</td></tr>
+</table></div>
+<p><b>Lumpur aerasi</b> sebaiknya bergel dan berviskositas rendah supaya udara mudah lepas, dan punya kendali korosi yang baik. Udara diinjeksikan langsung di standpipe (paling umum), lewat parasite tubing di dekat casing shoe, atau lewat microannulus antara casing dan string sementara. M-I menyebut ROP bisa 2–3 kali lumpur konvensional, dengan cake dan cuttings normal.</p>
+<p><b>Hole cleaning dengan udara</b> sepenuhnya bergantung pada kecepatan alir, bukan viskositas. Patokan umum untuk air drilling adalah kecepatan udara di annulus minimal 3.000 ft/menit, dihitung di bagian annulus yang paling sulit diangkat.</p>
+<p><b>Korosi:</b> M-I menganjurkan pH fluida injeksi 11,5 atau lebih, inhibitor, dan uji pilot kecocokan air campuran dengan foamer.</p>
+<p class="ref"><b>Pendalaman:</b> M-I bab 21D (PDF hlm. 679–683) dan bab 19 (PDF hlm. 598–599).</p>
 </div></details>
 </div>
 
@@ -1170,6 +1313,35 @@ mark{background:color-mix(in srgb,var(--amber) 35%,transparent);color:inherit;bo
 <p><b>Jenis gas (M-I):</b> background gas, connection gas (karena swab saat menyambung pipa), dan trip gas. Connection gas yang terus naik dari satu sambungan ke sambungan berikutnya adalah tanda tekanan pori mendekati hidrostatik.</p>
 <p>Ukur berat lumpur dengan pressurized mud balance saat ada gas, dan laporkan tren bersama mud logger.</p>
 <p class="ref"><b>Pendalaman:</b> M-I bab 11 (PDF hlm. 359–360) dan bab 18 (PDF hlm. 533–534); Bridges dan Robinson bab 18 (PDF hlm. 422–431).</p>
+</div></details>
+<details><summary>Torsi, drag, dan lubricant</summary><div class="body">
+<p>Tidak ada lubang yang benar-benar tegak, dan rangkaian pipa lentur, sehingga pipa yang berputar menekan dinding lubang di banyak titik. Gesekannya menambah torsi; gesekan saat menaikkan dan menurunkan pipa disebut drag. Di sumur sangat miring, lubang yang sering berubah arah, lubang undergauge, atau dinamika rangkaian yang buruk, tenaga yang hilang bisa terlalu besar (Caenn).</p>
+<p><b>Koefisien gesek</b> μ = gaya sejajar permukaan ÷ gaya normal. Lubricant lumpur dinilai dari seberapa besar ia menurunkan μ.</p>
+<p><b>Hasil uji Mondshine (dikutip Caenn)</b> mengoreksi beberapa anggapan lama:</p>
+<ul>
+<li>Bentonite hanya menurunkan gesek pada beban rendah (di bawah sekitar 100 psi) dan justru menaikkannya pada beban tinggi.</li>
+<li>Minyak yang sekadar diaduk ke lumpur menurunkan gesek cukup banyak, tetapi tidak berpengaruh bila diemulsikan rapat.</li>
+<li>Dari banyak bahan yang diuji (diesel, asphalt, graphite, deterjen, sulfonat, silikat, kulit kenari halus, dan lain-lain), hanya asam lemak, asam lemak bersulfur, dan campuran trigliserida dengan alkohol yang menurunkan gesek di semua lumpur uji, termasuk lumpur air laut.</li>
+<li>OBM pereduksi torsi yang sangat baik, tetapi biaya dan pencemarannya membuat OBM tidak dipilih hanya karena alasan torsi.</li>
+</ul>
+<p><b>Lubricant extreme pressure (EP)</b> berbasis asam lemak bekerja berbeda dari pelumas biasa: pada titik kontak logam yang sangat panas, ia bereaksi dengan permukaan logam dan membentuk lapisan yang terikat kuat, sehingga tidak terperas keluar.</p>
+<p><b>Tool joint dengan casing</b> (Bol, dikutip Caenn): alat uji lubrisitas kecil tidak mewakili kontak ini. Pada uji skala penuh, μ sekitar 0,15 untuk lumpur emulsi minyak, 0,35–0,5 untuk WBM tanpa pemberat, dan 0,25–0,35 untuk WBM berpemberat. Lubricant komersial 0,5–2 % menurunkan μ lumpur ringan ke sekitar 0,25 dan mengurangi keausan, sedangkan polimer, diesel, dan glass bead tidak berpengaruh. Di open hole yang menentukan adalah gesekan pipa dengan mud cake yang mengandung aditif itu.</p>
+<p>Glass bead pernah dilaporkan menurunkan drag di lapangan (4 lb/bbl berukuran 44–88 mikron), walau mekanismenya belum jelas.</p>
+<p><b>Kaitannya dengan differential sticking:</b> gaya untuk menarik pipa yang terjepit sebanding dengan luas kontak, selisih tekanan lumpur dan pori, dan koefisien gesek antara pipa dan cake. Drag yang terus naik saat pipa ditarik adalah tanda peringatan.</p>
+<p class="ref"><b>Pendalaman:</b> Caenn bab 9 (PDF hlm. 388–392).</p>
+</div></details>
+<details><summary>Lumpur dan ROP: tekanan diferensial, viskositas, padatan, bit balling</summary><div class="body">
+<p>Caenn menyebut densitas sebagai sifat lumpur yang paling memengaruhi ROP. Makin besar selisih tekanan lumpur terhadap tekanan pori, makin kuat serpihan batuan tertahan di dasar lubang (chip hold-down) dan makin mudah terjadi balling di dasar lubang dan di bit. Data lab dan lapangan yang dikutip Caenn menunjukkan ROP turun lebih dari 70 % ketika tekanan diferensial naik dari 0 ke 1.000 psi.</p>
+<p><b>Praktik yang dianjurkan Caenn:</b></p>
+<ul>
+<li>Pakai densitas serendah mungkin yang masih aman; bila bisa, udara, gas, foam, atau kolom underbalance.</li>
+<li>Di formasi bertekanan normal, selisih tekanan cukup untuk membentuk cake di pasir lepas (100–200 psi). Dengan densitas tetap, selisih ini membesar seiring kedalaman: lumpur 10 lb/gal dengan gradien pori 0,45 psi/ft memberi sekitar 70 psi di 1.000 ft dan 700 psi di 10.000 ft.</li>
+<li>Di zona bertekanan abnormal, keselamatan sumur tetap utama. Jangan menaikkan berat lumpur hanya karena gas swab saat trip; turunkan gel atau kecepatan angkat.</li>
+</ul>
+<p><b>Viskositas.</b> Viskositas rendah mempercepat ROP terutama karena cuttings tersapu dari bawah bit. Yang relevan adalah viskositas efektif pada laju geser di bawah bit, bukan PV atau funnel viscosity. OBM biasa cenderung lebih lambat karena lebih kental; invert emulsion khusus berviskositas rendah (fasa air tidak lebih dari sekitar 15 %) dilaporkan menyamai WBM.</p>
+<p><b>Padatan.</b> Padatan menaikkan densitas dan viskositas, dan jumlah kecil pun bisa menurunkan ROP jauh lebih banyak daripada yang dijelaskan oleh perubahan viskositasnya. Di batuan yang tetap gauge, pemboran dengan air jernih memakai flokulan di flow line dan kolam pengendap; efisiensi pengendapan turun cepat bila padatan di atas sekitar 1 % volume. Pemberat dengan SG lebih tinggi dari barite butuh volume padatan lebih kecil untuk densitas yang sama.</p>
+<p><b>Bit balling.</b> Di formasi keras, gigi bit sebagian tersumbat cuttings yang ditahan selisih tekanan (mirip differential sticking) dan lepas lagi setelah filtrasi menyamakan tekanan. Yang jauh lebih parah terjadi di shale lunak dan gumbo yang menyerap air: shale yang ulet tertekan rapat ke bit sehingga gaya adhesi bekerja (diduga ikatan hidrogen lewat lapisan air), dan bola shale bisa menutup seluruh bit. Pilihan di lapangan: kurangi berat pada bit, coba lepaskan bola itu, atau cabut bit. Dari sisi lumpur, Caenn mengutip aluminium lignosulfonate kelat yang menempel di permukaan shale dan memutus ikatan hidrogen tanpa memflokulasi lumpur. Hidrolika bit dan sistem glycol juga membantu mengurangi balling (lihat topik terkait).</p>
+<p class="ref"><b>Pendalaman:</b> Caenn bab 9 (PDF hlm. 411–414); M-I bab 5 (PDF hlm. 196–197).</p>
 </div></details>
 </div>
 <div class="blk" data-cat="operasi"><h3>Operasi lapangan</h3>
