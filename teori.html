@@ -656,6 +656,28 @@ mark{background:color-mix(in srgb,var(--amber) 35%,transparent);color:inherit;bo
 <p>Pembersihan dasar lubang juga dibantu nozzle yang diperpanjang, satu nozzle yang ditutup (aliran silang lebih baik), atau jet tengah untuk mencegah cone balling. Kalkulator hidrolika ada di tab Sirkulasi dan hidrolika.</p>
 <p class="ref"><b>Pendalaman:</b> M-I bab 5 (PDF hlm. 194–197).</p>
 </div></details>
+<details><summary>Rezim aliran: dari plug sampai turbulen, dan akibatnya pada tekanan</summary><div class="body">
+<p>Laju geser (shear rate) adalah kemiringan profil kecepatan: paling besar di dinding pipa dan nol di tengah. Karena itu tegangan geser juga paling besar di dinding. M-I memberi pendekatan laju geser di dinding pipa = 8V ÷ D, dan di annulus konsentris = 12V ÷ (DH − DP), dengan V dalam ft/detik dan diameter dalam ft. Viskositas dari viskometer: μ (cP) = 300 × θ ÷ rpm.</p>
+<div class="tw"><table>
+<tr><th>Tahap (M-I)</th><th>Yang terjadi</th><th>Di sumur</th></tr>
+<tr><td>1. Tidak mengalir</td><td>Lumpur menahan gerak sampai tekanan melewati yield stress sejati</td><td>Tekanan untuk memecah sirkulasi; dalam praktik didekati dengan bacaan 3 rpm atau gel awal</td></tr>
+<tr><td>2. Plug flow</td><td>Lumpur bergerak sebagai sumbat padat, kecepatan sama di seluruh penampang kecuali lapisan di dinding (seperti pasta gigi dari tube)</td><td>Profil datar</td></tr>
+<tr><td>3. Plug ke laminar</td><td>Sumbat di tengah mengecil; kecepatan turun dari tepi sumbat ke dinding</td><td></td></tr>
+<tr><td>4. Laminar</td><td>Sumbat hilang; lapisan-lapisan bergerak teratur, tercepat di tengah, profil parabola</td><td>Annulus idealnya di sini</td></tr>
+<tr><td>5. Transisi</td><td>Aliran teratur mulai pecah</td><td></td></tr>
+<tr><td>6. Turbulen</td><td>Fluida berputar dan berpusar; arah gerak di satu titik tidak bisa diduga</td><td>Di dalam drill string hampir selalu turbulen</td></tr>
+</table></div>
+<p><b>Kenapa penting.</b> Aliran turbulen butuh tekanan jauh lebih besar. Setelah turbulen, rugi tekanan naik kira-kira mengikuti kuadrat laju alir: laju dua kali lipat berarti tekanan sekitar empat kali, laju tiga kali lipat berarti sekitar delapan kali (contoh angka M-I). Akibatnya:</p>
+<ul>
+<li>Rugi tekanan di string membatasi laju alir maksimum yang bisa dicapai pompa.</li>
+<li>Turbulen di annulus menaikkan ECD, berbahaya bila ECD mendekati fracture gradient.</li>
+<li>Turbulen di annulus dikaitkan dengan erosi dan washout; lubang akan membesar sampai alirannya kembali laminar. Di zona yang rawan, atur laju alir dan reologi agar annulus tetap laminar.</li>
+</ul>
+<p><b>Menentukan rezim.</b> API RP 13D (edisi 1995) memakai bilangan Reynolds: 2.100 atau kurang dianggap laminar, di atasnya turbulen. Program dan buletin yang lebih tua memakai definisi lain, jadi hasil dua software bisa berbeda. Kecepatan kritis adalah kecepatan saat aliran berpindah dari laminar ke turbulen; dari situ bisa dihitung laju alir kritis.</p>
+<p><b>Model untuk perhitungan.</b> API memilih power law sebagai standar; persamaan "pipa" (dari 600/300 rpm) dipakai bila laju geser di atas sekitar 170 s⁻¹ dan persamaan "annulus" (dari bacaan rendah) di bawahnya, mana pun geometrinya. Power law tidak punya yield stress sehingga meremehkan LSRV; Herschel-Bulkley (τ = τ₀ + Kγⁿ, τ₀ didekati dengan bacaan 3 rpm) berada di antara Bingham (paling tinggi) dan power law (paling rendah) dan paling mendekati lumpur nyata.</p>
+<p>Tujuan optimasi hidrolika menurut M-I adalah menyeimbangkan well control, hole cleaning, tekanan pompa, ECD, dan rugi tekanan di bit. Bila densitas sudah minimum yang aman dan alat bawah sumur menuntut laju alir minimum, reologi adalah satu-satunya variabel yang tersisa. Kalkulator ada di tab Sirkulasi dan hidrolika.</p>
+<p class="ref"><b>Pendalaman:</b> M-I bab 5 (PDF hlm. 178–191).</p>
+</div></details>
 </div>
 
 <div class="blk" data-cat="wbm"><h3>Sistem water-base mud</h3>

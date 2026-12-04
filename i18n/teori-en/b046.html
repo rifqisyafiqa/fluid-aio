@@ -1,0 +1,22 @@
+<details data-k="reologi|Rezim aliran: dari plug sampai turbulen, dan akibatnya pada tekanan"><summary>Flow regimes: from plug to turbulent, and what they do to pressure</summary><div class="body">
+<p>Shear rate is the slope of the velocity profile: highest at the pipe wall and zero at the centre. Shear stress is therefore also highest at the wall. M-I gives wall shear rate in pipe ≈ 8V ÷ D, and in a concentric annulus ≈ 12V ÷ (DH − DP), with V in ft/s and diameters in ft. Viscosity from a viscometer: μ (cP) = 300 × θ ÷ rpm.</p>
+<div class="tw"><table>
+<tr><th>Stage (M-I)</th><th>What happens</th><th>In the well</th></tr>
+<tr><td>1. No flow</td><td>The mud resists movement until pressure exceeds its true yield stress</td><td>Pressure to break circulation; in practice approximated by the 3-rpm reading or initial gel</td></tr>
+<tr><td>2. Plug flow</td><td>The mud moves as a solid plug, same velocity across the section except the layer at the wall (like toothpaste from a tube)</td><td>Flat profile</td></tr>
+<tr><td>3. Plug to laminar</td><td>The central plug shrinks; velocity falls from the plug edge to the wall</td><td></td></tr>
+<tr><td>4. Laminar</td><td>The plug is gone; layers move in order, fastest in the centre, parabolic profile</td><td>Ideally where the annulus is</td></tr>
+<tr><td>5. Transition</td><td>Orderly flow begins to break down</td><td></td></tr>
+<tr><td>6. Turbulent</td><td>Fluid swirls and eddies; direction at any point is unpredictable</td><td>Inside the drillstring it is almost always turbulent</td></tr>
+</table></div>
+<p><b>Why it matters.</b> Turbulent flow needs much more pressure. Once turbulent, pressure loss rises roughly with the square of flow rate: double the rate and pressure goes up about four times, triple it and about eight times (M-I's example figures). Consequences:</p>
+<ul>
+<li>Pressure loss in the string limits the maximum flow rate the pumps can deliver.</li>
+<li>Turbulence in the annulus raises ECD, dangerous when ECD nears the fracture gradient.</li>
+<li>Annular turbulence is linked to erosion and washouts; the hole enlarges until flow turns laminar again. In susceptible zones, set flow rate and rheology to keep the annulus laminar.</li>
+</ul>
+<p><b>Finding the regime.</b> API RP 13D (1995 edition) uses the Reynolds number: 2,100 or less is taken as laminar, above that turbulent. Older bulletins and programs use other definitions, so two software packages can disagree. Critical velocity is where flow changes from laminar to turbulent; the critical flow rate follows from it.</p>
+<p><b>Models for the calculation.</b> API chose power law as the standard; the "pipe" equations (from 600/300 rpm) apply when shear rate is above about 170 s⁻¹ and the "annular" equations (from low readings) below it, whatever the geometry. Power law has no yield stress and underestimates LSRV; Herschel-Bulkley (τ = τ₀ + Kγⁿ, τ₀ approximated by the 3-rpm reading) sits between Bingham (highest) and power law (lowest) and best matches real muds.</p>
+<p>M-I states the aim of hydraulics optimization as balancing well control, hole cleaning, pump pressure, ECD, and bit pressure drop. With density already at its safe minimum and downhole tools demanding a minimum flow rate, rheology is the only variable left. The calculator is in the Circulation and hydraulics tab.</p>
+<p class="ref"><b>Further reading:</b> M-I ch. 5 (PDF pp. 178–191).</p>
+</div></details>
