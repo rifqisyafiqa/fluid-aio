@@ -243,6 +243,27 @@ mark{background:color-mix(in srgb,var(--amber) 35%,transparent);color:inherit;bo
 <p>Aturan praktis: ubah satu hal dalam satu waktu, catat sebelum dan sesudah, dan jangan mengejar angka program bila kondisi lubang sudah baik.</p>
 <p class="ref"><b>Pendalaman:</b> M-I bab 2 (PDF hlm. 20–30); Caenn bab 1 (PDF hlm. 6–42).</p>
 </div></details>
+<details><summary>pH, alkalinitas, dan buffer: membaca Pf, Mf, dan Pm</summary><div class="body">
+<p><b>pH</b> adalah ukuran keasaman: minus logaritma konsentrasi ion hidrogen. Satu satuan pH berarti sepuluh kali lipat; pH 2 seratus kali lebih asam daripada pH 4. Pada 25 °C pH + pOH = 14, tetapi konstanta air (Kw) berubah dengan suhu dan salinitas. Karena itu pH meter perlu kompensasi suhu, dan lumpur sangat asin butuh elektroda khusus yang dikompensasi garam.</p>
+<p><b>Alkalinitas</b> berbeda dari pH. Alkalinitas adalah jumlah asam yang dibutuhkan untuk menurunkan pH sampai titik tertentu, sehingga mengukur cadangan basa (OH⁻, CO₃²⁻, HCO₃⁻, dan juga borat, silikat, fosfat, atau asam organik seperti lignite). Di air murni pH dan alkalinitas sejalan: 0,14 lb/bbl caustic memberi pH sekitar 12 dan Pf 0,5, sedangkan 1,4 lb/bbl memberi pH sekitar 13 dan Pf 5. Di lumpur dan air lapangan hubungan itu tidak berlaku, dan air laut butuh caustic jauh lebih banyak untuk pH yang sama.</p>
+<div class="tw"><table>
+<tr><th>Uji (API, asam 0,02 N)</th><th>Titik akhir</th><th>Catatan</th></tr>
+<tr><td>Pf</td><td>pH 8,3 (fenolftalein) pada 1 mL filtrat</td><td>Dilaporkan sebagai mL asam per mL filtrat</td></tr>
+<tr><td>Mf</td><td>pH 4,3 (metil oranye) pada sampel yang sama</td><td>Total asam: contoh M-I, Pf 0,5 lalu tambahan 0,3 berarti Mf 0,8</td></tr>
+<tr><td>Pm</td><td>pH 8,3 pada 1 mL lumpur utuh yang diencerkan</td><td>Selisihnya dengan Pf dipakai untuk menghitung kapur</td></tr>
+<tr><td>Kapur (lime)</td><td>lb/bbl = 0,26 × (Pm − Fw × Pf); Fw = fraksi air dari retort</td><td>Cadangan kapur di lumpur</td></tr>
+</table></div>
+<p><b>Cara lain membaca karbonat.</b> Mf tidak bisa dipercaya bila lumpur berisi lignite atau garam organik (misalnya asetat). M-I memberi tiga alternatif:</p>
+<ul>
+<li><b>Uji BaCl₂</b>: ulangi titrasi Pf setelah menambah barium klorida. Bila hasilnya separuh Pf atau kurang, ada kontaminasi karbonat.</li>
+<li><b>Metode P1/P2</b>: bila P1 &gt; P2, OH⁻ (mg/L) = 340 × (P1 − P2) dan CO₃²⁻ = 1.200 × [Pf − (P1 − P2)]; bila P1 &lt; P2, HCO₃⁻ = 1.220 × (P2 − P1) dan CO₃²⁻ = 1.200 × Pf.</li>
+<li><b>pH dan Pf</b> untuk menghitung karbonat dan bikarbonat, atau Garrett Gas Train untuk karbonat total.</li>
+</ul>
+<p><b>Buffer.</b> Larutan buffer menahan perubahan pH saat asam atau basa ditambahkan. Lumpur yang kaya karbonat dan bikarbonat menjadi buffer begitu karbonat berubah menjadi bikarbonat, sehingga titik akhir titrasi terasa lambat. Lime, magnesium oxide, dan triethanolamine dipakai sengaja sebagai buffer untuk sistem yang peka pH.</p>
+<p><b>Salinitas mengubah kelarutan.</b> Gipsum dan anhidrit paling larut di larutan garam sekitar 15 %, kira-kira empat kali lipat dibanding air tawar; kapur juga lebih larut pada salinitas sedang. Jadi dosis treatment kalsium tidak sama di lumpur tawar dan lumpur asin.</p>
+<p>Tabel pembacaan hubungan Pf dan Mf ada di Kamus.</p>
+<p class="ref"><b>Pendalaman:</b> M-I bab 4A (PDF hlm. 112–118); M-I bab 3 (PDF hlm. 47–49).</p>
+</div></details>
 </div>
 
 <div class="blk" data-cat="clay"><h3>Clay dan bentonite</h3>
@@ -477,6 +498,22 @@ mark{background:color-mix(in srgb,var(--amber) 35%,transparent);color:inherit;bo
 </table></div>
 <p>Ringkasnya: sebelum menambah polimer, periksa pH, kesadahan, salinitas, dan suhu. Bila salah satu di luar kisaran, polimer berikutnya hanya akan ikut hilang.</p>
 <p class="ref"><b>Pendalaman:</b> M-I bab 6 (PDF hlm. 205–223); Caenn bab 11 (PDF hlm. 531–612).</p>
+</div></details>
+<details><summary>WBM low-colloid untuk HTHP: polimer korban dan faktor volume</summary><div class="body">
+<p>WBM untuk sumur panas dan berat dirancang dengan sedikit mungkin clay aktif, karena clay aktif terflokulasi dan menggelasi pada suhu tinggi. Hal-hal yang ditekankan M-I:</p>
+<div class="tw"><table>
+<tr><th>Hal</th><th>Patokan M-I</th></tr>
+<tr><td>Bentonite</td><td>Pada lumpur 18 lb/gal turunkan ke sekitar 5 lb/bbl; reaktivitas dipantau dengan MBT</td></tr>
+<tr><td>Padatan</td><td>LGS &lt; 6 %, drill solids &lt; 4 %; MBT &lt; 15 lb/bbl pada 10 lb/gal dan &lt; 5 lb/bbl pada 18 lb/gal, tergantung suhu</td></tr>
+<tr><td>Viskosifier tambahan</td><td>Sepiolite atau attapulgite memberi viskositas tanpa menambah bentonite</td></tr>
+<tr><td>pH</td><td>Dijaga stabil, sekitar 9–10,5 pada sistem chrome-lignite M-I</td></tr>
+<tr><td>Lignosulfonate</td><td>Dihentikan bila BHT di atas 325 °F</td></tr>
+<tr><td>Lignite dan lignosulfonate</td><td>Terurai menjadi CO₂; tambahkan sedikit excess lime untuk mencegah kontaminasi karbonat</td></tr>
+</table></div>
+<p><b>Polimer korban (sacrificial viscosifier).</b> Suhu lumpur yang bersirkulasi jauh di bawah suhu formasi; aditif baru terpapar suhu tertinggi saat trip. PAC dan xanthan yang dipakai di atas batas suhunya akan terurai di bagian yang panas, tetapi tidak meninggalkan hasil urai yang mencemari. Hilangnya viskositas dari polimer diimbangi oleh flokulasi termal padatan reaktif, sehingga suspensi tetap terjaga, dan pemakaian polimer hanya sebatas lumpur yang terpapar panas.</p>
+<p><b>Faktor volume.</b> Pada lumpur berat, padatan menempati banyak ruang sehingga fasa cairnya sedikit. Faktor volume = 1 ÷ fraksi air. Contoh M-I: 10 lb/bbl bahan pada lumpur 19 lb/gal setara sekitar 17,5 lb/bbl di lumpur tanpa pemberat (faktor 1,754). Itu sebabnya lumpur berat butuh bentonite lebih sedikit dan dosis bahan kimia terasa lebih kuat.</p>
+<p>Contoh sistem yang disebut M-I: chrome-lignite low-colloid (sampai 550 °F, densitas sampai 25 lb/gal, tetapi mengandung krom sehingga tidak dianjurkan di area peka lingkungan), versi tanpa krom berbasis polimer sintetik AMPS dan polyacrylate, dan sistem polimer sintetik tanpa lignite/lignosulfonate sampai 450 °F.</p>
+<p class="ref"><b>Pendalaman:</b> M-I bab 22C (PDF hlm. 712–716).</p>
 </div></details>
 </div>
 
@@ -1311,6 +1348,21 @@ mark{background:color-mix(in srgb,var(--amber) 35%,transparent);color:inherit;bo
 <p><b>Korosi:</b> M-I menganjurkan pH fluida injeksi 11,5 atau lebih, inhibitor, dan uji pilot kecocokan air campuran dengan foamer.</p>
 <p class="ref"><b>Pendalaman:</b> M-I bab 21D (PDF hlm. 679–683) dan bab 19 (PDF hlm. 598–599).</p>
 </div></details>
+<details><summary>Fluida untuk coiled-tubing drilling</summary><div class="body">
+<p>Coiled-tubing drilling memakai pipa lentur yang digulung di reel, bukan drill pipe bersambung. Lubangnya kecil (umumnya 2¾–4¾ in) dan kebanyakan berupa sidetrack dari sumur lama. Perbedaannya bagi fluida: tidak ada rotasi pipa (semua sliding), pipa kecil dan panjang membatasi tekanan pompa, panjang coil di dalam pipa selalu sama berapa pun kedalaman bit, dan sirkulasi bisa terus berjalan saat trip.</p>
+<div class="tw"><table>
+<tr><th>Tuntutan</th><th>Akibat pada desain fluida (M-I)</th></tr>
+<tr><td>Tekanan pompa rendah</td><td>PV serendah mungkin dan drag reduction di dalam coil (hanya terjadi pada aliran turbulen). Padatan sekitar 1 % atau kurang; tanpa clay</td></tr>
+<tr><td>Hole cleaning tanpa rotasi</td><td>Sangat shear-thinning dengan LSRV tinggi (diukur Brookfield pada 0,0636 s⁻¹), dibantu backreaming</td></tr>
+<tr><td>Gesekan dan buckling</td><td>Lubrisitas penting; coil lentur mudah tertekuk sehingga beban ke bit tidak sampai</td></tr>
+<tr><td>Leak-off ke formasi</td><td>Dikendalikan dengan LSRV tinggi, bukan cake tebal: filtrat melambat saat bergerak menjauh dari lubang, dan tekanan turun bertahap sehingga risiko differential sticking pipa yang tidak berputar lebih kecil</td></tr>
+<tr><td>Formation damage dan stabilitas</td><td>Lubang kecil dan coil ringan: sedikit swelling langsung menjadi pipa terjepit</td></tr>
+</table></div>
+<p>Sistem yang dipakai M-I adalah xanthan premium yang dijernihkan di dalam air garam (NaCl, KCl, NaBr, formate, CaCl₂, asetat, air laut) dengan pH sekitar 9. Inhibisi bisa ditambah dengan suppressant cair atau glycol. LSRV adalah sifat terakhir yang terbentuk saat polimer ditambah dan yang pertama hilang saat polimer terurai.</p>
+<p><b>Bridging agent atau tidak.</b> Bridging agent menaikkan tekanan pompa. Coil pendek yang cukup besar masih bisa memakainya; coil panjang dan kecil tidak. Contoh M-I: coil 2 in sepanjang 15.000 ft tidak tahan tekanan bila memakai bridging agent, tetapi dengan fluida bebas padatan tekanannya bisa dijaga di bawah 4.000 psi. Bila padatan terus menumpuk, pilihannya peralatan solids control sewaan atau mengganti fluida secara berkala.</p>
+<p>Drilling through-tubing dengan rig rotary memakai desain fluida yang sama, tetapi karena pipa bisa diputar dan batas tekanan pompa lebih longgar, bridging agent, pemberat padat, dan invert emulsion masih bisa dipakai. Batas horizontal coiled tubing saat itu sekitar 3.000 ft, dibanding sekitar 5.000 ft untuk rig rotary through-tubing.</p>
+<p class="ref"><b>Pendalaman:</b> M-I bab 22E (PDF hlm. 724–732).</p>
+</div></details>
 </div>
 
 <div class="blk" data-cat="masalah"><h3>Masalah lubang: loss dan stuck pipe</h3>
@@ -1611,6 +1663,50 @@ mark{background:color-mix(in srgb,var(--amber) 35%,transparent);color:inherit;bo
 </ul>
 <p><b>Limbah:</b> cuttings dan lumpur bekas diolah sesuai aturan setempat. Pilihan yang dibahas Caenn dan Fink: cuttings dryer dan centrifuge untuk mengembalikan cairan, thermal treatment, slurry fracture injection, solidifikasi, dan landfarming bila diizinkan. Untuk cuttings NADF yang boleh dibuang ke laut, Caenn mengutip batas base fluid di cuttings: di bawah 6,9 % berat untuk olefin dan di bawah 8,0 % untuk ester.</p>
 <p class="ref"><b>Pendalaman:</b> M-I bab 23 (PDF hlm. 747); Caenn bab 12 (PDF hlm. 615–628); Fink bab 20 (PDF hlm. 902); Amoco bab 12 (PDF hlm. 413–432).</p>
+</div></details>
+<details><summary>Uji lumpur suhu tinggi: heat aging statis, shear strength, viskometer HTHP</summary><div class="body">
+<p>Untuk sumur panas, angka dari viskometer biasa di 120 °F tidak cukup. M-I memakai uji berikut:</p>
+<p><b>Heat aging statis (sel bertekanan).</b> Berbeda dari hot rolling, aging statis dipakai untuk melihat gelasi dan pengendapan pada suhu tinggi.</p>
+<ul>
+<li>Isi sel sesuai tabel volume (cairan memuai saat panas; sel tidak boleh terlalu penuh) lalu beri tekanan nitrogen agar air tidak menguap.</li>
+<li>Panaskan tegak pada BHT, biasanya 16–24 jam. Dinginkan di udara sampai di bawah 200 °F; pegang dengan sarung tangan tahan panas.</li>
+<li>Laporkan kondisi lumpur: cair, menggel, plastis, atau keras. Lalu ukur shear strength.</li>
+<li>Jangan memakai sel tanpa tekanan pada 350 °F atau lebih.</li>
+</ul>
+<div class="tw"><table>
+<tr><th>Suhu aging</th><th>Tekanan nitrogen yang disarankan</th><th>Volume di sel 500 mL</th></tr>
+<tr><td>212 °F</td><td>25 psi</td><td>450 mL</td></tr>
+<tr><td>250 °F</td><td>50 psi</td><td>450 mL</td></tr>
+<tr><td>300 °F</td><td>100 psi</td><td>400 mL</td></tr>
+<tr><td>350 °F</td><td>150 psi</td><td>400 mL</td></tr>
+<tr><td>400 °F</td><td>250 psi</td><td>350 mL</td></tr>
+<tr><td>450 °F</td><td>300 psi</td><td>350 mL</td></tr>
+</table></div>
+<p><b>Shear strength (shearometer).</b> Tabung baja tipis diletakkan di permukaan lumpur yang sudah di-aging dan didinginkan, lalu diberi beban sampai turun dan berhenti. Dari total beban, berat lumpur, dan panjang tabung yang terbenam dihitung shear strength dalam lb/100 ft², satuan yang sama dengan gel. Shear strength yang terlalu tinggi berarti butuh tekanan besar untuk memecah sirkulasi (risiko loss) dan menyulitkan logging serta perforasi.</p>
+<div class="tw"><table>
+<tr><th>Alat</th><th>Batas</th><th>Kegunaan</th></tr>
+<tr><td>Viskometer HT tekanan rendah</td><td>sekitar 500 °F, 1.000 psi</td><td>Cukup untuk WBM yang hampir tidak kompresibel. Viskositas turun saat dipanaskan lalu naik lagi melewati batas stabilitas termalnya</td></tr>
+<tr><td>Viskometer HTHP</td><td>sekitar 500 °F, 20.000 psi</td><td>Untuk OBM/SBM yang kompresibel: tekanan menaikkan reologi, suhu menurunkannya</td></tr>
+<tr><td>Konsistometer</td><td>Bob magnet naik-turun di lumpur HTHP</td><td>Plot viskositas setara terhadap suhu menunjukkan batas termal</td></tr>
+<tr><td>Filtrat HTHP</td><td>Pada suhu uji</td><td>Alat utama memantau stabilitas termal: filtrat rendah dan cake tipis</td></tr>
+<tr><td>Analisis ukuran partikel</td><td>Hanya di lab</td><td>Persentase partikel di bawah 4 mikron menunjukkan masalah padatan halus</td></tr>
+</table></div>
+<p class="ref"><b>Pendalaman:</b> M-I bab 22C (PDF hlm. 717–719); M-I bab 3 (PDF hlm. 31–95).</p>
+</div></details>
+<details><summary>Fluida untuk milling casing</summary><div class="body">
+<p>Milling adalah memotong dan membuang baja di sumur: junk, liner hanger, pipa yang terjepit, atau casing saat membuka jendela sidetrack. Masalah utamanya: serpihan baja (SG sekitar 7,8) kira-kira tiga kali lebih berat daripada cuttings batuan (SG sekitar 2,6), dan section mill modern bisa membuang 8–15 ft casing per jam.</p>
+<p><b>Sifat fluida.</b> Sistem yang berhasil punya dua ciri: sangat shear-thinning dengan LSRV tinggi, dan rugi tekanan rendah (drag reducing) sehingga laju alir bisa dinaikkan. M-I menyebut tiga pilihan: OBM/SBM dengan LSRV dinaikkan, drill-in fluid berbasis xanthan dengan LSRV sangat tinggi, dan bentonite yang diflokulasi MMH.</p>
+<div class="tw"><table>
+<tr><th>Parameter</th><th>Patokan M-I</th></tr>
+<tr><td>Annular velocity</td><td>Naikkan 50–75 % dari AV normal; biasanya 35–50 gpm per inci diameter lubang; AV 250–350 ft/menit bisa diperlukan</td></tr>
+<tr><td>LSRV</td><td>Bacaan 3 rpm di atas 25; pakai ini, bukan YP Bingham</td></tr>
+<tr><td>Gel</td><td>Gel awal di atas 30 lb/100 ft² untuk menahan serpihan, tetapi gel 10 menit jangan terlalu tinggi</td></tr>
+<tr><td>Sweep</td><td>2–3 per jam (atau tiap 10–15 ft) saat section milling, 25–50 bbl; dipantau saat kembali di flowline</td></tr>
+</table></div>
+<p><b>Bird nest.</b> Serpihan baja bisa menggumpal dan tersangkut di tempat aliran melambat atau ada hambatan: tepi casing yang dipotong, liner hanger, rongga BOP, atau riser besar. Mill modern menghasilkan serpihan pendek (tebal 1/32–1/8 in, panjang 1/2–1 in) sehingga masalahnya berkurang tetapi tidak hilang. Rongga BOP harus dibilas, termasuk setelah milling selesai; uji BOP hampir mustahil lulus bila serpihan masih ada di sekitar pipe ram.</p>
+<p><b>Di permukaan.</b> Scalping shaker dengan screen kasar menangkap serpihan sebelum shaker utama; flowline dibuat dengan kemiringan cukup tanpa belokan 90°; magnet dipasang di possum belly dan di flowline. Timbang baja yang tertangkap untuk neraca: tangkapan di atas 70 % dianggap memuaskan. Serpihan halus yang lolos merusak pompa lumpur.</p>
+<p><b>Catatan sistem MMH.</b> Bentonite terflokulasi diencerkan oleh bahan anionik (PAC, lignosulfonate, tannin) dan oleh lumpur lama atau spacer semen di balik casing. Menurut M-I, viskositas sistem MMH tidak bisa dipulihkan begitu bahan anionik masuk; M-I menyarankan segera beralih ke xanthan. Untuk fluid loss pakai starch yang benar-benar non-ionik.</p>
+<p class="ref"><b>Pendalaman:</b> M-I bab 22D (PDF hlm. 720–723).</p>
 </div></details>
 </div>
 <div class="blk" data-cat="kamus"><h3>Kamus istilah</h3>
