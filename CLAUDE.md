@@ -3,6 +3,13 @@
 Aplikasi web statis (PWA offline) untuk mud engineer. Tidak ada build, dependensi, atau tes otomatis.
 Pengguna menulis dalam bahasa Indonesia; balas dalam bahasa Indonesia, pesan commit juga.
 
+## Git: JANGAN push langsung ke `main`
+
+- `main` langsung terbit ke GitHub Pages (aplikasi di HP pengguna), jadi setiap perubahan lewat pull request.
+- Kerja di branch sesi; jangan `git push origin main`, jangan merge/push hasil `git merge main` ke `main`.
+- Selesai: push branch sesi, buat PR ke `main` (`gh api repos/rifqisyafiqa/fluid-aio/pulls ...`), lalu biarkan pengguna yang merge.
+- Branch tertinggal dari `main`: `git merge origin/main` ke branch sesi, lalu push branch itu saja.
+
 ## Peta file (BACA DULU sebelum membuka file besar)
 
 | File | Ukuran | Isi | Cara membaca |
@@ -17,6 +24,7 @@ Pengguna menulis dalam bahasa Indonesia; balas dalam bahasa Indonesia, pesan com
 
 Kategori Teori (`data-cat`): dasar, reologi, clay, shale, wbm, obm, polimer, kontam, solids, tekanan, masalah, operasi, komplesi, korosi, kamus, pustaka.
 Tautan langsung ke topik: `teori.html#t=<slug-judul>`.
+Tombol "Teori" di kartu kalkulator: peta `const TLK` di `index.html` (key → [slug, judul ID, judul EN]); template pakai `tl('key',...)`, HTML statis pakai `<p class="tlink">` literal. Tombol harus di dalam `.blk` (`restructure()` membuang yang di luar `.blk`).
 
 ## Aturan isi
 
@@ -28,7 +36,7 @@ Tautan langsung ke topik: `teori.html#t=<slug-judul>`.
 ## Alur kerja topik Teori baru (ID + EN)
 
 1. Tambah `<details>` di blok `data-cat` yang tepat di `teori.html`.
-2. Tambah terjemahan di file batch baru `i18n/teori-en/bNNN.html` (nomor berikutnya), kunci `data-k="<data-cat>|<judul ID persis>"`.
+2. Tambah terjemahan di file batch baru `i18n/teori-en/bNNN.html` (nomor berikutnya: lihat `ls i18n/teori-en | tail -1`), kunci `data-k="<data-cat>|<judul ID persis>"`.
 3. `python3 i18n/build_teori_en.py` → menulis `teori-en.json` dan melaporkan `n/total unit`. Unit yang belum diterjemahkan: `--extract DIR`.
 4. Ganti `VER` di `sw.js` ke string baru setiap kali file di `FILES` berubah (agar HP mengunduh versi baru).
 5. Commit per topik/batch; sebut sumber (buku + bab) di badan commit.
